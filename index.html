@@ -1690,3 +1690,46 @@ body.tpDriving #tmMap .leaflet-top{top:calc(max(env(safe-area-inset-top,0px),var
  if(nav)nav.addEventListener('click',function(e){if(e.target.closest('button'))weekly.classList.add('prohidden')},true);
 })();
 </script>
+
+<script>
+(function(){
+const fin=document.getElementById('proFinance');if(!fin||document.getElementById('tpPocket'))return;
+const box=document.createElement('div');box.id='tpPocket';box.style.cssText='padding:14px;border:1px solid #6b5737;border-radius:16px;margin:12px 0;background:#17181b';fin.prepend(box);
+const tr=(a,e,d)=>({ar:a,en:e,de:d}[document.documentElement.lang.split('-')[0]]||e);
+const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const date=k=>new Date(k+'T12:00:00');
+const money=n=>new Intl.NumberFormat('de-AT',{style:'currency',currency:'EUR'}).format(n);
+const num=n=>Number.isFinite(Number(n))?Number(n):0;
+function drawPocket(){
+if(typeof db==='undefined'||!db)return;
+const today=key(new Date()),trips=(db.trips||[]).filter(x=>x.date&&x.date<=today),expenses=(db.expenses||[]).filter(x=>x.date&&x.date<=today);
+const dates=[...trips.map(x=>x.date),...Object.keys(db.shifts||{}).filter(k=>k<=today)].filter(k=>/^\d{4}-\d{2}-\d{2}$/.test(k)).sort();
+box.replaceChildren();
+function el(tag,txt,parent=box){const e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
+el('h2',tr('صافي الفلوس في جيبك','Net money in pocket','Verfügbarer Nettoüberschuss')).style.color='#d8b575';
+if(!dates.length){el('p',tr('لا توجد بيانات شغل بعد','No work records yet','Noch keine Arbeitsdaten'));return}
+const first=dates[0],rent=num(db.settings?.rent),fixed=num(db.settings?.fixed);
+const weeks=new Map(),all={income:0,expenses:0,rent:0,fixed:0},month={income:0,expenses:0,rent:0,fixed:0};
+const inc=new Map(),out=new Map();
+for(const x of trips)inc.set(x.date,(inc.get(x.date)||0)+num(x.amount));
+for(const x of expenses)out.set(x.date,(out.get(x.date)||0)+num(x.amount));
+const add=(a,b)=>{for(const k of Object.keys(b))a[k]+=b[k]};
+const net=a=>a.income-a.expenses-a.rent-a.fixed;
+for(let d=date(first);key(d)<=today;d.setDate(d.getDate()+1)){
+const k=key(d),m=new Date(d);m.setDate(m.getDate()-(m.getDay()+6)%7);
+const w=key(m),days=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();
+const v={income:inc.get(k)||0,expenses:out.get(k)||0,rent:rent/7,fixed:fixed/days};
+if(!weeks.has(w))weeks.set(w,{income:0,expenses:0,rent:0,fixed:0});add(weeks.get(w),v);add(all,v);if(k.slice(0,7)===today.slice(0,7))add(month,v);
+}
+function card(label,a,parent=box){const c=el('div','',parent);c.style.cssText='background:#25262a;border-radius:12px;padding:12px;margin:8px 0';el('small',label,c);const v=el('h2',money(net(a)),c);v.style.cssText='font-size:27px!important;margin:6px 0!important;color:'+(net(a)>=0?'#64d6a0':'#ff8585');const lines=[[tr('الإيرادات','Revenue','Einnahmen'),a.income],[tr('إيجار السيارة','Car rental','Fahrzeugmiete'),-a.rent],[tr('المصاريف المسجلة (بما فيها البنزين والأكل)','Recorded expenses (incl. fuel and food)','Erfasste Ausgaben (inkl. Kraftstoff und Essen)'),-a.expenses],[tr('نصيب الالتزامات الشهرية','Allocated monthly obligations','Anteil monatlicher Verpflichtungen'),-a.fixed]];for(const [l,n] of lines)el('p',l+' : '+money(n),c).style.cssText='font-size:12px;margin:5px 0;color:#ccc';}
+const sorted=[...weeks].reverse();
+card(tr('الأسبوع الحالي','Current week','Aktuelle Woche'),sorted[0][1]);
+card(tr('الشهر الحالي','Current month','Aktueller Monat'),month);
+card(tr('من أول يوم شغل','Since first work day','Seit erstem Arbeitstag')+' · '+first+' — '+today,all);
+el('h3',tr('صافي كل أسبوع','Weekly net history','Wöchentlicher Nettoverlauf'));
+for(const [w,a] of sorted){const end=date(w);end.setDate(end.getDate()+6);const detail=el('details','');el('summary',w+' — '+(key(end)>today?today:key(end))+' · '+money(net(a)),detail).style.cssText='padding:10px 0;color:#d8b575';card(tr('تفاصيل الأسبوع','Week breakdown','Wochendetails'),a,detail)}
+el('small',tr('تقدير قبل الضرائب وليس رصيداً بنكياً. الإيجار والالتزامات موزعة يومياً حسب الإعدادات الحالية حتى للأيام السابقة. سجّل البنزين والأكل فعلياً؛ لا تسجل الالتزام الثابت مرة ثانية كمصروف.','Estimate before taxes, not bank balance. Current rental and monthly settings are prorated across all dates, including past dates. Log actual fuel and food; do not duplicate fixed bills as expenses.','Schätzung vor Steuern, kein Kontostand. Aktuelle Fixkosten werden auch rückwirkend anteilig berechnet. Kraftstoff und Essen erfassen; Fixkosten nicht doppelt buchen.'));
+}
+drawPocket();const old=save;save=function(){const v=old.apply(this,arguments);drawPocket();return v};new MutationObserver(drawPocket).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});document.addEventListener('visibilitychange',()=>{if(!document.hidden)drawPocket()});document.getElementById('proNav')?.addEventListener('click',drawPocket);setInterval(()=>{if(!document.hidden)drawPocket()},60000);
+})();
+</script>

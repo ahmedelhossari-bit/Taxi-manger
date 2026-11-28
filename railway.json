@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-28T16:55:57.831068+00:00",
+  "updated": "2026-11-28T17:36:34.764357+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -12,17 +12,8 @@
           "board": "ARR",
           "direction": "Uzhhorod",
           "planned": "17:20",
-          "expected": "18:32",
-          "delay": 72,
-          "cancelled": false
-        },
-        {
-          "train": "REX 8 (Zug-Nr. 2525)",
-          "board": "ARR",
-          "direction": "Bratislava hl.st.",
-          "planned": "17:46",
-          "expected": "17:58",
-          "delay": 12,
+          "expected": "19:12",
+          "delay": 112,
           "cancelled": false
         },
         {
@@ -30,8 +21,17 @@
           "board": "ARR",
           "direction": "Budapest-Keleti",
           "planned": "18:20",
-          "expected": "19:18",
-          "delay": 58,
+          "expected": "19:20",
+          "delay": 60,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25054)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "18:26",
+          "expected": "18:38",
+          "delay": 12,
           "cancelled": false
         },
         {
@@ -39,8 +39,17 @@
           "board": "DEP",
           "direction": "Wien Westbahnhof",
           "planned": "17:30",
-          "expected": "18:35",
-          "delay": 65,
+          "expected": "19:15",
+          "delay": 105,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25054)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "18:28",
+          "expected": "18:39",
+          "delay": 11,
           "cancelled": false
         },
         {
@@ -48,21 +57,30 @@
           "board": "DEP",
           "direction": "München Hbf Gl.5-10",
           "planned": "18:28",
-          "expected": "19:22",
-          "delay": 54,
+          "expected": "19:23",
+          "delay": 55,
           "cancelled": false
         },
         {
-          "train": "RJX19988",
+          "train": "NJ 40490",
           "board": "DEP",
-          "direction": "Innsbruck Hbf",
-          "planned": "18:28",
-          "expected": "19:22",
-          "delay": 54,
+          "direction": "Amsterdam Centraal",
+          "planned": "18:36",
+          "expected": "18:53",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 492",
+          "board": "DEP",
+          "direction": "Hamburg-Altona",
+          "planned": "18:36",
+          "expected": "18:53",
+          "delay": 17,
           "cancelled": false
         }
       ],
-      "records": 92,
+      "records": 100,
       "errors": []
     },
     {
@@ -75,12 +93,21 @@
           "board": "ARR",
           "direction": "Uzhhorod",
           "planned": "18:00",
-          "expected": "18:51",
-          "delay": 51,
+          "expected": "19:31",
+          "delay": 91,
           "cancelled": false
+        },
+        {
+          "train": "EC 341",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "19:00",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 95,
+      "records": 91,
       "errors": []
     },
     {
@@ -93,8 +120,8 @@
           "board": "ARR",
           "direction": "Uzhhorod",
           "planned": "17:36",
-          "expected": "18:39",
-          "delay": 63,
+          "expected": "19:19",
+          "delay": 103,
           "cancelled": false
         },
         {
@@ -107,21 +134,21 @@
           "cancelled": false
         },
         {
-          "train": "RJX19988",
+          "train": "EC 341",
           "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "18:33",
-          "expected": "19:26",
-          "delay": 53,
-          "cancelled": false
+          "direction": "Wien Westbahnhof",
+          "planned": "19:21",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         },
         {
           "train": "EC 146",
           "board": "DEP",
           "direction": "Wien Westbahnhof",
           "planned": "17:38",
-          "expected": "18:40",
-          "delay": 62,
+          "expected": "19:20",
+          "delay": 102,
           "cancelled": false
         },
         {
@@ -134,16 +161,25 @@
           "cancelled": false
         },
         {
-          "train": "RJX19988",
+          "train": "NJ 40490",
           "board": "DEP",
-          "direction": "Innsbruck Hbf",
-          "planned": "18:35",
-          "expected": "19:27",
-          "delay": 52,
+          "direction": "Amsterdam Centraal",
+          "planned": "18:44",
+          "expected": "18:59",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 492",
+          "board": "DEP",
+          "direction": "Hamburg-Altona",
+          "planned": "18:44",
+          "expected": "18:59",
+          "delay": 15,
           "cancelled": false
         }
       ],
-      "records": 129,
+      "records": 132,
       "errors": []
     },
     {

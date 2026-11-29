@@ -1,13 +1,23 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-29T02:28:01.660187+00:00",
+  "updated": "2026-11-29T03:22:58.035083+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 101,
+      "alerts": [
+        {
+          "train": "REX 8 (Zug-Nr. 2501)",
+          "board": "ARR",
+          "direction": "Bratislava hl.st.",
+          "planned": "05:46",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 119,
       "errors": []
     },
     {
@@ -15,7 +25,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 67,
+      "records": 88,
       "errors": []
     },
     {
@@ -23,7 +33,7 @@
       "id": "8100514",
       "status": "OK",
       "alerts": [],
-      "records": 105,
+      "records": 143,
       "errors": []
     },
     {
@@ -42,7 +52,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 8,
+      "records": 19,
       "errors": []
     }
   ]

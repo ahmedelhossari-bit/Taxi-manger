@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-29T07:55:21.384153+00:00",
+  "updated": "2026-11-29T08:43:08.424592+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,21 +8,12 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 8 (Zug-Nr. 2507)",
-          "board": "ARR",
-          "direction": "Bratislava hl.st.",
-          "planned": "08:46",
-          "expected": "08:57",
-          "delay": 11,
-          "cancelled": false
-        },
-        {
           "train": "NJ 40421",
           "board": "ARR",
           "direction": "Amsterdam Centraal",
           "planned": "09:48",
-          "expected": "10:33",
-          "delay": 45,
+          "expected": "10:35",
+          "delay": 47,
           "cancelled": false
         },
         {
@@ -30,8 +21,44 @@
           "board": "ARR",
           "direction": "Hamburg-Altona",
           "planned": "09:48",
-          "expected": "10:33",
-          "delay": 45,
+          "expected": "10:35",
+          "delay": 47,
+          "cancelled": false
+        },
+        {
+          "train": "R 81 (Zug-Nr. 2561)",
+          "board": "ARR",
+          "direction": "Marchegg Bahnhof",
+          "planned": "10:14",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJX19973",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "10:32",
+          "expected": "10:51",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 265",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "10:32",
+          "expected": "10:51",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 269",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "09:40",
+          "expected": "09:50",
+          "delay": 10,
           "cancelled": false
         }
       ],
@@ -43,7 +70,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 77,
+      "records": 76,
       "errors": []
     },
     {
@@ -56,8 +83,8 @@
           "board": "ARR",
           "direction": "Amsterdam Centraal",
           "planned": "09:39",
-          "expected": "10:28",
-          "delay": 49,
+          "expected": "10:32",
+          "delay": 53,
           "cancelled": false
         },
         {
@@ -65,12 +92,75 @@
           "board": "ARR",
           "direction": "Hamburg-Altona",
           "planned": "09:39",
-          "expected": "10:28",
-          "delay": 49,
+          "expected": "10:32",
+          "delay": 53,
           "cancelled": false
+        },
+        {
+          "train": "RJX19973",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "10:25",
+          "expected": "10:47",
+          "delay": 22,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 265",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "10:25",
+          "expected": "10:47",
+          "delay": 22,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25023)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "10:38",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJ 554",
+          "board": "DEP",
+          "direction": "Villach Hbf",
+          "planned": "09:31",
+          "expected": "09:43",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19973",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "10:27",
+          "expected": "10:48",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 265",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "10:27",
+          "expected": "10:48",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25023)",
+          "board": "DEP",
+          "direction": "Mödling",
+          "planned": "10:39",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 135,
+      "records": 128,
       "errors": []
     },
     {

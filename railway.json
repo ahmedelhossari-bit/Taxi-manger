@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-29T09:37:29.170464+00:00",
+  "updated": "2026-11-29T10:37:12.501523+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,51 +8,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "NJ 40421",
+          "train": "EC 140",
           "board": "ARR",
-          "direction": "Amsterdam Centraal",
-          "planned": "09:48",
-          "expected": "10:38",
-          "delay": 50,
+          "direction": "Nyiregyhaza",
+          "planned": "11:20",
+          "expected": "12:13",
+          "delay": 53,
           "cancelled": false
         },
         {
-          "train": "NJ 493",
+          "train": "IC 549",
           "board": "ARR",
-          "direction": "Hamburg-Altona",
-          "planned": "09:48",
-          "expected": "10:38",
-          "delay": 50,
+          "direction": "Wels Hbf",
+          "planned": "12:03",
+          "expected": "12:16",
+          "delay": 13,
           "cancelled": false
         },
         {
-          "train": "RJX19973",
-          "board": "ARR",
-          "direction": "Innsbruck Hbf",
-          "planned": "10:32",
-          "expected": "10:58",
-          "delay": 26,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 265",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "10:32",
-          "expected": "10:58",
-          "delay": 26,
+          "train": "EC 140",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "11:30",
+          "expected": "12:16",
+          "delay": 46,
           "cancelled": false
         }
       ],
-      "records": 97,
+      "records": 95,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 86,
+      "alerts": [
+        {
+          "train": "EC 140",
+          "board": "ARR",
+          "direction": "Nyiregyhaza",
+          "planned": "12:00",
+          "expected": "12:32",
+          "delay": 32,
+          "cancelled": false
+        }
+      ],
+      "records": 87,
       "errors": []
     },
     {
@@ -61,70 +62,79 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX19973",
+          "train": "RJX19981",
           "board": "ARR",
           "direction": "Innsbruck Hbf",
-          "planned": "10:25",
-          "expected": "10:53",
-          "delay": 28,
+          "planned": "11:25",
+          "expected": "11:37",
+          "delay": 12,
           "cancelled": false
         },
         {
-          "train": "RJX 265",
+          "train": "RJX 61",
           "board": "ARR",
           "direction": "München Hbf",
-          "planned": "10:25",
-          "expected": "10:53",
-          "delay": 28,
+          "planned": "11:25",
+          "expected": "11:37",
+          "delay": 12,
           "cancelled": false
         },
         {
-          "train": "S 80 (Zug-Nr. 25023)",
+          "train": "EC 140",
           "board": "ARR",
-          "direction": "Wien Aspern Nord Bahnhst",
-          "planned": "10:38",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Nyiregyhaza",
+          "planned": "11:36",
+          "expected": "12:20",
+          "delay": 44,
+          "cancelled": false
         },
         {
-          "train": "S 3 (Zug-Nr. 25026)",
+          "train": "IC 549",
           "board": "ARR",
-          "direction": "Mödling Bahnhof",
-          "planned": "11:20",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJX19973",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "10:27",
-          "expected": "10:54",
-          "delay": 27,
+          "direction": "Wels Hbf",
+          "planned": "11:56",
+          "expected": "12:12",
+          "delay": 16,
           "cancelled": false
         },
         {
-          "train": "RJX 265",
+          "train": "RJX19981",
           "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "10:27",
-          "expected": "10:54",
-          "delay": 27,
+          "direction": "Flughafen Wien",
+          "planned": "11:27",
+          "expected": "11:38",
+          "delay": 11,
           "cancelled": false
         },
         {
-          "train": "S 3 (Zug-Nr. 25023)",
+          "train": "RJX 61",
           "board": "DEP",
-          "direction": "Mödling",
-          "planned": "10:39",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Budapest-Keleti",
+          "planned": "11:27",
+          "expected": "11:38",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "EC 140",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "11:38",
+          "expected": "12:21",
+          "delay": 43,
+          "cancelled": false
+        },
+        {
+          "train": "IC 549",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "11:58",
+          "expected": "12:13",
+          "delay": 15,
+          "cancelled": false
         }
       ],
-      "records": 127,
+      "records": 131,
       "errors": []
     },
     {

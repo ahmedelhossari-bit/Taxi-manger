@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-29T17:58:18.543646+00:00",
+  "updated": "2026-11-29T18:44:24.360979+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,60 +8,49 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 1217",
+          "train": "RJX13479",
           "board": "ARR",
-          "direction": "München Hbf Gl.5-10",
-          "planned": "18:47",
-          "expected": "18:59",
+          "direction": "Bregenz Bahnhof",
+          "planned": "19:32",
+          "expected": "19:44",
           "delay": 12,
           "cancelled": false
         },
         {
-          "train": "RJX 165",
+          "train": "RJX 69",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "19:32",
+          "expected": "19:44",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "RJX13479",
           "board": "DEP",
-          "direction": "Budapest-Keleti",
-          "planned": "18:42",
-          "expected": "18:58",
-          "delay": 16,
+          "direction": "Flughafen Wien",
+          "planned": "19:40",
+          "expected": "19:53",
+          "delay": 13,
           "cancelled": false
         }
       ],
-      "records": 86,
+      "records": 81,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "WB 79219",
-          "board": "ARR",
-          "direction": "Innsbruck Hbf",
-          "planned": "18:52",
-          "expected": "19:02",
-          "delay": 10,
-          "cancelled": false
-        }
-      ],
-      "records": 87,
+      "alerts": [],
+      "records": 86,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "IC 743",
-          "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "18:56",
-          "expected": "19:06",
-          "delay": 10,
-          "cancelled": false
-        }
-      ],
+      "alerts": [],
       "records": 126,
       "errors": []
     },

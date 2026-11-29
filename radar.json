@@ -1,49 +1,95 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-11-29T12:24:20.900848+00:00",
+  "updated": "2026-11-29T13:38:24.414856+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 3,
-      "alertCause": "police activity",
-      "reasonId": 47,
-      "reasonName": "Polizeieinsatz",
-      "name": "I20261129-0018",
-      "parentName": "I20261129-0018",
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261129-0020-F01",
+      "parentName": "I20261129-0020",
       "priority": "1",
       "owner": "WL",
-      "title": "50B: Polizeieinsatz",
-      "description": "Linie 50B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-      "descriptionHTML": "<p>Linie 50B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+      "title": "38: Verkehrsunfall",
+      "description": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "50B: Polizeieinsatz",
-            "descriptionPlain": "Linie 50B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-            "descriptionHtml": "<p>Linie 50B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>"
+            "title": "38: Verkehrsunfall",
+            "descriptionPlain": "Linie 38: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 38: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-11-29T13:08:00.000+0100",
-        "resume": "2026-11-29T13:08:00.000+0100",
-        "created": "2026-11-29T13:09:00.000+0100",
-        "lastUpdate": "2026-11-29T13:09:00.000+0100"
+        "start": "2026-11-29T13:32:00.000+0100",
+        "resume": "2026-11-29T13:53:00.000+0100",
+        "created": "2026-11-29T13:53:00.000+0100",
+        "lastUpdate": "2026-11-29T13:53:00.000+0100"
+      },
+      "location": "Grinzinger Allee",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "38": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "38"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 138,
+          "lineName": "38",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261129-0022",
+      "parentName": "I20261129-0022",
+      "priority": "1",
+      "owner": "WL",
+      "title": "9: Verspätungen",
+      "description": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Line 9: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p><strong>Linie 9:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Line 9:</strong><br>Delays in both directions.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "9: Verspätungen",
+            "descriptionPlain": "Linie 9: Unregelmäßige Intervalle in beiden Richtungen. Line 9: Delays in both directions. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p><strong>Linie 9:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><strong>Line 9:</strong><br>Delays in both directions.</p><p>Grund: Schadhaftes Fahrzeug.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-11-29T14:21:00.000+0100",
+        "resume": "2026-11-29T14:21:00.000+0100",
+        "created": "2026-11-29T14:21:00.000+0100",
+        "lastUpdate": "2026-11-29T14:21:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "50B": "ptBusCity"
+          "9": "ptTram"
         }
       },
       "relatedLines": [
-        "50B"
+        "9"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 250,
-          "lineName": "50B",
-          "vehicleType": "ptBusCity"
+          "lineId": 109,
+          "lineName": "9",
+          "vehicleType": "ptTram"
         }
       ]
     },

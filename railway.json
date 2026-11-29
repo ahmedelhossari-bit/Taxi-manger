@@ -1,13 +1,59 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-29T19:38:27.812917+00:00",
+  "updated": "2026-11-29T20:29:48.839039+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 85,
+      "alerts": [
+        {
+          "train": "R 95 (Zug-Nr. 7432)",
+          "board": "ARR",
+          "direction": "Traiskirchen Aspangbahn Bahnhof",
+          "planned": "21:33",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "EC 107",
+          "board": "ARR",
+          "direction": "Warszawa Wschodnia",
+          "planned": "21:49",
+          "expected": "22:04",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 456",
+          "board": "ARR",
+          "direction": "Graz Hbf",
+          "planned": "22:07",
+          "expected": "22:20",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "EC 70",
+          "board": "ARR",
+          "direction": "Ljubljana",
+          "planned": "22:07",
+          "expected": "22:22",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 456",
+          "board": "DEP",
+          "direction": "Berlin Hbf (Tiefgeschoß)",
+          "planned": "22:10",
+          "expected": "22:23",
+          "delay": 13,
+          "cancelled": false
+        }
+      ],
+      "records": 93,
       "errors": []
     },
     {
@@ -15,7 +61,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 86,
+      "records": 79,
       "errors": []
     },
     {
@@ -24,25 +70,43 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX19957",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "20:27",
-          "expected": "20:38",
-          "delay": 11,
+          "train": "NJ 456",
+          "board": "ARR",
+          "direction": "Graz Hbf",
+          "planned": "22:00",
+          "expected": "22:16",
+          "delay": 16,
           "cancelled": false
         },
         {
-          "train": "RJX 167",
+          "train": "EC 70",
+          "board": "ARR",
+          "direction": "Ljubljana",
+          "planned": "22:00",
+          "expected": "22:18",
+          "delay": 18,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 456",
           "board": "DEP",
-          "direction": "Bratislava hl.st.",
-          "planned": "20:27",
-          "expected": "20:38",
-          "delay": 11,
+          "direction": "Berlin Hbf (Tiefgeschoß)",
+          "planned": "22:02",
+          "expected": "22:17",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "EC 70",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "22:02",
+          "expected": "22:19",
+          "delay": 17,
           "cancelled": false
         }
       ],
-      "records": 128,
+      "records": 137,
       "errors": []
     },
     {

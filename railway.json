@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-29T05:30:11.114867+00:00",
+  "updated": "2026-11-29T06:32:27.526114+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -12,12 +12,30 @@
           "board": "ARR",
           "direction": "Salzburg Hbf",
           "planned": "07:32",
-          "expected": "07:45",
-          "delay": 13,
+          "expected": "07:50",
+          "delay": 18,
+          "cancelled": false
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22210)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "07:49",
+          "expected": "08:07",
+          "delay": 18,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 769",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "07:42",
+          "expected": "07:53",
+          "delay": 11,
           "cancelled": false
         }
       ],
-      "records": 106,
+      "records": 107,
       "errors": []
     },
     {
@@ -25,7 +43,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 84,
+      "records": 88,
       "errors": []
     },
     {
@@ -38,8 +56,17 @@
           "board": "ARR",
           "direction": "Salzburg Hbf",
           "planned": "07:25",
-          "expected": "07:41",
-          "delay": 16,
+          "expected": "07:46",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22210)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "07:42",
+          "expected": "08:02",
+          "delay": 20,
           "cancelled": false
         },
         {
@@ -47,12 +74,21 @@
           "board": "DEP",
           "direction": "Flughafen Wien",
           "planned": "07:27",
-          "expected": "07:42",
-          "delay": 15,
+          "expected": "07:47",
+          "delay": 20,
+          "cancelled": false
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22210)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "07:44",
+          "expected": "08:04",
+          "delay": 20,
           "cancelled": false
         }
       ],
-      "records": 139,
+      "records": 137,
       "errors": []
     },
     {
@@ -70,7 +106,17 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [],
+      "alerts": [
+        {
+          "train": "RJX 769",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "07:57",
+          "expected": "08:07",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
       "records": 28,
       "errors": []
     }

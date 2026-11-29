@@ -1,13 +1,23 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-29T23:13:27.181281+00:00",
+  "updated": "2026-11-29T23:57:58.894464+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 37,
+      "alerts": [
+        {
+          "train": "REX 8 (Zug-Nr. 2540)",
+          "board": "DEP",
+          "direction": "Bratislava hl.st.",
+          "planned": "00:44",
+          "expected": "00:57",
+          "delay": 13,
+          "cancelled": false
+        }
+      ],
+      "records": 8,
       "errors": []
     },
     {
@@ -15,34 +25,15 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 34,
+      "records": 2,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "BB",
-          "board": "ARR",
-          "direction": "Wien Oper (Kärntner Ring/Lokalbahn)",
-          "planned": "00:13",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "BB",
-          "board": "DEP",
-          "direction": "Baden Josefsplatz",
-          "planned": "00:13",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        }
-      ],
-      "records": 66,
+      "alerts": [],
+      "records": 11,
       "errors": []
     },
     {
@@ -61,7 +52,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 15,
+      "records": 7,
       "errors": []
     }
   ]

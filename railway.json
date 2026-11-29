@@ -1,41 +1,13 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-29T18:44:24.360979+00:00",
+  "updated": "2026-11-29T19:38:27.812917+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "RJX13479",
-          "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "19:32",
-          "expected": "19:44",
-          "delay": 12,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 69",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "19:32",
-          "expected": "19:44",
-          "delay": 12,
-          "cancelled": false
-        },
-        {
-          "train": "RJX13479",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "19:40",
-          "expected": "19:53",
-          "delay": 13,
-          "cancelled": false
-        }
-      ],
-      "records": 81,
+      "alerts": [],
+      "records": 85,
       "errors": []
     },
     {
@@ -50,8 +22,27 @@
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 126,
+      "alerts": [
+        {
+          "train": "RJX19957",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "20:27",
+          "expected": "20:38",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 167",
+          "board": "DEP",
+          "direction": "Bratislava hl.st.",
+          "planned": "20:27",
+          "expected": "20:38",
+          "delay": 11,
+          "cancelled": false
+        }
+      ],
+      "records": 128,
       "errors": []
     },
     {
@@ -70,7 +61,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 29,
+      "records": 28,
       "errors": []
     }
   ]

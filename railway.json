@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-30T18:38:35.581987+00:00",
+  "updated": "2026-11-30T19:47:05.669177+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,43 +8,51 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 207",
+          "train": "RJX19957",
           "board": "ARR",
-          "direction": "Krakow Glowny",
-          "planned": "19:49",
-          "expected": "20:02",
-          "delay": 13,
+          "direction": "Innsbruck Hbf",
+          "planned": "20:32",
+          "expected": "21:07",
+          "delay": 35,
           "cancelled": false
         },
         {
-          "train": "EC 207",
+          "train": "RJX 167",
+          "board": "ARR",
+          "direction": "Sargans",
+          "planned": "20:32",
+          "expected": "21:07",
+          "delay": 35,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19957",
           "board": "DEP",
-          "direction": "Graz Hbf",
-          "planned": "19:53",
-          "expected": "20:06",
-          "delay": 13,
+          "direction": "Flughafen Wien",
+          "planned": "20:40",
+          "expected": "21:11",
+          "delay": 31,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 167",
+          "board": "DEP",
+          "direction": "Bratislava hl.st.",
+          "planned": "20:42",
+          "expected": "21:09",
+          "delay": 27,
           "cancelled": false
         }
       ],
-      "records": 86,
+      "records": 88,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "S 50 (Zug-Nr. 20161)",
-          "board": "ARR",
-          "direction": "Tullnerbach-Pressbaum Bahnhof",
-          "planned": "19:48",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        }
-      ],
-      "records": 78,
+      "alerts": [],
+      "records": 75,
       "errors": []
     },
     {
@@ -53,25 +61,61 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 207",
+          "train": "RJX19957",
           "board": "ARR",
-          "direction": "Krakow Glowny",
-          "planned": "19:58",
-          "expected": "20:10",
-          "delay": 12,
+          "direction": "Innsbruck Hbf",
+          "planned": "20:25",
+          "expected": "21:02",
+          "delay": 37,
           "cancelled": false
         },
         {
-          "train": "EC 207",
+          "train": "RJX 167",
+          "board": "ARR",
+          "direction": "Sargans",
+          "planned": "20:25",
+          "expected": "21:02",
+          "delay": 37,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19961",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "21:25",
+          "expected": "21:35",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 261",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "21:25",
+          "expected": "21:35",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19957",
           "board": "DEP",
-          "direction": "Graz Hbf",
-          "planned": "20:00",
-          "expected": "20:11",
-          "delay": 11,
+          "direction": "Flughafen Wien",
+          "planned": "20:27",
+          "expected": "21:03",
+          "delay": 36,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 167",
+          "board": "DEP",
+          "direction": "Bratislava hl.st.",
+          "planned": "20:27",
+          "expected": "21:03",
+          "delay": 36,
           "cancelled": false
         }
       ],
-      "records": 123,
+      "records": 129,
       "errors": []
     },
     {
@@ -95,12 +139,12 @@
           "board": "ARR",
           "direction": "Innsbruck Hbf",
           "planned": "20:57",
-          "expected": "21:15",
-          "delay": 18,
+          "expected": "21:25",
+          "delay": 28,
           "cancelled": false
         }
       ],
-      "records": 32,
+      "records": 31,
       "errors": []
     }
   ]

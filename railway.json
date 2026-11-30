@@ -1,85 +1,39 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-11-30T12:40:49.075952+00:00",
+  "updated": "2026-11-30T14:03:49.805544+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "IC 646",
-          "board": "ARR",
-          "direction": "Flughafen Wien Bahnhof",
-          "planned": "13:48",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "EC 103",
-          "board": "ARR",
-          "direction": "Warszawa Wschodnia",
-          "planned": "13:49",
-          "expected": "14:06",
-          "delay": 17,
-          "cancelled": false
-        },
-        {
-          "train": "EC 102",
-          "board": "ARR",
-          "direction": "Wien Westbahnhof",
-          "planned": "13:58",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJ 250",
-          "board": "DEP",
-          "direction": "Berlin Hbf (Tiefgeschoß)",
-          "planned": "13:10",
-          "expected": "13:40",
-          "delay": 30,
-          "cancelled": false
-        }
-      ],
-      "records": 84,
+      "alerts": [],
+      "records": 85,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 77,
+      "alerts": [
+        {
+          "train": "REX 51 (Zug-Nr. 1639)",
+          "board": "ARR",
+          "direction": "St.Pölten Hbf",
+          "planned": "15:07",
+          "expected": "15:17",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 79,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "EC 102",
-          "board": "ARR",
-          "direction": "Wien Westbahnhof",
-          "planned": "13:51",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "EC 102",
-          "board": "DEP",
-          "direction": "Warszawa Wschodnia",
-          "planned": "13:53",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        }
-      ],
-      "records": 117,
+      "alerts": [],
+      "records": 127,
       "errors": []
     },
     {

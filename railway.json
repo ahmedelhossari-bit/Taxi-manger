@@ -1,13 +1,41 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-01T03:18:19.263107+00:00",
+  "updated": "2026-12-01T05:36:38.550804+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 94,
+      "alerts": [
+        {
+          "train": "REX 6 (Zug-Nr. 7605)",
+          "board": "ARR",
+          "direction": "Deutschkreutz Bahnhof",
+          "planned": "06:37",
+          "expected": "06:47",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7805)",
+          "board": "ARR",
+          "direction": "Wulkaprodersdorf Bahnhof",
+          "planned": "06:37",
+          "expected": "06:47",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22715)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "06:45",
+          "expected": "06:59",
+          "delay": 14,
+          "cancelled": false
+        }
+      ],
+      "records": 87,
       "errors": []
     },
     {
@@ -15,15 +43,70 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 63,
+      "records": 76,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 139,
+      "alerts": [
+        {
+          "train": "REX 6 (Zug-Nr. 7605)",
+          "board": "ARR",
+          "direction": "Deutschkreutz Bahnhof",
+          "planned": "06:29",
+          "expected": "06:43",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7805)",
+          "board": "ARR",
+          "direction": "Wulkaprodersdorf Bahnhof",
+          "planned": "06:29",
+          "expected": "06:43",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22715)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "06:38",
+          "expected": "06:55",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "REX 6 (Zug-Nr. 7605)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "06:31",
+          "expected": "06:44",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7805)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "06:31",
+          "expected": "06:44",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22715)",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "06:40",
+          "expected": "06:56",
+          "delay": 16,
+          "cancelled": false
+        }
+      ],
+      "records": 116,
       "errors": []
     },
     {
@@ -42,7 +125,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 24,
+      "records": 31,
       "errors": []
     }
   ]

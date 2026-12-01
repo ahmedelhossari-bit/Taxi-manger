@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-01T07:51:49.539544+00:00",
+  "updated": "2026-12-01T10:27:35.375839+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,32 +8,151 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 8 (Zug-Nr. 2507)",
+          "train": "RJX19981",
           "board": "ARR",
-          "direction": "Bratislava hl.st.",
-          "planned": "08:46",
-          "expected": "08:56",
-          "delay": 10,
+          "direction": "Bregenz Bahnhof",
+          "planned": "11:32",
+          "expected": "11:49",
+          "delay": 17,
           "cancelled": false
+        },
+        {
+          "train": "RJX 61",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "11:32",
+          "expected": "11:49",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 61",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "11:40",
+          "expected": "11:52",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19981",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "11:42",
+          "expected": "11:54",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22931)",
+          "board": "DEP",
+          "direction": "Payerbach-Reichenau",
+          "planned": "11:55",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 88,
+      "records": 84,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 89,
+      "alerts": [
+        {
+          "train": "CJX 5 (Zug-Nr. 1919)",
+          "board": "ARR",
+          "direction": "Amstetten NÖ Bahnhof",
+          "planned": "11:42",
+          "expected": "11:58",
+          "delay": 16,
+          "cancelled": false
+        },
+        {
+          "train": "WB 961",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "11:52",
+          "expected": "12:14",
+          "delay": 22,
+          "cancelled": false
+        }
+      ],
+      "records": 77,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 134,
+      "alerts": [
+        {
+          "train": "RJX19981",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "11:25",
+          "expected": "11:45",
+          "delay": 20,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 61",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "11:25",
+          "expected": "11:45",
+          "delay": 20,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22924)",
+          "board": "ARR",
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "11:57",
+          "expected": "12:11",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22931)",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 1-2)",
+          "planned": "12:00",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJX19981",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "11:27",
+          "expected": "11:46",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 61",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "11:27",
+          "expected": "11:46",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22924)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "11:58",
+          "expected": "12:12",
+          "delay": 14,
+          "cancelled": false
+        }
+      ],
+      "records": 117,
       "errors": []
     },
     {
@@ -51,8 +170,18 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [],
-      "records": 28,
+      "alerts": [
+        {
+          "train": "RJX19981",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "11:57",
+          "expected": "12:07",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 29,
       "errors": []
     }
   ]

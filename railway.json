@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-02T11:56:25.256918+00:00",
+  "updated": "2026-12-02T13:52:32.569437+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,16 +8,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "ICE 1211",
+          "train": "RJX 186",
           "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "12:47",
-          "expected": "13:29",
-          "delay": 42,
+          "direction": "Bolzano/Bozen",
+          "planned": "14:32",
+          "expected": "15:16",
+          "delay": 44,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 161",
+          "board": "ARR",
+          "direction": "Zürich HB",
+          "planned": "14:32",
+          "expected": "15:16",
+          "delay": 44,
+          "cancelled": false
+        },
+        {
+          "train": "RJ 251",
+          "board": "ARR",
+          "direction": "Berlin Hbf (Tiefgeschoß)",
+          "planned": "14:54",
+          "expected": "15:39",
+          "delay": 45,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22340)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "15:00",
+          "expected": "15:28",
+          "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22340)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "15:02",
+          "expected": "15:29",
+          "delay": 27,
           "cancelled": false
         }
       ],
-      "records": 79,
+      "records": 85,
       "errors": []
     },
     {
@@ -25,7 +61,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 80,
+      "records": 78,
       "errors": []
     },
     {
@@ -34,61 +70,97 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "ICE 1211",
+          "train": "RJX 186",
+          "board": "ARR",
+          "direction": "Bolzano/Bozen",
+          "planned": "14:25",
+          "expected": "15:12",
+          "delay": 47,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 161",
+          "board": "ARR",
+          "direction": "Zürich HB",
+          "planned": "14:25",
+          "expected": "15:12",
+          "delay": 47,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22340)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "14:52",
+          "expected": "15:22",
+          "delay": 30,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19985",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "15:25",
+          "expected": "15:46",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 65",
           "board": "ARR",
           "direction": "München Hbf",
-          "planned": "12:40",
-          "expected": "13:26",
+          "planned": "15:25",
+          "expected": "15:46",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 186",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "14:27",
+          "expected": "15:13",
           "delay": 46,
           "cancelled": false
         },
         {
-          "train": "RJX 63",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "13:25",
-          "expected": "13:59",
-          "delay": 34,
-          "cancelled": false
-        },
-        {
-          "train": "RJX19983",
-          "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "13:25",
-          "expected": "13:59",
-          "delay": 34,
-          "cancelled": false
-        },
-        {
-          "train": "ICE 1211",
+          "train": "RJX 161",
           "board": "DEP",
           "direction": "Wien Hbf",
-          "planned": "12:42",
-          "expected": "13:26",
-          "delay": 44,
+          "planned": "14:27",
+          "expected": "15:13",
+          "delay": 46,
           "cancelled": false
         },
         {
-          "train": "RJX 63",
+          "train": "REX 1 (Zug-Nr. 22340)",
           "board": "DEP",
-          "direction": "Budapest-Keleti",
-          "planned": "13:27",
-          "expected": "14:00",
-          "delay": 33,
+          "direction": "Breclav",
+          "planned": "14:54",
+          "expected": "15:23",
+          "delay": 29,
           "cancelled": false
         },
         {
-          "train": "RJX19983",
+          "train": "RJX19985",
           "board": "DEP",
           "direction": "Flughafen Wien",
-          "planned": "13:27",
-          "expected": "14:00",
-          "delay": 33,
+          "planned": "15:27",
+          "expected": "15:47",
+          "delay": 20,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 65",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "15:27",
+          "expected": "15:47",
+          "delay": 20,
           "cancelled": false
         }
       ],
-      "records": 124,
+      "records": 119,
       "errors": []
     },
     {
@@ -107,7 +179,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 28,
+      "records": 30,
       "errors": []
     }
   ]

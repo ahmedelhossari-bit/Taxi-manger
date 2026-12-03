@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-03T04:26:08.772438+00:00",
+  "updated": "2026-12-03T06:55:59.928028+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,42 +8,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 1 (Zug-Nr. 22304)",
+          "train": "REX 6 (Zug-Nr. 7710)",
+          "board": "ARR",
+          "direction": "Bratislava-Petrzalka",
+          "planned": "07:45",
+          "expected": "07:56",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 28180)",
           "board": "ARR",
           "direction": "Wr.Neustadt Hbf",
-          "planned": "06:02",
+          "planned": "08:09",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "CJX 9 (Zug-Nr. 22900)",
-          "board": "ARR",
-          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
-          "planned": "06:05",
-          "expected": "06:22",
-          "delay": 17,
-          "cancelled": false
-        },
-        {
-          "train": "REX 1 (Zug-Nr. 22304)",
+          "train": "S 1 (Zug-Nr. 28319)",
           "board": "DEP",
-          "direction": "Breclav",
-          "planned": "06:04",
+          "direction": "Wien Liesing",
+          "planned": "08:17",
           "expected": null,
           "delay": null,
           "cancelled": true
         }
       ],
-      "records": 87,
+      "records": 93,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 71,
+      "alerts": [
+        {
+          "train": "REX 50 (Zug-Nr. 2085)",
+          "board": "ARR",
+          "direction": "St.Pölten Hbf",
+          "planned": "07:45",
+          "expected": "08:00",
+          "delay": 15,
+          "cancelled": false
+        }
+      ],
+      "records": 80,
       "errors": []
     },
     {
@@ -52,52 +62,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 1 (Zug-Nr. 22304)",
+          "train": "REX 1 (Zug-Nr. 22312)",
           "board": "ARR",
           "direction": "Wr.Neustadt Hbf",
-          "planned": "05:56",
+          "planned": "07:56",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "CJX 9 (Zug-Nr. 22900)",
+          "train": "S 3 (Zug-Nr. 28180)",
           "board": "ARR",
-          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
-          "planned": "05:58",
-          "expected": "06:17",
-          "delay": 19,
-          "cancelled": false
-        },
-        {
-          "train": "REX 1 (Zug-Nr. 22305)",
-          "board": "DEP",
           "direction": "Wr.Neustadt Hbf",
-          "planned": "05:37",
+          "planned": "08:02",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "REX 1 (Zug-Nr. 22304)",
-          "board": "DEP",
-          "direction": "Breclav",
-          "planned": "05:57",
+          "train": "S 1 (Zug-Nr. 28319)",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 1-2)",
+          "planned": "08:22",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "CJX 9 (Zug-Nr. 22900)",
+          "train": "S 3 (Zug-Nr. 28180)",
           "board": "DEP",
           "direction": "Wien Hbf",
-          "planned": "06:00",
-          "expected": "06:18",
-          "delay": 18,
-          "cancelled": false
+          "planned": "08:03",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "S 1 (Zug-Nr. 28319)",
+          "board": "DEP",
+          "direction": "Wien Liesing",
+          "planned": "08:24",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 133,
+      "records": 128,
       "errors": []
     },
     {
@@ -116,7 +126,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 28,
+      "records": 29,
       "errors": []
     }
   ]

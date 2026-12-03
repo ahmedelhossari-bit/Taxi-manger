@@ -1,13 +1,41 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-03T01:54:19.106519+00:00",
+  "updated": "2026-12-03T04:26:08.772438+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 15,
+      "alerts": [
+        {
+          "train": "REX 1 (Zug-Nr. 22304)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "06:02",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22900)",
+          "board": "ARR",
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "06:05",
+          "expected": "06:22",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22304)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "06:04",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 87,
       "errors": []
     },
     {
@@ -15,15 +43,61 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 7,
+      "records": 71,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 28,
+      "alerts": [
+        {
+          "train": "REX 1 (Zug-Nr. 22304)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "05:56",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22900)",
+          "board": "ARR",
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "05:58",
+          "expected": "06:17",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22305)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "05:37",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22304)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "05:57",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22900)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "06:00",
+          "expected": "06:18",
+          "delay": 18,
+          "cancelled": false
+        }
+      ],
+      "records": 133,
       "errors": []
     },
     {
@@ -42,7 +116,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 8,
+      "records": 28,
       "errors": []
     }
   ]

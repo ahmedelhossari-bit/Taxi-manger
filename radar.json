@@ -1,7 +1,56 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-03T00:40:21.148365+00:00",
+  "updated": "2026-12-03T03:19:29.496536+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261203-0001-F01",
+      "parentName": "I20261203-0001",
+      "priority": "1",
+      "owner": "WL",
+      "title": "N20: Falschparker",
+      "description": "Linie N20: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie N20: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "N20: Falschparker",
+            "descriptionPlain": "Linie N20: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie N20: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-03T03:25:00.000+0100",
+        "end": "2026-12-03T04:17:00.000+0100",
+        "resume": "2026-12-03T04:17:00.000+0100",
+        "created": "2026-12-03T03:33:00.000+0100",
+        "lastUpdate": "2026-12-03T04:17:00.000+0100"
+      },
+      "status": "resolved",
+      "attributes": {
+        "relatedLineTypes": {
+          "N20": "ptBusNight"
+        }
+      },
+      "relatedLines": [
+        "N20"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 520,
+          "lineName": "N20",
+          "vehicleType": "ptBusNight"
+        }
+      ],
+      "relatedStops": [
+        1513
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 2,
       "alertCauseId": 45,

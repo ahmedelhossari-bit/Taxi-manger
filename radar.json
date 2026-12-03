@@ -1,54 +1,98 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-03T03:19:29.496536+00:00",
+  "updated": "2026-12-03T05:46:47.567528+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 71,
-      "alertCause": "vehicle on the line",
-      "reasonId": 25,
-      "reasonName": "Falschparker",
-      "name": "I20261203-0001-F01",
-      "parentName": "I20261203-0001",
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261203-0004",
+      "parentName": "I20261203-0004",
       "priority": "1",
       "owner": "WL",
-      "title": "N20: Falschparker",
-      "description": "Linie N20: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie N20: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "title": "U2: Schadhaftes Fahrzeug",
+      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
       "languages": [
         {
           "de": {
-            "title": "N20: Falschparker",
-            "descriptionPlain": "Linie N20: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie N20: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+            "title": "U2: Schadhaftes Fahrzeug",
+            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-03T03:25:00.000+0100",
-        "end": "2026-12-03T04:17:00.000+0100",
-        "resume": "2026-12-03T04:17:00.000+0100",
-        "created": "2026-12-03T03:33:00.000+0100",
-        "lastUpdate": "2026-12-03T04:17:00.000+0100"
+        "start": "2026-12-03T06:01:00.000+0100",
+        "resume": "2026-12-03T06:01:00.000+0100",
+        "created": "2026-12-03T06:03:00.000+0100",
+        "lastUpdate": "2026-12-03T06:03:00.000+0100"
       },
-      "status": "resolved",
+      "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "N20": "ptBusNight"
+          "U2": "ptMetro"
         }
       },
       "relatedLines": [
-        "N20"
+        "U2"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 520,
-          "lineName": "N20",
-          "vehicleType": "ptBusNight"
+          "lineId": 302,
+          "lineName": "U2",
+          "vehicleType": "ptMetro"
         }
       ],
       "relatedStops": [
-        1513
+        4278
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 41,
+      "alertCause": "traffic management system failure",
+      "reasonId": 32,
+      "reasonName": "Stellwerksstörung",
+      "name": "I20261203-0005",
+      "parentName": "I20261203-0005",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U6: Stellwerksstörung",
+      "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Stellwerksstörung.",
+      "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Stellwerksstörung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U6: Stellwerksstörung",
+            "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Stellwerksstörung.",
+            "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Stellwerksstörung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-03T06:03:00.000+0100",
+        "resume": "2026-12-03T06:03:00.000+0100",
+        "created": "2026-12-03T06:05:00.000+0100",
+        "lastUpdate": "2026-12-03T06:05:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U6": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U6"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 306,
+          "lineName": "U6",
+          "vehicleType": "ptMetro"
+        }
       ]
     },
     {
@@ -95,6 +139,54 @@
           "lineName": "1",
           "vehicleType": "ptTram"
         }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261203-0007-F01",
+      "parentName": "I20261203-0007",
+      "priority": "1",
+      "owner": "WL",
+      "title": "70A: Falschparker",
+      "description": "Linie 70A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 70A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "70A: Falschparker",
+            "descriptionPlain": "Linie 70A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 70A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-03T06:22:00.000+0100",
+        "resume": "2026-12-03T06:29:00.000+0100",
+        "created": "2026-12-03T06:29:00.000+0100",
+        "lastUpdate": "2026-12-03T06:29:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "70A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "70A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 470,
+          "lineName": "70A",
+          "vehicleType": "ptBusCity"
+        }
+      ],
+      "relatedStops": [
+        3391
       ]
     },
     {
@@ -264,167 +356,6 @@
       ],
       "relatedStops": [
         293
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2379-626",
-      "parentName": "R2379-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Busse halten\nBessemerstraße 1-3",
-      "description": "Busse halten\nBessemerstraße 1-3",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-03T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2379
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2373-126",
-      "parentName": "R2373-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Züge halten in\nTokiostraße",
-      "description": "Züge halten in\nTokiostraße",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-03T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2373-127",
-      "parentName": "R2373-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linie 25 in\nTokiostraße benützen",
-      "description": "Linie 25 in\nTokiostraße benützen",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-03T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2373-125",
-      "parentName": "R2373-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Züge halten\nDonaufelder Straße 175-177",
-      "description": "Züge halten\nDonaufelder Straße 175-177",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-03T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2372-125",
-      "parentName": "R2372-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-03T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2372
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2371-125",
-      "parentName": "R2371-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-03T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2371
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2558-125",
-      "parentName": "R2558-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-03T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2558
       ]
     },
     {
@@ -617,29 +548,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2343-626",
-      "parentName": "R2343-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-03T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2343
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2343-125",
       "parentName": "R2343-125",
       "priority": "1",
@@ -663,21 +571,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2370-125",
-      "parentName": "R2370-125",
+      "name": "R2343-626",
+      "parentName": "R2343-626",
       "priority": "1",
       "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
         "end": "2026-12-03T23:59:59.000+0100"
       },
       "relatedLines": [
-        "25"
+        "26E"
       ],
       "relatedStops": [
-        2370
+        2343
       ]
     },
     {
@@ -709,12 +617,104 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2345-127",
-      "parentName": "R2345-127",
+      "name": "R2370-125",
+      "parentName": "R2370-125",
       "priority": "1",
       "owner": "WL",
-      "title": "Züge halten bei\nLinie 31",
-      "description": "Züge halten bei\nLinie 31",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2370
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2371-125",
+      "parentName": "R2371-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2371
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2372-125",
+      "parentName": "R2372-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2372
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-125",
+      "parentName": "R2373-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten\nDonaufelder Straße 175-177",
+      "description": "Züge halten\nDonaufelder Straße 175-177",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2373
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-127",
+      "parentName": "R2373-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linie 25 in\nTokiostraße benützen",
+      "description": "Linie 25 in\nTokiostraße benützen",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
         "end": "2026-12-03T23:59:59.000+0100"
@@ -723,7 +723,30 @@
         "27"
       ],
       "relatedStops": [
-        2345
+        2373
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-126",
+      "parentName": "R2373-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten in\nTokiostraße",
+      "description": "Züge halten in\nTokiostraße",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2373
       ]
     },
     {
@@ -755,6 +778,75 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2379-626",
+      "parentName": "R2379-626",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Busse halten\nBessemerstraße 1-3",
+      "description": "Busse halten\nBessemerstraße 1-3",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26E"
+      ],
+      "relatedStops": [
+        2379
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2345-127",
+      "parentName": "R2345-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten bei\nLinie 31",
+      "description": "Züge halten bei\nLinie 31",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        2345
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2558-125",
+      "parentName": "R2558-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2558
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R3886-480",
       "parentName": "R3886-480",
       "priority": "1",
@@ -778,110 +870,18 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1718-508",
-      "parentName": "R1718-508",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nBusse halten Aßmayergasse 48 bei Linie 59A",
-      "description": "Gleisbauarbeiten\nBusse halten Aßmayergasse 48 bei Linie 59A",
-      "time": {
-        "start": "2026-12-03T00:45:27.000+0100",
-        "end": "2026-12-03T04:45:00.000+0100"
-      },
-      "relatedLines": [
-        "N8"
-      ],
-      "relatedStops": [
-        1718
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1749-508",
-      "parentName": "R1749-508",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nBusse halten Aßmayergasse nach Flurschützstraße bei Linie 59A",
-      "description": "Gleisbauarbeiten\nBusse halten Aßmayergasse nach Flurschützstraße bei Linie 59A",
-      "time": {
-        "start": "2026-12-03T00:45:27.000+0100",
-        "end": "2026-12-03T05:15:00.000+0100"
-      },
-      "relatedLines": [
-        "N8"
-      ],
-      "relatedStops": [
-        1749
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R407-506",
-      "parentName": "R407-506",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Bauarbeiten\nBusse halten Quellenstraße 189",
-      "description": "Bauarbeiten\nBusse halten Quellenstraße 189",
-      "time": {
-        "start": "2026-12-03T00:54:26.000+0100",
-        "end": "2026-12-03T05:04:00.000+0100"
-      },
-      "relatedLines": [
-        "N6"
-      ],
-      "relatedStops": [
-        407
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R402-506",
-      "parentName": "R402-506",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
-      "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
-      "time": {
-        "start": "2026-12-03T00:55:26.000+0100",
-        "end": "2026-12-03T05:05:00.000+0100"
-      },
-      "relatedLines": [
-        "N6"
-      ],
-      "relatedStops": [
-        402
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1974-566",
-      "parentName": "R1974-566",
+      "name": "R1974-466",
+      "parentName": "R1974-466",
       "priority": "1",
       "owner": "WL",
       "title": "Bauarbeiten\nBusse halten Salvatorianerplatz",
       "description": "Bauarbeiten\nBusse halten Salvatorianerplatz",
       "time": {
-        "start": "2026-12-03T01:00:01.000+0100",
-        "end": "2026-12-03T04:20:00.000+0100"
+        "start": "2026-12-03T04:40:09.000+0100",
+        "end": "2026-12-04T01:00:00.000+0100"
       },
       "relatedLines": [
-        "N66"
+        "66A"
       ],
       "relatedStops": [
         1974
@@ -893,90 +893,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2371-520",
-      "parentName": "R2371-520",
+      "name": "R1199-205",
+      "parentName": "R1199-205",
       "priority": "1",
       "owner": "WL",
-      "title": "Bauarbeiten\nBusse halten Donaufelder Straße 40-42",
-      "description": "Bauarbeiten\nBusse halten Donaufelder Straße 40-42",
+      "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
+      "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
       "time": {
-        "start": "2026-12-03T01:10:00.000+0100",
-        "end": "2026-12-03T04:50:00.000+0100"
+        "start": "2026-12-03T04:45:08.000+0100",
+        "end": "2026-12-03T23:59:59.000+0100"
       },
       "relatedLines": [
-        "N20"
+        "5B"
       ],
       "relatedStops": [
-        2371
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2372-520",
-      "parentName": "R2372-520",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nBusse halten auf der Hauptfahrbahn",
-      "description": "Gleisbauarbeiten\nBusse halten auf der Hauptfahrbahn",
-      "time": {
-        "start": "2026-12-03T01:16:01.000+0100",
-        "end": "2026-12-03T04:52:00.000+0100"
-      },
-      "relatedLines": [
-        "N20"
-      ],
-      "relatedStops": [
-        2372
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2378-520",
-      "parentName": "R2378-520",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
-      "description": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
-      "time": {
-        "start": "2026-12-03T01:30:02.000+0100",
-        "end": "2026-12-03T04:35:00.000+0100"
-      },
-      "relatedLines": [
-        "N20"
-      ],
-      "relatedStops": [
-        2378
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2379-520",
-      "parentName": "R2379-520",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
-      "description": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
-      "time": {
-        "start": "2026-12-03T01:30:02.000+0100",
-        "end": "2026-12-03T04:35:00.000+0100"
-      },
-      "relatedLines": [
-        "N20"
-      ],
-      "relatedStops": [
-        2379
+        1199
       ]
     },
     {

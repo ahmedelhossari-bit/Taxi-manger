@@ -1,49 +1,60 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-04T16:38:45.276076+00:00",
+  "updated": "2026-12-04T17:39:21.550792+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
-      "status": "OK",
+      "status": "PARTIAL",
       "alerts": [
         {
-          "train": "WB 1006",
+          "train": "REX 6 (Zug-Nr. 7629)",
           "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "17:45",
-          "expected": "17:58",
-          "delay": 13,
+          "direction": "Deutschkreutz Bahnhof",
+          "planned": "18:37",
+          "expected": "18:47",
+          "delay": 10,
           "cancelled": false
         },
         {
-          "train": "REX 64 (Zug-Nr. 2655)",
-          "board": "DEP",
-          "direction": "Eisenstadt",
-          "planned": "17:18",
-          "expected": "17:43",
-          "delay": 25,
+          "train": "REX 65 (Zug-Nr. 7829)",
+          "board": "ARR",
+          "direction": "Eisenstadt Bahnhof",
+          "planned": "18:37",
+          "expected": "18:47",
+          "delay": 10,
           "cancelled": false
         },
         {
-          "train": "REX 63 (Zug-Nr. 7955)",
-          "board": "DEP",
+          "train": "REX 64 (Zug-Nr. 2654)",
+          "board": "ARR",
+          "direction": "Eisenstadt Bahnhof",
+          "planned": "18:42",
+          "expected": "18:58",
+          "delay": 16,
+          "cancelled": false
+        },
+        {
+          "train": "REX 63 (Zug-Nr. 7954)",
+          "board": "ARR",
           "direction": "Fertöszentmiklós",
-          "planned": "17:18",
-          "expected": "17:43",
-          "delay": 25,
+          "planned": "18:42",
+          "expected": "18:58",
+          "delay": 16,
           "cancelled": false
         }
       ],
-      "records": 86,
-      "errors": []
+      "records": 37,
+      "errors": [
+        "{'meth': 'StationBoard', 'err': 'FAIL', 'errTxt': 'HCI Service: request failed', 'errTxtOut': 'Während der Suche ist ein interner Fehler aufgetreten'}"
+      ]
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 78,
+      "records": 71,
       "errors": []
     },
     {
@@ -52,88 +63,169 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 6 (Zug-Nr. 7627)",
+          "train": "REX 6 (Zug-Nr. 7629)",
           "board": "ARR",
           "direction": "Deutschkreutz Bahnhof",
-          "planned": "17:29",
-          "expected": "17:41",
-          "delay": 12,
+          "planned": "18:29",
+          "expected": "18:43",
+          "delay": 14,
           "cancelled": false
         },
         {
-          "train": "REX 65 (Zug-Nr. 7827)",
+          "train": "REX 65 (Zug-Nr. 7829)",
           "board": "ARR",
           "direction": "Eisenstadt Bahnhof",
-          "planned": "17:29",
-          "expected": "17:41",
+          "planned": "18:29",
+          "expected": "18:43",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19988",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "18:33",
+          "expected": "18:45",
           "delay": 12,
           "cancelled": false
         },
         {
-          "train": "WB 1006",
+          "train": "RJX 68",
           "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "17:38",
-          "expected": "17:54",
-          "delay": 16,
+          "direction": "Budapest-Keleti",
+          "planned": "18:33",
+          "expected": "18:45",
+          "delay": 12,
           "cancelled": false
         },
         {
-          "train": "S 80 (Zug-Nr. 25051)",
+          "train": "BB",
           "board": "ARR",
-          "direction": "Wien Aspern Nord Bahnhst",
-          "planned": "17:38",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "REX 6 (Zug-Nr. 7627)",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "17:31",
-          "expected": "17:42",
+          "direction": "Wien Oper (Kärntner Ring/Lokalbahn)",
+          "planned": "18:34",
+          "expected": "18:45",
           "delay": 11,
           "cancelled": false
         },
         {
-          "train": "REX 65 (Zug-Nr. 7827)",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "17:31",
-          "expected": "17:42",
-          "delay": 11,
+          "train": "BB",
+          "board": "ARR",
+          "direction": "Wr.Neudorf Bahnhof (Badner Bahn)",
+          "planned": "18:36",
+          "expected": "18:46",
+          "delay": 10,
           "cancelled": false
         },
         {
-          "train": "REX 65 (Zug-Nr. 7827)",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "17:31",
-          "expected": "17:42",
-          "delay": 11,
-          "cancelled": false
-        },
-        {
-          "train": "S 3 (Zug-Nr. 25051)",
-          "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "17:39",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "WB 1006",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "17:40",
-          "expected": "17:55",
+          "train": "BB",
+          "board": "ARR",
+          "direction": "Wien Oper (Kärntner Ring/Lokalbahn)",
+          "planned": "18:41",
+          "expected": "18:56",
           "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "BB",
+          "board": "ARR",
+          "direction": "Wien Oper (Kärntner Ring/Lokalbahn)",
+          "planned": "18:49",
+          "expected": "19:08",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "BB",
+          "board": "ARR",
+          "direction": "Wien Oper (Kärntner Ring/Lokalbahn)",
+          "planned": "18:56",
+          "expected": "19:10",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "REX 6 (Zug-Nr. 7629)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "18:31",
+          "expected": "18:44",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7829)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "18:31",
+          "expected": "18:44",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "BB",
+          "board": "DEP",
+          "direction": "Wiener Neudorf",
+          "planned": "18:34",
+          "expected": "18:45",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19988",
+          "board": "DEP",
+          "direction": "Innsbruck Hbf",
+          "planned": "18:35",
+          "expected": "18:46",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 68",
+          "board": "DEP",
+          "direction": "München Hbf Gl.5-10",
+          "planned": "18:35",
+          "expected": "18:46",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "BB",
+          "board": "DEP",
+          "direction": "Wien Oper/Karlsplatz",
+          "planned": "18:36",
+          "expected": "18:46",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "BB",
+          "board": "DEP",
+          "direction": "Baden Josefsplatz",
+          "planned": "18:41",
+          "expected": "18:56",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "BB",
+          "board": "DEP",
+          "direction": "Wiener Neudorf",
+          "planned": "18:49",
+          "expected": "19:08",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "BB",
+          "board": "DEP",
+          "direction": "Baden Josefsplatz",
+          "planned": "18:56",
+          "expected": "19:10",
+          "delay": 14,
           "cancelled": false
         }
       ],
-      "records": 123,
+      "records": 124,
       "errors": []
     },
     {

@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-04T15:34:28.293031+00:00",
+  "updated": "2026-12-04T16:38:45.276076+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,70 +8,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJ 113",
+          "train": "WB 1006",
           "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "16:36",
-          "expected": "17:01",
+          "direction": "Villach Hbf",
+          "planned": "17:45",
+          "expected": "17:58",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "REX 64 (Zug-Nr. 2655)",
+          "board": "DEP",
+          "direction": "Eisenstadt",
+          "planned": "17:18",
+          "expected": "17:43",
           "delay": 25,
           "cancelled": false
         },
         {
-          "train": "REX 64 (Zug-Nr. 2646)",
-          "board": "ARR",
-          "direction": "Eisenstadt Bahnhof",
-          "planned": "16:42",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "REX 63 (Zug-Nr. 7946)",
-          "board": "ARR",
+          "train": "REX 63 (Zug-Nr. 7955)",
+          "board": "DEP",
           "direction": "Fertöszentmiklós",
-          "planned": "16:42",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "REX 8 (Zug-Nr. 2523)",
-          "board": "ARR",
-          "direction": "Bratislava hl.st.",
-          "planned": "16:46",
-          "expected": "16:56",
-          "delay": 10,
+          "planned": "17:18",
+          "expected": "17:43",
+          "delay": 25,
           "cancelled": false
-        },
-        {
-          "train": "RJ 253",
-          "board": "ARR",
-          "direction": "Praha hl.n.",
-          "planned": "16:49",
-          "expected": "17:00",
-          "delay": 11,
-          "cancelled": false
-        },
-        {
-          "train": "RJ 113",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "16:40",
-          "expected": "17:04",
-          "delay": 24,
-          "cancelled": false
-        },
-        {
-          "train": "REX 64 (Zug-Nr. 2653)",
-          "board": "DEP",
-          "direction": "Wulkaprodersdorf",
-          "planned": "16:48",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
         }
       ],
-      "records": 81,
+      "records": 86,
       "errors": []
     },
     {
@@ -79,7 +43,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 74,
+      "records": 78,
       "errors": []
     },
     {
@@ -88,21 +52,84 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJ 113",
+          "train": "REX 6 (Zug-Nr. 7627)",
           "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "16:29",
-          "expected": "16:57",
-          "delay": 28,
+          "direction": "Deutschkreutz Bahnhof",
+          "planned": "17:29",
+          "expected": "17:41",
+          "delay": 12,
           "cancelled": false
         },
         {
-          "train": "RJ 113",
+          "train": "REX 65 (Zug-Nr. 7827)",
+          "board": "ARR",
+          "direction": "Eisenstadt Bahnhof",
+          "planned": "17:29",
+          "expected": "17:41",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "WB 1006",
+          "board": "ARR",
+          "direction": "Villach Hbf",
+          "planned": "17:38",
+          "expected": "17:54",
+          "delay": 16,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25051)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "17:38",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 6 (Zug-Nr. 7627)",
           "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "16:31",
-          "expected": "16:58",
-          "delay": 27,
+          "direction": "Wien Hbf",
+          "planned": "17:31",
+          "expected": "17:42",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7827)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "17:31",
+          "expected": "17:42",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7827)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "17:31",
+          "expected": "17:42",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25051)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "17:39",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "WB 1006",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "17:40",
+          "expected": "17:55",
+          "delay": 15,
           "cancelled": false
         }
       ],
@@ -124,18 +151,8 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "RJ 113",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "16:57",
-          "expected": "17:17",
-          "delay": 20,
-          "cancelled": false
-        }
-      ],
-      "records": 33,
+      "alerts": [],
+      "records": 32,
       "errors": []
     }
   ]

@@ -1,49 +1,49 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-04T04:50:22.447079+00:00",
+  "updated": "2026-12-04T05:52:17.325314+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
       "alertCauseId": 53,
       "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261204-0002",
-      "parentName": "I20261204-0002",
+      "reasonId": 18,
+      "reasonName": "Schadhafter PKW",
+      "name": "I20261204-0004",
+      "parentName": "I20261204-0004",
       "priority": "1",
       "owner": "WL",
-      "title": "U2: Verspätungen",
-      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "title": "12A: Schadhafter PKW",
+      "description": "Linie 12A: Fahrtbehinderung in Richtung Eichenstraße. Voraussichtliche Dauer: 07:15 Uhr. Grund: Schadhafter PKW im Bereich Reinprechtsdorfer Straße.",
+      "descriptionHTML": "<p>Linie 12A:<br>Fahrtbehinderung in Richtung Eichenstraße.</p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Reinprechtsdorfer Straße.</p>",
       "languages": [
         {
           "de": {
-            "title": "U2: Verspätungen",
-            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+            "title": "12A: Schadhafter PKW",
+            "descriptionPlain": "Linie 12A: Fahrtbehinderung in Richtung Eichenstraße. Voraussichtliche Dauer: 07:15 Uhr. Grund: Schadhafter PKW im Bereich Reinprechtsdorfer Straße.",
+            "descriptionHtml": "<p>Linie 12A:<br>Fahrtbehinderung in Richtung Eichenstraße.</p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Schadhafter PKW im Bereich Reinprechtsdorfer Straße.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-04T05:25:00.000+0100",
-        "resume": "2026-12-04T05:25:00.000+0100",
-        "created": "2026-12-04T05:27:00.000+0100",
-        "lastUpdate": "2026-12-04T05:27:00.000+0100"
+        "start": "2026-12-04T06:44:00.000+0100",
+        "created": "2026-12-04T06:46:00.000+0100",
+        "lastUpdate": "2026-12-04T06:46:00.000+0100"
       },
+      "location": "Reinprechtsdorfer Straße",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "U2": "ptMetro"
+          "12A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "U2"
+        "12A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 302,
-          "lineName": "U2",
-          "vehicleType": "ptMetro"
+          "lineId": 412,
+          "lineName": "12A",
+          "vehicleType": "ptBusCity"
         }
       ]
     },
@@ -260,6 +260,29 @@
       ],
       "relatedStops": [
         293
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2558-125",
+      "parentName": "R2558-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-04T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2558
       ]
     },
     {
@@ -636,52 +659,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2373-126",
-      "parentName": "R2373-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Züge halten in\nTokiostraße",
-      "description": "Züge halten in\nTokiostraße",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2380-626",
-      "parentName": "R2380-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Busse halten\nHoßplatz 11",
-      "description": "Busse halten\nHoßplatz 11",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2380
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2379-626",
       "parentName": "R2379-626",
       "priority": "1",
@@ -697,6 +674,29 @@
       ],
       "relatedStops": [
         2379
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-126",
+      "parentName": "R2373-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten in\nTokiostraße",
+      "description": "Züge halten in\nTokiostraße",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-04T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2373
       ]
     },
     {
@@ -728,21 +728,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2558-125",
-      "parentName": "R2558-125",
+      "name": "R2380-626",
+      "parentName": "R2380-626",
       "priority": "1",
       "owner": "WL",
-      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "title": "Busse halten\nHoßplatz 11",
+      "description": "Busse halten\nHoßplatz 11",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
         "end": "2026-12-04T23:59:59.000+0100"
       },
       "relatedLines": [
-        "25"
+        "26E"
       ],
       "relatedStops": [
-        2558
+        2380
       ]
     },
     {
@@ -812,6 +812,29 @@
       ],
       "relatedStops": [
         1199
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R500-409",
+      "parentName": "R500-409",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Polizeieinsatz\nUmleitung bis Ratschkygasse über Ruckerg.",
+      "description": "Polizeieinsatz\nUmleitung bis Ratschkygasse über Ruckerg.",
+      "time": {
+        "start": "2026-12-04T05:54:24.000+0100",
+        "end": "2026-12-04T06:53:00.000+0100"
+      },
+      "relatedLines": [
+        "9A"
+      ],
+      "relatedStops": [
+        500
       ]
     },
     {

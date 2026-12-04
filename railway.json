@@ -1,13 +1,32 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-04T03:59:12.210126+00:00",
+  "updated": "2026-12-04T05:07:37.805713+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 91,
+      "alerts": [
+        {
+          "train": "S 80 (Zug-Nr. 25004)",
+          "board": "ARR",
+          "direction": "Wien Meidling Bahnhof",
+          "planned": "05:56",
+          "expected": "06:08",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25004)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "05:58",
+          "expected": "06:09",
+          "delay": 11,
+          "cancelled": false
+        }
+      ],
+      "records": 94,
       "errors": []
     },
     {
@@ -15,25 +34,15 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 69,
+      "records": 74,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "REX 1 (Zug-Nr. 22305)",
-          "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "05:37",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        }
-      ],
-      "records": 134,
+      "alerts": [],
+      "records": 121,
       "errors": []
     },
     {
@@ -52,7 +61,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 28,
+      "records": 31,
       "errors": []
     }
   ]

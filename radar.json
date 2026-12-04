@@ -1,7 +1,61 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-04T22:41:26.512781+00:00",
+  "updated": "2026-12-04T23:41:12.530690+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 13,
+      "reasonName": "Fremder Verkehrsunfall",
+      "name": "I20261205-0002",
+      "parentName": "I20261205-0002",
+      "priority": "1",
+      "owner": "WL",
+      "title": "2, D: Fremder Verkehrsunfall",
+      "description": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Linie D: Umleitung in Richtung Absberggasse zwischen Börse und Schwarzenbergplatz über Schwedenplatz U und Stubentor U. Voraussichtliche Dauer: 01:00 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Schwarzenbergplatz.",
+      "descriptionHTML": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Parlament, U Volkstheater und Schwedenplatz U <br>über Schottenring.<br>Haltestellen:<br>Schwedenplatz: Einstieg am gegenüberliegenden Gleis.<br>Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach)<br>Gredlerstraße: Kein Halt möglich.<br>Linie D:<br>Umleitung in Richtung Absberggasse<br>zwischen Börse und Schwarzenbergplatz <br>über Schwedenplatz U und Stubentor U.</p><p>Voraussichtliche Dauer: 01:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Schwarzenbergplatz.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "2, D: Fremder Verkehrsunfall",
+            "descriptionPlain": "Linie 2: Umleitung in Richtung Friedrich-Engels-Platz zwischen Parlament, U Volkstheater und Schwedenplatz U über Schottenring. Haltestellen: Schwedenplatz: Einstieg am gegenüberliegenden Gleis. Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach) Gredlerstraße: Kein Halt möglich. Linie D: Umleitung in Richtung Absberggasse zwischen Börse und Schwarzenbergplatz über Schwedenplatz U und Stubentor U. Voraussichtliche Dauer: 01:00 Uhr. Grund: Fremder Verkehrsunfall im Haltestellenbereich Schwarzenbergplatz.",
+            "descriptionHtml": "<p><strong>Linie 2: </strong><br>Umleitung in Richtung Friedrich-Engels-Platz <br>zwischen Parlament, U Volkstheater und Schwedenplatz U <br>über Schottenring.<br>Haltestellen:<br>Schwedenplatz: Einstieg am gegenüberliegenden Gleis.<br>Parlament, U Volkstheater: Einstieg am Innenring (Haltestelle Richtung Dornbach)<br>Gredlerstraße: Kein Halt möglich.<br>Linie D:<br>Umleitung in Richtung Absberggasse<br>zwischen Börse und Schwarzenbergplatz <br>über Schwedenplatz U und Stubentor U.</p><p>Voraussichtliche Dauer: 01:00 Uhr.</p><p>Grund: Fremder Verkehrsunfall im Haltestellenbereich Schwarzenbergplatz.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-05T00:25:00.000+0100",
+        "created": "2026-12-05T00:27:00.000+0100",
+        "lastUpdate": "2026-12-05T00:31:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "2": "ptTram",
+          "D": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "2",
+        "D"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 102,
+          "lineName": "2",
+          "vehicleType": "ptTram"
+        },
+        {
+          "lineId": 136,
+          "lineName": "D",
+          "vehicleType": "ptTram"
+        }
+      ],
+      "relatedStops": [
+        52
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 2,
       "alertCauseId": 255,
@@ -37,6 +91,55 @@
           "lineName": "26E",
           "vehicleType": "ptBus"
         }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 3,
+      "alertCause": "police activity",
+      "reasonId": 47,
+      "reasonName": "Polizeieinsatz",
+      "name": "I20261204-0050-F01",
+      "parentName": "I20261204-0050",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U6: Polizeieinsatz",
+      "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U6: Polizeieinsatz",
+            "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-04T23:55:00.000+0100",
+        "end": "2026-12-05T01:00:00.000+0100",
+        "created": "2026-12-05T00:07:00.000+0100",
+        "lastUpdate": "2026-12-05T00:36:00.000+0100"
+      },
+      "location": "Gumpendorfer Straße",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U6": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U6"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 306,
+          "lineName": "U6",
+          "vehicleType": "ptMetro"
+        }
+      ],
+      "relatedStops": [
+        4619
       ]
     },
     {
@@ -104,52 +207,6 @@
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 3,
-      "alertCause": "police activity",
-      "reasonId": 47,
-      "reasonName": "Polizeieinsatz",
-      "name": "I20261204-0049-F01",
-      "parentName": "I20261204-0049",
-      "priority": "1",
-      "owner": "WL",
-      "title": "31: Polizeieinsatz",
-      "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "31: Polizeieinsatz",
-            "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-04T23:36:00.000+0100",
-        "end": "2026-12-05T00:12:00.000+0100",
-        "created": "2026-12-04T23:37:00.000+0100",
-        "lastUpdate": "2026-12-04T23:39:00.000+0100"
-      },
-      "location": "Klosterneuburger Straße 70",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "31": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "31"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 131,
-          "lineName": "31",
-          "vehicleType": "ptTram"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
       "alertCauseId": 45,
       "alertCause": "construction work",
       "reasonId": 27,
@@ -208,7 +265,7 @@
       "description": "Gleisbauarbeiten\nUmleitung zum Reumannplatz >",
       "time": {
         "start": "2026-12-03T00:00:20.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T04:00:00.000+0100"
       },
       "relatedLines": [
         "1"
@@ -231,7 +288,7 @@
       "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
       "time": {
         "start": "2026-12-03T00:00:21.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "37A"
@@ -254,13 +311,36 @@
       "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
       "time": {
         "start": "2026-12-03T00:00:21.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "74A"
       ],
       "relatedStops": [
         293
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1882-101",
+      "parentName": "R1882-101",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisbauarbeiten\nBetrieb ab Knöllgasse",
+      "description": "Gleisbauarbeiten\nBetrieb ab Knöllgasse",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-05T04:00:00.000+0100"
+      },
+      "relatedLines": [
+        "1"
+      ],
+      "relatedStops": [
+        1882
       ]
     },
     {
@@ -277,7 +357,7 @@
       "description": "Gleisbauarbeiten\nBetrieb ab Knöllgasse",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T04:00:00.000+0100"
       },
       "relatedLines": [
         "1"
@@ -300,36 +380,13 @@
       "description": "Gleisbauarbeiten\nBetrieb ab Knöllgasse",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T04:00:00.000+0100"
       },
       "relatedLines": [
         "1"
       ],
       "relatedStops": [
         1881
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1882-101",
-      "parentName": "R1882-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nBetrieb ab Knöllgasse",
-      "description": "Gleisbauarbeiten\nBetrieb ab Knöllgasse",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        1882
       ]
     },
     {
@@ -346,7 +403,7 @@
       "description": "Gleisbauarbeiten\nBetrieb ab Knöllgasse",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T04:00:00.000+0100"
       },
       "relatedLines": [
         "1"
@@ -369,7 +426,7 @@
       "description": "Gleisbauarbeiten\nZüge halten Quellenstraße 156 (Linie 6)",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T04:00:00.000+0100"
       },
       "relatedLines": [
         "1"
@@ -392,7 +449,7 @@
       "description": "Gleisbauarbeiten\nKein Betrieb",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T04:00:00.000+0100"
       },
       "relatedLines": [
         "1"
@@ -415,13 +472,59 @@
       "description": "Gleisbauarbeiten\nKein Betrieb",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T04:00:00.000+0100"
       },
       "relatedLines": [
         "1"
       ],
       "relatedStops": [
         1876
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-125",
+      "parentName": "R2373-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten\nDonaufelder Straße 175-177",
+      "description": "Züge halten\nDonaufelder Straße 175-177",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-05T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2373
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2345-127",
+      "parentName": "R2345-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten bei\nLinie 31",
+      "description": "Züge halten bei\nLinie 31",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-05T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        2345
       ]
     },
     {
@@ -438,7 +541,7 @@
       "description": "Busse halten\nSatzingerweg 41",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "26E"
@@ -461,7 +564,7 @@
       "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "25"
@@ -484,7 +587,7 @@
       "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "26E"
@@ -507,7 +610,7 @@
       "description": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "25"
@@ -530,7 +633,7 @@
       "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "25"
@@ -553,7 +656,7 @@
       "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "25"
@@ -576,7 +679,7 @@
       "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "25"
@@ -591,21 +694,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2373-125",
-      "parentName": "R2373-125",
+      "name": "R2558-125",
+      "parentName": "R2558-125",
       "priority": "1",
       "owner": "WL",
-      "title": "Züge halten\nDonaufelder Straße 175-177",
-      "description": "Züge halten\nDonaufelder Straße 175-177",
+      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "25"
       ],
       "relatedStops": [
-        2373
+        2558
       ]
     },
     {
@@ -622,7 +725,7 @@
       "description": "Linie 25 in\nTokiostraße benützen",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "27"
@@ -645,36 +748,13 @@
       "description": "Züge halten in\nTokiostraße",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "26"
       ],
       "relatedStops": [
         2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2380-626",
-      "parentName": "R2380-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Busse halten\nHoßplatz 11",
-      "description": "Busse halten\nHoßplatz 11",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2380
       ]
     },
     {
@@ -691,7 +771,7 @@
       "description": "Busse halten\nBessemerstraße 1-3",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "26E"
@@ -706,44 +786,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2345-127",
-      "parentName": "R2345-127",
+      "name": "R2380-626",
+      "parentName": "R2380-626",
       "priority": "1",
       "owner": "WL",
-      "title": "Züge halten bei\nLinie 31",
-      "description": "Züge halten bei\nLinie 31",
+      "title": "Busse halten\nHoßplatz 11",
+      "description": "Busse halten\nHoßplatz 11",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
-        "27"
+        "26E"
       ],
       "relatedStops": [
-        2345
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2558-125",
-      "parentName": "R2558-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2558
+        2380
       ]
     },
     {
@@ -760,7 +817,7 @@
       "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
       "time": {
         "start": "2026-12-03T00:00:25.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
         "80A"
@@ -798,21 +855,274 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1199-205",
-      "parentName": "R1199-205",
+      "name": "R52-102",
+      "parentName": "R52-102",
       "priority": "1",
       "owner": "WL",
-      "title": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
-      "description": "Bauarbeiten\nBusse halten Pappenheimgasse 24-28",
+      "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
       "time": {
-        "start": "2026-12-04T04:45:18.000+0100",
-        "end": "2026-12-04T23:59:59.000+0100"
+        "start": "2026-12-05T00:30:45.000+0100",
+        "end": "2026-12-05T01:29:00.000+0100"
       },
       "relatedLines": [
-        "5B"
+        "2"
       ],
       "relatedStops": [
-        1199
+        52
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R54-102",
+      "parentName": "R54-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "time": {
+        "start": "2026-12-05T00:30:45.000+0100",
+        "end": "2026-12-05T01:29:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        54
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R50-102",
+      "parentName": "R50-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "time": {
+        "start": "2026-12-05T00:30:45.000+0100",
+        "end": "2026-12-05T01:29:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        50
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R53-102",
+      "parentName": "R53-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "time": {
+        "start": "2026-12-05T00:30:45.000+0100",
+        "end": "2026-12-05T01:29:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        53
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R51-102",
+      "parentName": "R51-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "time": {
+        "start": "2026-12-05T00:30:45.000+0100",
+        "end": "2026-12-05T01:29:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        51
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R55-102",
+      "parentName": "R55-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "description": "Fremdunfall\nBetrieb ab Schwedenplatz",
+      "time": {
+        "start": "2026-12-05T00:30:45.000+0100",
+        "end": "2026-12-05T01:29:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        55
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R47-137",
+      "parentName": "R47-137",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "description": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "time": {
+        "start": "2026-12-05T00:32:15.000+0100",
+        "end": "2026-12-05T01:31:00.000+0100"
+      },
+      "relatedLines": [
+        "37"
+      ],
+      "relatedStops": [
+        47
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R50-137",
+      "parentName": "R50-137",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "description": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "time": {
+        "start": "2026-12-05T00:32:15.000+0100",
+        "end": "2026-12-05T01:31:00.000+0100"
+      },
+      "relatedLines": [
+        "37"
+      ],
+      "relatedStops": [
+        50
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R51-137",
+      "parentName": "R51-137",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "description": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "time": {
+        "start": "2026-12-05T00:32:15.000+0100",
+        "end": "2026-12-05T01:31:00.000+0100"
+      },
+      "relatedLines": [
+        "37"
+      ],
+      "relatedStops": [
+        51
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R45-137",
+      "parentName": "R45-137",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "description": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "time": {
+        "start": "2026-12-05T00:32:15.000+0100",
+        "end": "2026-12-05T01:31:00.000+0100"
+      },
+      "relatedLines": [
+        "37"
+      ],
+      "relatedStops": [
+        45
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R46-137",
+      "parentName": "R46-137",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "description": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "time": {
+        "start": "2026-12-05T00:32:15.000+0100",
+        "end": "2026-12-05T01:31:00.000+0100"
+      },
+      "relatedLines": [
+        "37"
+      ],
+      "relatedStops": [
+        46
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R49-137",
+      "parentName": "R49-137",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "description": "Fremdunfall\nBetrieb ab Scchwarzenbergplatz",
+      "time": {
+        "start": "2026-12-05T00:32:15.000+0100",
+        "end": "2026-12-05T01:31:00.000+0100"
+      },
+      "relatedLines": [
+        "37"
+      ],
+      "relatedStops": [
+        49
       ]
     },
     {

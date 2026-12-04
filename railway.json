@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-04T07:32:06.580528+00:00",
+  "updated": "2026-12-04T08:53:15.064620+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,34 +8,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "WB 1000",
+          "train": "REX 8 (Zug-Nr. 2509)",
           "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "08:45",
-          "expected": "08:57",
-          "delay": 12,
+          "direction": "Bratislava hl.st.",
+          "planned": "09:46",
+          "expected": "09:56",
+          "delay": 10,
           "cancelled": false
         },
         {
-          "train": "IC 546",
+          "train": "NJ 40421",
           "board": "ARR",
-          "direction": "Flughafen Wien Bahnhof",
-          "planned": "08:48",
-          "expected": "09:07",
-          "delay": 19,
+          "direction": "Amsterdam Centraal",
+          "planned": "09:48",
+          "expected": "10:06",
+          "delay": 18,
           "cancelled": false
         },
         {
-          "train": "IC 546",
+          "train": "NJ 493",
+          "board": "ARR",
+          "direction": "Hamburg-Altona",
+          "planned": "09:48",
+          "expected": "10:06",
+          "delay": 18,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22916)",
+          "board": "ARR",
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "10:03",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 6 (Zug-Nr. 7721)",
           "board": "DEP",
-          "direction": "Salzburg Hbf",
-          "planned": "08:57",
-          "expected": "09:10",
-          "delay": 13,
+          "direction": "Bratislava-Petrzalka",
+          "planned": "09:45",
+          "expected": "09:56",
+          "delay": 11,
           "cancelled": false
         }
       ],
-      "records": 86,
+      "records": 85,
       "errors": []
     },
     {
@@ -43,7 +61,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 88,
+      "records": 80,
       "errors": []
     },
     {
@@ -52,43 +70,70 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "WB 1000",
+          "train": "NJ 40421",
           "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "08:38",
-          "expected": "08:53",
-          "delay": 15,
+          "direction": "Amsterdam Centraal",
+          "planned": "09:39",
+          "expected": "10:03",
+          "delay": 24,
           "cancelled": false
         },
         {
-          "train": "IC 546",
+          "train": "NJ 493",
           "board": "ARR",
-          "direction": "Flughafen Wien Bahnhof",
-          "planned": "09:02",
-          "expected": "09:14",
-          "delay": 12,
+          "direction": "Hamburg-Altona",
+          "planned": "09:39",
+          "expected": "10:03",
+          "delay": 24,
           "cancelled": false
         },
         {
-          "train": "WB 1000",
+          "train": "RJX19973",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "10:25",
+          "expected": "10:56",
+          "delay": 31,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 265",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "10:25",
+          "expected": "10:56",
+          "delay": 31,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22916)",
           "board": "DEP",
           "direction": "Wien Hbf",
-          "planned": "08:40",
-          "expected": "08:54",
-          "delay": 14,
+          "planned": "09:58",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJX19973",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "10:27",
+          "expected": "10:57",
+          "delay": 30,
           "cancelled": false
         },
         {
-          "train": "IC 546",
+          "train": "RJX 265",
           "board": "DEP",
-          "direction": "Salzburg Hbf",
-          "planned": "09:04",
-          "expected": "09:15",
-          "delay": 11,
+          "direction": "Wien Hbf",
+          "planned": "10:27",
+          "expected": "10:57",
+          "delay": 30,
           "cancelled": false
         }
       ],
-      "records": 130,
+      "records": 127,
       "errors": []
     },
     {
@@ -106,27 +151,8 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "IC 541",
-          "board": "ARR",
-          "direction": "Vöcklabruck Bahnhof",
-          "planned": "08:27",
-          "expected": "08:47",
-          "delay": 20,
-          "cancelled": false
-        },
-        {
-          "train": "IC 546",
-          "board": "DEP",
-          "direction": "Salzburg Hbf",
-          "planned": "08:34",
-          "expected": "08:51",
-          "delay": 17,
-          "cancelled": false
-        }
-      ],
-      "records": 29,
+      "alerts": [],
+      "records": 28,
       "errors": []
     }
   ]

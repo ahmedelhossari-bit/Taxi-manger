@@ -1,6 +1,6 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-05T08:01:34.663751+00:00",
+  "updated": "2026-12-05T08:56:55.040593+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
@@ -50,91 +50,46 @@
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 77,
-      "alertCause": "accident",
-      "reasonId": 12,
-      "reasonName": "Verkehrsunfall",
-      "name": "I20261205-0010",
-      "parentName": "I20261205-0010",
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261205-0014-F01",
+      "parentName": "I20261205-0014",
       "priority": "1",
       "owner": "WL",
-      "title": "26A: Verkehrsunfall",
-      "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-      "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+      "title": "50A: Falschparker",
+      "description": "Linie 50A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 50A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "26A: Verkehrsunfall",
-            "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-            "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
+            "title": "50A: Falschparker",
+            "descriptionPlain": "Linie 50A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 50A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-05T07:48:00.000+0100",
-        "end": "2026-12-05T09:25:00.000+0100",
-        "resume": "2026-12-05T07:48:00.000+0100",
-        "created": "2026-12-05T07:48:00.000+0100",
-        "lastUpdate": "2026-12-05T08:55:00.000+0100"
+        "start": "2026-12-05T09:16:00.000+0100",
+        "resume": "2026-12-05T09:42:00.000+0100",
+        "created": "2026-12-05T09:42:00.000+0100",
+        "lastUpdate": "2026-12-05T09:42:00.000+0100"
       },
+      "location": "Wolfgang-Pauli-Gasse",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "26A": "ptBusCity"
+          "50A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "26A"
+        "50A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 426,
-          "lineName": "26A",
-          "vehicleType": "ptBusCity"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 77,
-      "alertCause": "accident",
-      "reasonId": 12,
-      "reasonName": "Verkehrsunfall",
-      "name": "I20261205-0012",
-      "parentName": "I20261205-0012",
-      "priority": "1",
-      "owner": "WL",
-      "title": "13A: Weihnachts-Einkaufssamstag",
-      "description": "Linie 13A: Kein Betrieb zwischen Neubaugasse U und Burggasse, Neubaugasse.Ersatz: Linie U3.Voraussichtliche Dauer: 19:30 Uhr.Grund: Weihnachts-Einkaufssamstag.",
-      "descriptionHTML": "<p>Linie 13A: <br>Kein Betrieb zwischen Neubaugasse U und Burggasse, Neubaugasse.</p><p>Ersatz: Linie U3.</p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Weihnachts-Einkaufssamstag.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "13A: Weihnachts-Einkaufssamstag",
-            "descriptionPlain": "Linie 13A: Kein Betrieb zwischen Neubaugasse U und Burggasse, Neubaugasse.Ersatz: Linie U3.Voraussichtliche Dauer: 19:30 Uhr.Grund: Weihnachts-Einkaufssamstag.",
-            "descriptionHtml": "<p>Linie 13A: <br>Kein Betrieb zwischen Neubaugasse U und Burggasse, Neubaugasse.</p><p>Ersatz: Linie U3.</p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Weihnachts-Einkaufssamstag.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-05T09:00:00.000+0100",
-        "resume": "2026-12-05T08:09:00.000+0100",
-        "created": "2026-12-05T07:59:00.000+0100",
-        "lastUpdate": "2026-12-05T08:09:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "13A": "ptBusCity"
-        }
-      },
-      "relatedLines": [
-        "13A"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 413,
-          "lineName": "13A",
+          "lineId": 450,
+          "lineName": "50A",
           "vehicleType": "ptBusCity"
         }
       ]
@@ -668,6 +623,98 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2920-401",
+      "parentName": "R2920-401",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:36:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "1A"
+      ],
+      "relatedStops": [
+        2920
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2904-401",
+      "parentName": "R2904-401",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:36:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "1A"
+      ],
+      "relatedStops": [
+        2904
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2922-401",
+      "parentName": "R2922-401",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:36:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "1A"
+      ],
+      "relatedStops": [
+        2922
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2940-401",
+      "parentName": "R2940-401",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:36:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "1A"
+      ],
+      "relatedStops": [
+        2940
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R2947-401",
       "parentName": "R2947-401",
       "priority": "1",
@@ -714,100 +761,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2922-401",
-      "parentName": "R2922-401",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:36:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1A"
-      ],
-      "relatedStops": [
-        2922
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2904-401",
-      "parentName": "R2904-401",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:36:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1A"
-      ],
-      "relatedStops": [
-        2904
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2920-401",
-      "parentName": "R2920-401",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:36:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1A"
-      ],
-      "relatedStops": [
-        2920
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2940-401",
-      "parentName": "R2940-401",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:36:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1A"
-      ],
-      "relatedStops": [
-        2940
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2922-403",
-      "parentName": "R2922-403",
+      "name": "R2940-403",
+      "parentName": "R2940-403",
       "priority": "1",
       "owner": "WL",
       "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
@@ -820,7 +775,7 @@
         "3A"
       ],
       "relatedStops": [
-        2922
+        2940
       ]
     },
     {
@@ -852,8 +807,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2940-403",
-      "parentName": "R2940-403",
+      "name": "R2922-403",
+      "parentName": "R2922-403",
       "priority": "1",
       "owner": "WL",
       "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
@@ -866,7 +821,7 @@
         "3A"
       ],
       "relatedStops": [
-        2940
+        2922
       ]
     },
     {
@@ -967,29 +922,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2922-402",
-      "parentName": "R2922-402",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:38:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "2A"
-      ],
-      "relatedStops": [
-        2922
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2915-402",
       "parentName": "R2915-402",
       "priority": "1",
@@ -1013,6 +945,29 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2922-402",
+      "parentName": "R2922-402",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:38:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "2A"
+      ],
+      "relatedStops": [
+        2922
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R2388-402",
       "parentName": "R2388-402",
       "priority": "1",
@@ -1028,6 +983,144 @@
       ],
       "relatedStops": [
         2388
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R688-413",
+      "parentName": "R688-413",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nBusse halten Amerlingstraße vor Schadekgasse",
+      "description": "Weihnachts-Einkaufssamstag\nBusse halten Amerlingstraße vor Schadekgasse",
+      "time": {
+        "start": "2026-12-05T09:11:52.000+0100",
+        "end": "2026-12-05T19:30:00.000+0100"
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedStops": [
+        688
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R664-413",
+      "parentName": "R664-413",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >",
+      "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >",
+      "time": {
+        "start": "2026-12-05T09:11:52.000+0100",
+        "end": "2026-12-05T19:30:00.000+0100"
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedStops": [
+        664
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R665-413",
+      "parentName": "R665-413",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >",
+      "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse >",
+      "time": {
+        "start": "2026-12-05T09:11:52.000+0100",
+        "end": "2026-12-05T19:30:00.000+0100"
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedStops": [
+        665
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3528-413",
+      "parentName": "R3528-413",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse / Burggasse",
+      "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse / Burggasse",
+      "time": {
+        "start": "2026-12-05T09:11:54.000+0100",
+        "end": "2026-12-05T19:30:00.000+0100"
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedStops": [
+        3528
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3529-413",
+      "parentName": "R3529-413",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nBusse halten Neubaugasse 69",
+      "description": "Weihnachts-Einkaufssamstag\nBusse halten Neubaugasse 69",
+      "time": {
+        "start": "2026-12-05T09:11:54.000+0100",
+        "end": "2026-12-05T19:30:00.000+0100"
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedStops": [
+        3529
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3527-413",
+      "parentName": "R3527-413",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse / Burggasse",
+      "description": "Weihnachts-Einkaufssamstag\nBetrieb ab Neubaugasse / Burggasse",
+      "time": {
+        "start": "2026-12-05T09:11:54.000+0100",
+        "end": "2026-12-05T19:30:00.000+0100"
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedStops": [
+        3527
       ]
     },
     {

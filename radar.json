@@ -1,7 +1,52 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-05T00:46:59.737316+00:00",
+  "updated": "2026-12-05T02:21:03.147344+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261205-0005",
+      "parentName": "I20261205-0005",
+      "priority": "1",
+      "owner": "WL",
+      "title": "N65: Schadhaftes Fahrzeug",
+      "description": "Derzeit kommt es bei der Linie N65 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p>Derzeit kommt es bei der Linie N65 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "N65: Schadhaftes Fahrzeug",
+            "descriptionPlain": "Derzeit kommt es bei der Linie N65 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p>Derzeit kommt es bei der Linie N65 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-05T01:55:00.000+0100",
+        "resume": "2026-12-05T01:55:00.000+0100",
+        "created": "2026-12-05T01:55:00.000+0100",
+        "lastUpdate": "2026-12-05T01:55:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "N65": "ptBusNight"
+        }
+      },
+      "relatedLines": [
+        "N65"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 565,
+          "lineName": "N65",
+          "vehicleType": "ptBusNight"
+        }
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 2,
       "alertCauseId": 255,
@@ -99,50 +144,6 @@
           "lineId": 127,
           "lineName": "27",
           "vehicleType": "ptTram"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261205-0004",
-      "parentName": "I20261205-0004",
-      "priority": "1",
-      "owner": "WL",
-      "title": "N49: Schadhaftes Fahrzeug",
-      "description": "Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p>Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen.</p><p>Grund: Schadhaftes Fahrzeug.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "N49: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p>Derzeit kommt es bei der Linie N49 in beiden Richtungen zu unterschiedlichen Intervallen.</p><p>Grund: Schadhaftes Fahrzeug.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-05T01:14:00.000+0100",
-        "created": "2026-12-05T01:14:00.000+0100",
-        "lastUpdate": "2026-12-05T01:14:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "N49": "ptBusNight"
-        }
-      },
-      "relatedLines": [
-        "N49"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 549,
-          "lineName": "N49",
-          "vehicleType": "ptBusNight"
         }
       ]
     },
@@ -934,29 +935,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2378-520",
-      "parentName": "R2378-520",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
-      "description": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
-      "time": {
-        "start": "2026-12-05T01:30:24.000+0100",
-        "end": "2026-12-05T04:35:00.000+0100"
-      },
-      "relatedLines": [
-        "N20"
-      ],
-      "relatedStops": [
-        2378
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2379-520",
       "parentName": "R2379-520",
       "priority": "1",
@@ -972,6 +950,29 @@
       ],
       "relatedStops": [
         2379
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2378-520",
+      "parentName": "R2378-520",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
+      "description": "Gleisbauarbeiten\nBusse halten Bessemerstraße 1-3",
+      "time": {
+        "start": "2026-12-05T01:30:24.000+0100",
+        "end": "2026-12-05T04:35:00.000+0100"
+      },
+      "relatedLines": [
+        "N20"
+      ],
+      "relatedStops": [
+        2378
       ]
     },
     {

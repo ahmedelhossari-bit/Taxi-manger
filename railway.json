@@ -1,13 +1,41 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-05T04:15:23.382006+00:00",
+  "updated": "2026-12-05T05:28:01.698084+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 107,
+      "alerts": [
+        {
+          "train": "IC 542",
+          "board": "ARR",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "06:48",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 64 (Zug-Nr. 2611)",
+          "board": "DEP",
+          "direction": "Eisenstadt",
+          "planned": "06:18",
+          "expected": "06:28",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "REX 63 (Zug-Nr. 7911)",
+          "board": "DEP",
+          "direction": "Pamhagen",
+          "planned": "06:18",
+          "expected": "06:28",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 99,
       "errors": []
     },
     {
@@ -15,43 +43,15 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 76,
+      "records": 78,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "S 80 (Zug-Nr. 25001)",
-          "board": "ARR",
-          "direction": "Wien Aspern Nord Bahnhst",
-          "planned": "05:08",
-          "expected": "05:20",
-          "delay": 12,
-          "cancelled": false
-        },
-        {
-          "train": "CJX 9 (Zug-Nr. 22903)",
-          "board": "DEP",
-          "direction": "Payerbach-Reichenau",
-          "planned": "05:04",
-          "expected": "05:19",
-          "delay": 15,
-          "cancelled": false
-        },
-        {
-          "train": "S 3 (Zug-Nr. 25001)",
-          "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "05:09",
-          "expected": "05:21",
-          "delay": 12,
-          "cancelled": false
-        }
-      ],
-      "records": 138,
+      "alerts": [],
+      "records": 125,
       "errors": []
     },
     {
@@ -69,8 +69,18 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [],
-      "records": 26,
+      "alerts": [
+        {
+          "train": "IC 542",
+          "board": "DEP",
+          "direction": "Wels Hbf",
+          "planned": "06:34",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 28,
       "errors": []
     }
   ]

@@ -1,67 +1,31 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-05T12:36:56.497127+00:00",
+  "updated": "2026-12-05T13:50:58.075072+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "NJ 469",
-          "board": "ARR",
-          "direction": "Bruxelles Midi",
-          "planned": "10:13",
-          "expected": "14:09",
-          "delay": 236,
-          "cancelled": false
-        },
-        {
-          "train": "WB 1004",
-          "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "13:45",
-          "expected": "14:17",
-          "delay": 32,
-          "cancelled": false
-        },
-        {
-          "train": "S 80 (Zug-Nr. 25037)",
-          "board": "ARR",
-          "direction": "Wien Aspern Nord Bahnhst",
-          "planned": "14:01",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJX 63",
-          "board": "DEP",
-          "direction": "Budapest-Keleti",
-          "planned": "13:40",
-          "expected": "13:50",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
-          "train": "S 80 (Zug-Nr. 25037)",
-          "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "14:03",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        }
-      ],
-      "records": 93,
+      "alerts": [],
+      "records": 92,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 93,
+      "alerts": [
+        {
+          "train": "WB 19781",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "14:52",
+          "expected": "15:17",
+          "delay": 25,
+          "cancelled": false
+        }
+      ],
+      "records": 91,
       "errors": []
     },
     {
@@ -70,49 +34,40 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "NJ 469",
+          "train": "RJX19985",
           "board": "ARR",
-          "direction": "Bruxelles Midi",
-          "planned": "10:05",
-          "expected": "14:05",
-          "delay": 240,
+          "direction": "Bregenz Bahnhof",
+          "planned": "15:25",
+          "expected": "15:36",
+          "delay": 11,
           "cancelled": false
         },
         {
-          "train": "WB 1004",
+          "train": "RJX 65",
           "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "13:38",
-          "expected": "14:13",
-          "delay": 35,
+          "direction": "München Hbf",
+          "planned": "15:25",
+          "expected": "15:36",
+          "delay": 11,
           "cancelled": false
         },
         {
-          "train": "S 80 (Zug-Nr. 25037)",
-          "board": "ARR",
-          "direction": "Wien Aspern Nord Bahnhst",
-          "planned": "14:08",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "WB 1004",
+          "train": "RJX19985",
           "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "13:40",
-          "expected": "14:14",
-          "delay": 34,
+          "direction": "Flughafen Wien",
+          "planned": "15:27",
+          "expected": "15:37",
+          "delay": 10,
           "cancelled": false
         },
         {
-          "train": "S 3 (Zug-Nr. 25037)",
+          "train": "RJX 65",
           "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "14:09",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Budapest-Keleti",
+          "planned": "15:27",
+          "expected": "15:37",
+          "delay": 10,
+          "cancelled": false
         }
       ],
       "records": 127,

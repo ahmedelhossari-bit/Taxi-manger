@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-05T10:37:21.263892+00:00",
+  "updated": "2026-12-05T11:34:21.221092+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -12,21 +12,39 @@
           "board": "ARR",
           "direction": "Bruxelles Midi",
           "planned": "10:13",
-          "expected": "13:50",
-          "delay": 217,
+          "expected": "14:05",
+          "delay": 232,
           "cancelled": false
         },
         {
-          "train": "IC 549",
+          "train": "ICE 1211",
           "board": "ARR",
-          "direction": "Wels Hbf",
-          "planned": "12:03",
+          "direction": "München Hbf",
+          "planned": "12:47",
+          "expected": "13:01",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25032)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "12:56",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25032)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "12:58",
           "expected": null,
           "delay": null,
           "cancelled": true
         }
       ],
-      "records": 93,
+      "records": 88,
       "errors": []
     },
     {
@@ -47,30 +65,48 @@
           "board": "ARR",
           "direction": "Bruxelles Midi",
           "planned": "10:05",
-          "expected": "13:47",
-          "delay": 222,
+          "expected": "14:02",
+          "delay": 237,
           "cancelled": false
         },
         {
-          "train": "IC 549",
+          "train": "ICE 1211",
           "board": "ARR",
-          "direction": "Wels Hbf",
-          "planned": "11:56",
+          "direction": "München Hbf",
+          "planned": "12:40",
+          "expected": "12:54",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25032)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "12:50",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "IC 549",
+          "train": "ICE 1211",
           "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "11:58",
+          "direction": "Wien Hbf",
+          "planned": "12:42",
+          "expected": "12:56",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25032)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "12:51",
           "expected": null,
           "delay": null,
           "cancelled": true
         }
       ],
-      "records": 125,
+      "records": 124,
       "errors": []
     },
     {
@@ -89,7 +125,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 28,
+      "records": 29,
       "errors": []
     }
   ]

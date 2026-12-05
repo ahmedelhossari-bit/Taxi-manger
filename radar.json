@@ -1,7 +1,180 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-05T12:49:38.511868+00:00",
+  "updated": "2026-12-05T13:57:58.657257+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261205-0029",
+      "parentName": "I20261205-0029",
+      "priority": "1",
+      "owner": "WL",
+      "title": "50A: Falschparker",
+      "description": "Linie 50A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker im Bereich Zimbagasse.",
+      "descriptionHTML": "<p>Linie 50A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Falschparker im Bereich Zimbagasse.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "50A: Falschparker",
+            "descriptionPlain": "Linie 50A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker im Bereich Zimbagasse.",
+            "descriptionHtml": "<p>Linie 50A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Falschparker im Bereich Zimbagasse.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-05T14:55:00.000+0100",
+        "created": "2026-12-05T14:55:00.000+0100",
+        "lastUpdate": "2026-12-05T14:55:00.000+0100"
+      },
+      "location": "Zimbagasse",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "50A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "50A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 450,
+          "lineName": "50A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "I20260925-0011",
+      "parentName": "I20260925-0011",
+      "priority": "1",
+      "owner": "WL",
+      "title": "26E: Gleisbauarbeiten",
+      "description": "Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen.",
+      "descriptionHTML": "<p>Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen. </p>",
+      "time": {
+        "start": "2026-09-25T08:55:00.000+0200",
+        "end": "2026-12-12T23:55:00.000+0100",
+        "created": "2026-09-25T09:29:00.000+0200",
+        "lastUpdate": "2026-09-26T13:51:00.000+0200"
+      },
+      "location": "Donaufelder",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "26E": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "26E"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 626,
+          "lineName": "26E",
+          "vehicleType": "ptBus"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 30,
+      "reasonName": "Ampelstörung",
+      "name": "I20261205-0027-F01",
+      "parentName": "I20261205-0027",
+      "priority": "1",
+      "owner": "WL",
+      "title": "74A: Ampelstörung",
+      "description": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 74A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "74A: Ampelstörung",
+            "descriptionPlain": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 74A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-05T13:55:00.000+0100",
+        "resume": "2026-12-05T13:57:00.000+0100",
+        "created": "2026-12-05T13:57:00.000+0100",
+        "lastUpdate": "2026-12-05T13:57:00.000+0100"
+      },
+      "location": "Landstraßer Hauptstraße / Vordere Zollamtsstraße",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "74A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "74A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 474,
+          "lineName": "74A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261205-0028",
+      "parentName": "I20261205-0028",
+      "priority": "1",
+      "owner": "WL",
+      "title": "40A: Schadhaftes Fahrzeug",
+      "description": "Linie 40A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p>Linie 40A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "40A: Schadhaftes Fahrzeug",
+            "descriptionPlain": "Linie 40A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p>Linie 40A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-05T14:18:00.000+0100",
+        "resume": "2026-12-05T14:18:00.000+0100",
+        "created": "2026-12-05T14:18:00.000+0100",
+        "lastUpdate": "2026-12-05T14:18:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "40A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "40A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 440,
+          "lineName": "40A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 2,
       "alertCauseId": 45,
@@ -75,276 +248,6 @@
       ]
     },
     {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "I20260925-0011",
-      "parentName": "I20260925-0011",
-      "priority": "1",
-      "owner": "WL",
-      "title": "26E: Gleisbauarbeiten",
-      "description": "Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen.",
-      "descriptionHTML": "<p>Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen. </p>",
-      "time": {
-        "start": "2026-09-25T08:55:00.000+0200",
-        "end": "2026-12-12T23:55:00.000+0100",
-        "created": "2026-09-25T09:29:00.000+0200",
-        "lastUpdate": "2026-09-26T13:51:00.000+0200"
-      },
-      "location": "Donaufelder",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "26E": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 626,
-          "lineName": "26E",
-          "vehicleType": "ptBus"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 122,
-      "alertCause": "demonstration",
-      "reasonId": 22,
-      "reasonName": "Demonstration",
-      "name": "I20261205-0020-F01",
-      "parentName": "I20261205-0020",
-      "priority": "1",
-      "owner": "WL",
-      "title": "74A: Demonstration",
-      "description": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 74A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "74A: Demonstration",
-            "descriptionPlain": "Linie 74A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 74A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-05T11:47:00.000+0100",
-        "resume": "2026-12-05T13:06:00.000+0100",
-        "created": "2026-12-05T13:06:00.000+0100",
-        "lastUpdate": "2026-12-05T13:06:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "74A": "ptBusCity"
-        }
-      },
-      "relatedLines": [
-        "74A"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 474,
-          "lineName": "74A",
-          "vehicleType": "ptBusCity"
-        }
-      ],
-      "relatedStops": [
-        253
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 122,
-      "alertCause": "demonstration",
-      "reasonId": 22,
-      "reasonName": "Demonstration",
-      "name": "I20261205-0022-F01",
-      "parentName": "I20261205-0022",
-      "priority": "1",
-      "owner": "WL",
-      "title": "2: Demonstration",
-      "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "2: Demonstration",
-            "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-05T12:16:00.000+0100",
-        "end": "2026-12-05T14:10:00.000+0100",
-        "created": "2026-12-05T12:45:00.000+0100",
-        "lastUpdate": "2026-12-05T13:49:00.000+0100"
-      },
-      "location": "Parkring",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "2": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "2"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 102,
-          "lineName": "2",
-          "vehicleType": "ptTram"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 77,
-      "alertCause": "accident",
-      "reasonId": 12,
-      "reasonName": "Verkehrsunfall",
-      "name": "I20261205-0024",
-      "parentName": "I20261205-0024",
-      "priority": "1",
-      "owner": "WL",
-      "title": "89A: Verkehrsunfall",
-      "description": "Linie 89A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-      "descriptionHTML": "<p>Linie 89A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "89A: Verkehrsunfall",
-            "descriptionPlain": "Linie 89A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-            "descriptionHtml": "<p>Linie 89A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-05T12:24:00.000+0100",
-        "resume": "2026-12-05T12:24:00.000+0100",
-        "created": "2026-12-05T12:25:00.000+0100",
-        "lastUpdate": "2026-12-05T12:25:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "89A": "ptBusCity"
-        }
-      },
-      "relatedLines": [
-        "89A"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 489,
-          "lineName": "89A",
-          "vehicleType": "ptBusCity"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 72,
-      "alertCause": "animal on the line",
-      "reasonId": 41,
-      "reasonName": "Tiere im Gleis",
-      "name": "I20261205-0025-F01",
-      "parentName": "I20261205-0025",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U4: Tiere im Gleis",
-      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U4: Tiere im Gleis",
-            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-05T12:46:00.000+0100",
-        "resume": "2026-12-05T12:55:00.000+0100",
-        "created": "2026-12-05T12:55:00.000+0100",
-        "lastUpdate": "2026-12-05T12:55:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U4": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U4"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 304,
-          "lineName": "U4",
-          "vehicleType": "ptMetro"
-        }
-      ],
-      "relatedStops": [
-        4409
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261205-0026",
-      "parentName": "I20261205-0026",
-      "priority": "1",
-      "owner": "WL",
-      "title": "63A: Schadhaftes Fahrzeug",
-      "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "63A: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-05T13:04:00.000+0100",
-        "end": "2026-12-05T13:48:00.000+0100",
-        "resume": "2026-12-05T13:04:00.000+0100",
-        "created": "2026-12-05T13:05:00.000+0100",
-        "lastUpdate": "2026-12-05T13:48:00.000+0100"
-      },
-      "status": "resolved",
-      "attributes": {
-        "relatedLineTypes": {
-          "63A": "ptBusCity"
-        }
-      },
-      "relatedLines": [
-        "63A"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 463,
-          "lineName": "63A",
-          "vehicleType": "ptBusCity"
-        }
-      ]
-    },
-    {
       "refTrafficInfoCategoryId": 3,
       "alertCauseId": 255,
       "alertCause": "undefined alert cause",
@@ -396,52 +299,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2378-626",
-      "parentName": "R2378-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Busse halten\nSatzingerweg 41",
-      "description": "Busse halten\nSatzingerweg 41",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-05T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2378
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2343-626",
-      "parentName": "R2343-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-05T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2343
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2558-125",
       "parentName": "R2558-125",
       "priority": "1",
@@ -457,6 +314,52 @@
       ],
       "relatedStops": [
         2558
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2371-125",
+      "parentName": "R2371-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-05T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2371
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2359-125",
+      "parentName": "R2359-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "description": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-05T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2359
       ]
     },
     {
@@ -626,29 +529,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2371-125",
-      "parentName": "R2371-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-05T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2371
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2370-125",
       "parentName": "R2370-125",
       "priority": "1",
@@ -672,21 +552,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2359-125",
-      "parentName": "R2359-125",
+      "name": "R2343-626",
+      "parentName": "R2343-626",
       "priority": "1",
       "owner": "WL",
-      "title": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "description": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
         "end": "2026-12-05T23:59:59.000+0100"
       },
       "relatedLines": [
-        "25"
+        "26E"
       ],
       "relatedStops": [
-        2359
+        2343
       ]
     },
     {
@@ -710,6 +590,29 @@
       ],
       "relatedStops": [
         2343
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2378-626",
+      "parentName": "R2378-626",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Busse halten\nSatzingerweg 41",
+      "description": "Busse halten\nSatzingerweg 41",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-05T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26E"
+      ],
+      "relatedStops": [
+        2378
       ]
     },
     {
@@ -764,12 +667,12 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2915-401",
-      "parentName": "R2915-401",
+      "name": "R2920-401",
+      "parentName": "R2920-401",
       "priority": "1",
       "owner": "WL",
-      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
       "time": {
         "start": "2026-12-05T06:36:47.000+0100",
         "end": "2026-12-05T21:30:00.000+0100"
@@ -778,7 +681,7 @@
         "1A"
       ],
       "relatedStops": [
-        2915
+        2920
       ]
     },
     {
@@ -802,6 +705,29 @@
       ],
       "relatedStops": [
         2922
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2904-401",
+      "parentName": "R2904-401",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:36:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "1A"
+      ],
+      "relatedStops": [
+        2904
       ]
     },
     {
@@ -856,31 +782,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2920-401",
-      "parentName": "R2920-401",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:36:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1A"
-      ],
-      "relatedStops": [
-        2920
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2904-401",
-      "parentName": "R2904-401",
+      "name": "R2915-401",
+      "parentName": "R2915-401",
       "priority": "1",
       "owner": "WL",
       "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
@@ -891,6 +794,29 @@
       },
       "relatedLines": [
         "1A"
+      ],
+      "relatedStops": [
+        2915
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2904-403",
+      "parentName": "R2904-403",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:37:17.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "3A"
       ],
       "relatedStops": [
         2904
@@ -1017,29 +943,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2904-403",
-      "parentName": "R2904-403",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:37:17.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "3A"
-      ],
-      "relatedStops": [
-        2904
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2910-401",
       "parentName": "R2910-401",
       "priority": "1",
@@ -1063,29 +966,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2915-402",
-      "parentName": "R2915-402",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:38:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "2A"
-      ],
-      "relatedStops": [
-        2915
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2922-402",
       "parentName": "R2922-402",
       "priority": "1",
@@ -1101,6 +981,29 @@
       ],
       "relatedStops": [
         2922
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2915-402",
+      "parentName": "R2915-402",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:38:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "2A"
+      ],
+      "relatedStops": [
+        2915
       ]
     },
     {
@@ -1270,29 +1173,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R253-474",
-      "parentName": "R253-474",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Demonstration\nBetrieb ab Weyrgasse",
-      "description": "Demonstration\nBetrieb ab Weyrgasse",
-      "time": {
-        "start": "2026-12-05T11:51:07.000+0100",
-        "end": "2026-12-05T14:00:00.000+0100"
-      },
-      "relatedLines": [
-        "74A"
-      ],
-      "relatedStops": [
-        253
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R22-102",
       "parentName": "R22-102",
       "priority": "1",
@@ -1316,8 +1196,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R10-102",
-      "parentName": "R10-102",
+      "name": "R9-102",
+      "parentName": "R9-102",
       "priority": "1",
       "owner": "WL",
       "title": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
@@ -1330,76 +1210,7 @@
         "2"
       ],
       "relatedStops": [
-        10
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R11-102",
-      "parentName": "R11-102",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
-      "description": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
-      "time": {
-        "start": "2026-12-05T12:19:39.000+0100",
-        "end": "2026-12-05T17:00:00.000+0100"
-      },
-      "relatedLines": [
-        "2"
-      ],
-      "relatedStops": [
-        11
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R12-102",
-      "parentName": "R12-102",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
-      "description": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
-      "time": {
-        "start": "2026-12-05T12:19:39.000+0100",
-        "end": "2026-12-05T17:00:00.000+0100"
-      },
-      "relatedLines": [
-        "2"
-      ],
-      "relatedStops": [
-        12
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R13-102",
-      "parentName": "R13-102",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
-      "description": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
-      "time": {
-        "start": "2026-12-05T12:19:39.000+0100",
-        "end": "2026-12-05T17:00:00.000+0100"
-      },
-      "relatedLines": [
-        "2"
-      ],
-      "relatedStops": [
-        13
+        9
       ]
     },
     {
@@ -1431,8 +1242,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R9-102",
-      "parentName": "R9-102",
+      "name": "R13-102",
+      "parentName": "R13-102",
       "priority": "1",
       "owner": "WL",
       "title": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
@@ -1445,7 +1256,76 @@
         "2"
       ],
       "relatedStops": [
-        9
+        13
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R12-102",
+      "parentName": "R12-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
+      "description": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
+      "time": {
+        "start": "2026-12-05T12:19:39.000+0100",
+        "end": "2026-12-05T17:00:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        12
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R11-102",
+      "parentName": "R11-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
+      "description": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
+      "time": {
+        "start": "2026-12-05T12:19:39.000+0100",
+        "end": "2026-12-05T17:00:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        11
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R10-102",
+      "parentName": "R10-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
+      "description": "Demonstration\nBetrieb ab Parlament, Volkstheater >",
+      "time": {
+        "start": "2026-12-05T12:19:39.000+0100",
+        "end": "2026-12-05T17:00:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        10
       ]
     },
     {
@@ -1523,52 +1403,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R50-102",
-      "parentName": "R50-102",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Demonstration\nBetrieb ab Schwedenplatz >",
-      "description": "Demonstration\nBetrieb ab Schwedenplatz >",
-      "time": {
-        "start": "2026-12-05T12:21:39.000+0100",
-        "end": "2026-12-05T17:00:00.000+0100"
-      },
-      "relatedLines": [
-        "2"
-      ],
-      "relatedStops": [
-        50
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R51-102",
-      "parentName": "R51-102",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Demonstration\nBetrieb ab Schwedenplatz >",
-      "description": "Demonstration\nBetrieb ab Schwedenplatz >",
-      "time": {
-        "start": "2026-12-05T12:21:39.000+0100",
-        "end": "2026-12-05T17:00:00.000+0100"
-      },
-      "relatedLines": [
-        "2"
-      ],
-      "relatedStops": [
-        51
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R55-102",
       "parentName": "R55-102",
       "priority": "1",
@@ -1615,6 +1449,52 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R50-102",
+      "parentName": "R50-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Demonstration\nBetrieb ab Schwedenplatz >",
+      "description": "Demonstration\nBetrieb ab Schwedenplatz >",
+      "time": {
+        "start": "2026-12-05T12:21:39.000+0100",
+        "end": "2026-12-05T17:00:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        50
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R51-102",
+      "parentName": "R51-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Demonstration\nBetrieb ab Schwedenplatz >",
+      "description": "Demonstration\nBetrieb ab Schwedenplatz >",
+      "time": {
+        "start": "2026-12-05T12:21:39.000+0100",
+        "end": "2026-12-05T17:00:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        51
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R54-102",
       "parentName": "R54-102",
       "priority": "1",
@@ -1653,6 +1533,46 @@
       ],
       "relatedStops": [
         134
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R17-0",
+      "parentName": "R17-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
+      "description": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
+      "time": {
+        "start": "2026-12-05T14:53:54.000+0100",
+        "end": "2026-12-05T22:30:00.000+0100"
+      },
+      "relatedStops": [
+        17
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R47-0",
+      "parentName": "R47-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
+      "description": "Veranstaltung\nHaltestelle wird nicht eingehalten\n\n",
+      "time": {
+        "start": "2026-12-05T14:53:54.000+0100",
+        "end": "2026-12-05T22:30:00.000+0100"
+      },
+      "relatedStops": [
+        47
       ]
     },
     {

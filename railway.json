@@ -1,13 +1,13 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-05T03:11:14.858060+00:00",
+  "updated": "2026-12-05T04:15:23.382006+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
       "alerts": [],
-      "records": 121,
+      "records": 107,
       "errors": []
     },
     {
@@ -15,15 +15,43 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 81,
+      "records": 76,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 148,
+      "alerts": [
+        {
+          "train": "S 80 (Zug-Nr. 25001)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "05:08",
+          "expected": "05:20",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22903)",
+          "board": "DEP",
+          "direction": "Payerbach-Reichenau",
+          "planned": "05:04",
+          "expected": "05:19",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25001)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "05:09",
+          "expected": "05:21",
+          "delay": 12,
+          "cancelled": false
+        }
+      ],
+      "records": 138,
       "errors": []
     },
     {
@@ -42,7 +70,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 16,
+      "records": 26,
       "errors": []
     }
   ]

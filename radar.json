@@ -1,89 +1,141 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-05T06:42:06.412127+00:00",
+  "updated": "2026-12-05T08:01:34.663751+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261205-0008-F01",
-      "parentName": "I20261205-0008",
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261205-0013-F01",
+      "parentName": "I20261205-0013",
       "priority": "1",
       "owner": "WL",
-      "title": "U4: Schadhaftes Fahrzeug",
-      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "title": "42: Falschparker",
+      "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "U4: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+            "title": "42: Falschparker",
+            "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-05T07:21:00.000+0100",
-        "end": "2026-12-05T08:49:00.000+0100",
-        "created": "2026-12-05T07:24:00.000+0100",
-        "lastUpdate": "2026-12-05T07:24:00.000+0100"
+        "start": "2026-12-05T08:44:00.000+0100",
+        "resume": "2026-12-05T08:51:00.000+0100",
+        "created": "2026-12-05T08:51:00.000+0100",
+        "lastUpdate": "2026-12-05T08:51:00.000+0100"
       },
+      "location": "Kreuzgasse",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "U4": "ptMetro"
+          "42": "ptTram"
         }
       },
       "relatedLines": [
-        "U4"
+        "42"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 304,
-          "lineName": "U4",
-          "vehicleType": "ptMetro"
+          "lineId": 142,
+          "lineName": "42",
+          "vehicleType": "ptTram"
         }
-      ],
-      "relatedStops": [
-        4435
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "I20260925-0011",
-      "parentName": "I20260925-0011",
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261205-0010",
+      "parentName": "I20261205-0010",
       "priority": "1",
       "owner": "WL",
-      "title": "26E: Gleisbauarbeiten",
-      "description": "Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen.",
-      "descriptionHTML": "<p>Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen. </p>",
+      "title": "26A: Verkehrsunfall",
+      "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+      "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "26A: Verkehrsunfall",
+            "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+            "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
+          }
+        }
+      ],
       "time": {
-        "start": "2026-09-25T08:55:00.000+0200",
-        "end": "2026-12-12T23:55:00.000+0100",
-        "created": "2026-09-25T09:29:00.000+0200",
-        "lastUpdate": "2026-09-26T13:51:00.000+0200"
+        "start": "2026-12-05T07:48:00.000+0100",
+        "end": "2026-12-05T09:25:00.000+0100",
+        "resume": "2026-12-05T07:48:00.000+0100",
+        "created": "2026-12-05T07:48:00.000+0100",
+        "lastUpdate": "2026-12-05T08:55:00.000+0100"
       },
-      "location": "Donaufelder",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "26E": "ptTram"
+          "26A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "26E"
+        "26A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 626,
-          "lineName": "26E",
-          "vehicleType": "ptBus"
+          "lineId": 426,
+          "lineName": "26A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261205-0012",
+      "parentName": "I20261205-0012",
+      "priority": "1",
+      "owner": "WL",
+      "title": "13A: Weihnachts-Einkaufssamstag",
+      "description": "Linie 13A: Kein Betrieb zwischen Neubaugasse U und Burggasse, Neubaugasse.Ersatz: Linie U3.Voraussichtliche Dauer: 19:30 Uhr.Grund: Weihnachts-Einkaufssamstag.",
+      "descriptionHTML": "<p>Linie 13A: <br>Kein Betrieb zwischen Neubaugasse U und Burggasse, Neubaugasse.</p><p>Ersatz: Linie U3.</p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Weihnachts-Einkaufssamstag.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "13A: Weihnachts-Einkaufssamstag",
+            "descriptionPlain": "Linie 13A: Kein Betrieb zwischen Neubaugasse U und Burggasse, Neubaugasse.Ersatz: Linie U3.Voraussichtliche Dauer: 19:30 Uhr.Grund: Weihnachts-Einkaufssamstag.",
+            "descriptionHtml": "<p>Linie 13A: <br>Kein Betrieb zwischen Neubaugasse U und Burggasse, Neubaugasse.</p><p>Ersatz: Linie U3.</p><p>Voraussichtliche Dauer: 19:30 Uhr.</p><p>Grund: Weihnachts-Einkaufssamstag.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-05T09:00:00.000+0100",
+        "resume": "2026-12-05T08:09:00.000+0100",
+        "created": "2026-12-05T07:59:00.000+0100",
+        "lastUpdate": "2026-12-05T08:09:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "13A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 413,
+          "lineName": "13A",
+          "vehicleType": "ptBusCity"
         }
       ]
     },
@@ -156,6 +208,43 @@
           "lineId": 127,
           "lineName": "27",
           "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "I20260925-0011",
+      "parentName": "I20260925-0011",
+      "priority": "1",
+      "owner": "WL",
+      "title": "26E: Gleisbauarbeiten",
+      "description": "Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen.",
+      "descriptionHTML": "<p>Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen. </p>",
+      "time": {
+        "start": "2026-09-25T08:55:00.000+0200",
+        "end": "2026-12-12T23:55:00.000+0100",
+        "created": "2026-09-25T09:29:00.000+0200",
+        "lastUpdate": "2026-09-26T13:51:00.000+0200"
+      },
+      "location": "Donaufelder",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "26E": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "26E"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 626,
+          "lineName": "26E",
+          "vehicleType": "ptBus"
         }
       ]
     },
@@ -579,52 +668,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2920-401",
-      "parentName": "R2920-401",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:36:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1A"
-      ],
-      "relatedStops": [
-        2920
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2922-401",
-      "parentName": "R2922-401",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:36:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1A"
-      ],
-      "relatedStops": [
-        2922
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2947-401",
       "parentName": "R2947-401",
       "priority": "1",
@@ -671,8 +714,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2940-401",
-      "parentName": "R2940-401",
+      "name": "R2922-401",
+      "parentName": "R2922-401",
       "priority": "1",
       "owner": "WL",
       "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
@@ -685,7 +728,7 @@
         "1A"
       ],
       "relatedStops": [
-        2940
+        2922
       ]
     },
     {
@@ -717,8 +760,54 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2904-403",
-      "parentName": "R2904-403",
+      "name": "R2920-401",
+      "parentName": "R2920-401",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:36:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "1A"
+      ],
+      "relatedStops": [
+        2920
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2940-401",
+      "parentName": "R2940-401",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "description": "Weihnachtseinkauf-Samstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:36:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "1A"
+      ],
+      "relatedStops": [
+        2940
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2922-403",
+      "parentName": "R2922-403",
       "priority": "1",
       "owner": "WL",
       "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
@@ -731,7 +820,7 @@
         "3A"
       ],
       "relatedStops": [
-        2904
+        2922
       ]
     },
     {
@@ -786,29 +875,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2922-403",
-      "parentName": "R2922-403",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:37:17.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "3A"
-      ],
-      "relatedStops": [
-        2922
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2920-403",
       "parentName": "R2920-403",
       "priority": "1",
@@ -855,6 +921,29 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2904-403",
+      "parentName": "R2904-403",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:37:17.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "3A"
+      ],
+      "relatedStops": [
+        2904
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R2910-401",
       "parentName": "R2910-401",
       "priority": "1",
@@ -878,29 +967,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2915-402",
-      "parentName": "R2915-402",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
-      "time": {
-        "start": "2026-12-05T06:38:47.000+0100",
-        "end": "2026-12-05T21:30:00.000+0100"
-      },
-      "relatedLines": [
-        "2A"
-      ],
-      "relatedStops": [
-        2915
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2922-402",
       "parentName": "R2922-402",
       "priority": "1",
@@ -916,6 +982,29 @@
       ],
       "relatedStops": [
         2922
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2915-402",
+      "parentName": "R2915-402",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "description": "Weihnachts-Einkaufssamstag\nKein Betrieb",
+      "time": {
+        "start": "2026-12-05T06:38:47.000+0100",
+        "end": "2026-12-05T21:30:00.000+0100"
+      },
+      "relatedLines": [
+        "2A"
+      ],
+      "relatedStops": [
+        2915
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T13:45:58.141805+00:00",
+  "updated": "2026-12-06T14:39:05.020478+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,34 +8,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "IC 648",
-          "board": "ARR",
-          "direction": "Flughafen Wien Bahnhof",
-          "planned": "14:48",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
           "train": "RJ 251",
           "board": "ARR",
           "direction": "Berlin Hbf (Tiefgeschoß)",
           "planned": "14:54",
-          "expected": "15:51",
-          "delay": 57,
+          "expected": "15:54",
+          "delay": 60,
           "cancelled": false
         },
         {
-          "train": "IC 648",
-          "board": "DEP",
-          "direction": "Salzburg Hbf",
-          "planned": "14:57",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "train": "EC 205",
+          "board": "ARR",
+          "direction": "Krakow Glowny",
+          "planned": "15:49",
+          "expected": "16:00",
+          "delay": 11,
+          "cancelled": false
         }
       ],
-      "records": 85,
+      "records": 88,
       "errors": []
     },
     {
@@ -43,34 +34,15 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 83,
+      "records": 81,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "IC 648",
-          "board": "ARR",
-          "direction": "Flughafen Wien Bahnhof",
-          "planned": "15:02",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "IC 648",
-          "board": "DEP",
-          "direction": "Salzburg Hbf",
-          "planned": "15:04",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        }
-      ],
-      "records": 122,
+      "alerts": [],
+      "records": 125,
       "errors": []
     },
     {
@@ -89,7 +61,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 29,
+      "records": 28,
       "errors": []
     }
   ]

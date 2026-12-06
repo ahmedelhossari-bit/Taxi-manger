@@ -1,13 +1,32 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T17:15:08.380430+00:00",
+  "updated": "2026-12-06T17:58:58.480662+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 80,
+      "alerts": [
+        {
+          "train": "S 80 (Zug-Nr. 25456)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "18:56",
+          "expected": "19:19",
+          "delay": 23,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25456)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "18:58",
+          "expected": "19:20",
+          "delay": 22,
+          "cancelled": false
+        }
+      ],
+      "records": 81,
       "errors": []
     },
     {
@@ -15,15 +34,34 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 87,
+      "records": 81,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 128,
+      "alerts": [
+        {
+          "train": "S 3 (Zug-Nr. 25456)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "18:50",
+          "expected": "19:14",
+          "delay": 24,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25456)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "18:51",
+          "expected": "19:14",
+          "delay": 23,
+          "cancelled": false
+        }
+      ],
+      "records": 127,
       "errors": []
     },
     {

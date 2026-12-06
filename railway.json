@@ -1,13 +1,59 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T02:44:52.602301+00:00",
+  "updated": "2026-12-06T03:41:20.230028+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 115,
+      "alerts": [
+        {
+          "train": "S 80 (Zug-Nr. 25000)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "04:56",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25005)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "06:01",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22201)",
+          "board": "DEP",
+          "direction": "Mödling",
+          "planned": "04:39",
+          "expected": "04:54",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25000)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "04:58",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25005)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "06:03",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 114,
       "errors": []
     },
     {
@@ -15,15 +61,70 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 75,
+      "records": 82,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 128,
+      "alerts": [
+        {
+          "train": "REX 3 (Zug-Nr. 22201)",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "04:44",
+          "expected": "04:57",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25000)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "04:50",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25005)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "06:08",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22201)",
+          "board": "DEP",
+          "direction": "Mödling",
+          "planned": "04:45",
+          "expected": "04:58",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25000)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "04:51",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25005)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "06:09",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 141,
       "errors": []
     },
     {
@@ -42,7 +143,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 10,
+      "records": 23,
       "errors": []
     }
   ]

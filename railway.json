@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T06:36:30.861583+00:00",
+  "updated": "2026-12-06T07:55:47.367498+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,60 +8,115 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 160",
+          "train": "S 80 (Zug-Nr. 25016)",
           "board": "ARR",
-          "direction": "Bratislava hl.st.",
-          "planned": "07:18",
-          "expected": "07:43",
-          "delay": 25,
-          "cancelled": false
-        },
-        {
-          "train": "S 1 (Zug-Nr. 28728)",
-          "board": "ARR",
-          "direction": "Wien Liesing Bahnhof",
-          "planned": "07:39",
+          "direction": "Mödling Bahnhof",
+          "planned": "08:56",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "RJX19950",
-          "board": "DEP",
-          "direction": "Innsbruck Hbf",
-          "planned": "07:28",
-          "expected": "07:47",
-          "delay": 19,
+          "train": "D 346",
+          "board": "ARR",
+          "direction": "Bucuresti Nord Gara A",
+          "planned": "09:22",
+          "expected": "09:38",
+          "delay": 16,
           "cancelled": false
         },
         {
-          "train": "RJX 160",
-          "board": "DEP",
-          "direction": "Sargans",
-          "planned": "07:28",
-          "expected": "07:47",
-          "delay": 19,
+          "train": "D 40749",
+          "board": "ARR",
+          "direction": "Kyiv Pasazhyrskyi",
+          "planned": "09:22",
+          "expected": "09:38",
+          "delay": 16,
           "cancelled": false
         },
         {
-          "train": "S 1 (Zug-Nr. 28299)",
+          "train": "D 40007",
+          "board": "ARR",
+          "direction": "Uzhhorod",
+          "planned": "09:22",
+          "expected": "09:38",
+          "delay": 16,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 40421",
+          "board": "ARR",
+          "direction": "Amsterdam Centraal",
+          "planned": "09:48",
+          "expected": "10:01",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 493",
+          "board": "ARR",
+          "direction": "Hamburg-Altona",
+          "planned": "09:48",
+          "expected": "10:01",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25016)",
           "board": "DEP",
-          "direction": "Wien Liesing",
-          "planned": "07:47",
+          "direction": "Wien Aspern Nord",
+          "planned": "08:58",
           "expected": null,
           "delay": null,
           "cancelled": true
+        },
+        {
+          "train": "D 346",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "09:30",
+          "expected": "09:43",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "D 40749",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "09:30",
+          "expected": "09:43",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "D 40007",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "09:30",
+          "expected": "09:43",
+          "delay": 13,
+          "cancelled": false
         }
       ],
-      "records": 105,
+      "records": 101,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 89,
+      "alerts": [
+        {
+          "train": "WB 905",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "09:22",
+          "expected": "09:45",
+          "delay": 23,
+          "cancelled": false
+        }
+      ],
+      "records": 77,
       "errors": []
     },
     {
@@ -70,97 +125,79 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 1218",
+          "train": "D 346",
           "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "07:18",
-          "expected": "07:38",
-          "delay": 20,
+          "direction": "Bucuresti Nord Gara A",
+          "planned": "09:36",
+          "expected": "09:47",
+          "delay": 11,
           "cancelled": false
         },
         {
-          "train": "RJX19950",
+          "train": "D 40749",
           "board": "ARR",
-          "direction": "Flughafen Wien Bahnhof",
-          "planned": "07:33",
-          "expected": "07:51",
+          "direction": "Kyiv Pasazhyrskyi",
+          "planned": "09:36",
+          "expected": "09:47",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "D 40007",
+          "board": "ARR",
+          "direction": "Uzhhorod",
+          "planned": "09:36",
+          "expected": "09:47",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 40421",
+          "board": "ARR",
+          "direction": "Amsterdam Centraal",
+          "planned": "09:39",
+          "expected": "09:57",
           "delay": 18,
           "cancelled": false
         },
         {
-          "train": "RJX 160",
+          "train": "NJ 493",
           "board": "ARR",
-          "direction": "Bratislava hl.st.",
-          "planned": "07:33",
-          "expected": "07:51",
+          "direction": "Hamburg-Altona",
+          "planned": "09:39",
+          "expected": "09:57",
           "delay": 18,
           "cancelled": false
         },
         {
-          "train": "S 1 (Zug-Nr. 28299)",
-          "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 1-2)",
-          "planned": "07:52",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJX 761",
-          "board": "ARR",
-          "direction": "Linz/Donau Hbf",
-          "planned": "08:25",
-          "expected": "08:41",
-          "delay": 16,
+          "train": "D 346",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "09:38",
+          "expected": "09:48",
+          "delay": 10,
           "cancelled": false
         },
         {
-          "train": "EC 1218",
+          "train": "D 40749",
           "board": "DEP",
-          "direction": "München Hbf Gl.5-10",
-          "planned": "07:20",
-          "expected": "07:38",
-          "delay": 18,
+          "direction": "Wien Westbahnhof",
+          "planned": "09:38",
+          "expected": "09:48",
+          "delay": 10,
           "cancelled": false
         },
         {
-          "train": "RJX19950",
+          "train": "D 40007",
           "board": "DEP",
-          "direction": "Innsbruck Hbf",
-          "planned": "07:35",
-          "expected": "07:52",
-          "delay": 17,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 160",
-          "board": "DEP",
-          "direction": "Sargans",
-          "planned": "07:35",
-          "expected": "07:52",
-          "delay": 17,
-          "cancelled": false
-        },
-        {
-          "train": "S 1 (Zug-Nr. 28299)",
-          "board": "DEP",
-          "direction": "Wien Liesing",
-          "planned": "07:54",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJX 761",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "08:27",
-          "expected": "08:42",
-          "delay": 15,
+          "direction": "Wien Westbahnhof",
+          "planned": "09:38",
+          "expected": "09:48",
+          "delay": 10,
           "cancelled": false
         }
       ],
-      "records": 137,
+      "records": 132,
       "errors": []
     },
     {

@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T07:55:47.367498+00:00",
+  "updated": "2026-12-06T08:42:56.125998+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,21 +8,12 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "S 80 (Zug-Nr. 25016)",
-          "board": "ARR",
-          "direction": "Mödling Bahnhof",
-          "planned": "08:56",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
           "train": "D 346",
           "board": "ARR",
           "direction": "Bucuresti Nord Gara A",
           "planned": "09:22",
-          "expected": "09:38",
-          "delay": 16,
+          "expected": "09:43",
+          "delay": 21,
           "cancelled": false
         },
         {
@@ -30,8 +21,8 @@
           "board": "ARR",
           "direction": "Kyiv Pasazhyrskyi",
           "planned": "09:22",
-          "expected": "09:38",
-          "delay": 16,
+          "expected": "09:43",
+          "delay": 21,
           "cancelled": false
         },
         {
@@ -39,8 +30,17 @@
           "board": "ARR",
           "direction": "Uzhhorod",
           "planned": "09:22",
-          "expected": "09:38",
-          "delay": 16,
+          "expected": "09:43",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19969",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "09:32",
+          "expected": "09:45",
+          "delay": 13,
           "cancelled": false
         },
         {
@@ -48,8 +48,8 @@
           "board": "ARR",
           "direction": "Amsterdam Centraal",
           "planned": "09:48",
-          "expected": "10:01",
-          "delay": 13,
+          "expected": "10:04",
+          "delay": 16,
           "cancelled": false
         },
         {
@@ -57,15 +57,15 @@
           "board": "ARR",
           "direction": "Hamburg-Altona",
           "planned": "09:48",
-          "expected": "10:01",
-          "delay": 13,
+          "expected": "10:04",
+          "delay": 16,
           "cancelled": false
         },
         {
-          "train": "S 80 (Zug-Nr. 25016)",
-          "board": "DEP",
-          "direction": "Wien Aspern Nord",
-          "planned": "08:58",
+          "train": "S 80 (Zug-Nr. 25021)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "10:01",
           "expected": null,
           "delay": null,
           "cancelled": true
@@ -75,8 +75,8 @@
           "board": "DEP",
           "direction": "Wien Westbahnhof",
           "planned": "09:30",
-          "expected": "09:43",
-          "delay": 13,
+          "expected": "09:48",
+          "delay": 18,
           "cancelled": false
         },
         {
@@ -84,8 +84,8 @@
           "board": "DEP",
           "direction": "Wien Westbahnhof",
           "planned": "09:30",
-          "expected": "09:43",
-          "delay": 13,
+          "expected": "09:48",
+          "delay": 18,
           "cancelled": false
         },
         {
@@ -93,12 +93,21 @@
           "board": "DEP",
           "direction": "Wien Westbahnhof",
           "planned": "09:30",
-          "expected": "09:43",
-          "delay": 13,
+          "expected": "09:48",
+          "delay": 18,
           "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25021)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "10:03",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 101,
+      "records": 102,
       "errors": []
     },
     {
@@ -111,8 +120,8 @@
           "board": "ARR",
           "direction": "Salzburg Hbf",
           "planned": "09:22",
-          "expected": "09:45",
-          "delay": 23,
+          "expected": "09:53",
+          "delay": 31,
           "cancelled": false
         }
       ],
@@ -129,8 +138,8 @@
           "board": "ARR",
           "direction": "Bucuresti Nord Gara A",
           "planned": "09:36",
-          "expected": "09:47",
-          "delay": 11,
+          "expected": "09:52",
+          "delay": 16,
           "cancelled": false
         },
         {
@@ -138,8 +147,8 @@
           "board": "ARR",
           "direction": "Kyiv Pasazhyrskyi",
           "planned": "09:36",
-          "expected": "09:47",
-          "delay": 11,
+          "expected": "09:52",
+          "delay": 16,
           "cancelled": false
         },
         {
@@ -147,8 +156,8 @@
           "board": "ARR",
           "direction": "Uzhhorod",
           "planned": "09:36",
-          "expected": "09:47",
-          "delay": 11,
+          "expected": "09:52",
+          "delay": 16,
           "cancelled": false
         },
         {
@@ -156,8 +165,8 @@
           "board": "ARR",
           "direction": "Amsterdam Centraal",
           "planned": "09:39",
-          "expected": "09:57",
-          "delay": 18,
+          "expected": "10:00",
+          "delay": 21,
           "cancelled": false
         },
         {
@@ -165,17 +174,26 @@
           "board": "ARR",
           "direction": "Hamburg-Altona",
           "planned": "09:39",
-          "expected": "09:57",
-          "delay": 18,
+          "expected": "10:00",
+          "delay": 21,
           "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25021)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "10:08",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         },
         {
           "train": "D 346",
           "board": "DEP",
           "direction": "Wien Westbahnhof",
           "planned": "09:38",
-          "expected": "09:48",
-          "delay": 10,
+          "expected": "09:53",
+          "delay": 15,
           "cancelled": false
         },
         {
@@ -183,8 +201,8 @@
           "board": "DEP",
           "direction": "Wien Westbahnhof",
           "planned": "09:38",
-          "expected": "09:48",
-          "delay": 10,
+          "expected": "09:53",
+          "delay": 15,
           "cancelled": false
         },
         {
@@ -192,12 +210,21 @@
           "board": "DEP",
           "direction": "Wien Westbahnhof",
           "planned": "09:38",
-          "expected": "09:48",
-          "delay": 10,
+          "expected": "09:53",
+          "delay": 15,
           "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25021)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "10:09",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 132,
+      "records": 133,
       "errors": []
     },
     {
@@ -216,7 +243,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 28,
+      "records": 29,
       "errors": []
     }
   ]

@@ -1,13 +1,41 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T11:31:29.069955+00:00",
+  "updated": "2026-12-06T12:33:05.356370+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 85,
+      "alerts": [
+        {
+          "train": "WB 1004",
+          "board": "ARR",
+          "direction": "Villach Hbf",
+          "planned": "13:45",
+          "expected": "14:09",
+          "delay": 24,
+          "cancelled": false
+        },
+        {
+          "train": "EC 103",
+          "board": "ARR",
+          "direction": "Warszawa Wschodnia",
+          "planned": "13:49",
+          "expected": "14:00",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "RJ 110",
+          "board": "DEP",
+          "direction": "München Hbf",
+          "planned": "13:24",
+          "expected": "13:39",
+          "delay": 15,
+          "cancelled": false
+        }
+      ],
+      "records": 91,
       "errors": []
     },
     {
@@ -15,15 +43,52 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 86,
+      "records": 84,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 122,
+      "alerts": [
+        {
+          "train": "RJ 110",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "13:29",
+          "expected": "13:42",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "WB 1004",
+          "board": "ARR",
+          "direction": "Villach Hbf",
+          "planned": "13:38",
+          "expected": "14:05",
+          "delay": 27,
+          "cancelled": false
+        },
+        {
+          "train": "RJ 110",
+          "board": "DEP",
+          "direction": "München Hbf",
+          "planned": "13:31",
+          "expected": "13:43",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "WB 1004",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "13:40",
+          "expected": "14:06",
+          "delay": 26,
+          "cancelled": false
+        }
+      ],
+      "records": 123,
       "errors": []
     },
     {

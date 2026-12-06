@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T17:58:58.480662+00:00",
+  "updated": "2026-12-06T18:44:21.632850+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,33 +8,43 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "S 80 (Zug-Nr. 25456)",
+          "train": "S 80 (Zug-Nr. 25061)",
           "board": "ARR",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "18:56",
-          "expected": "19:19",
-          "delay": 23,
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "20:01",
+          "expected": "20:19",
+          "delay": 18,
           "cancelled": false
         },
         {
-          "train": "S 80 (Zug-Nr. 25456)",
+          "train": "S 80 (Zug-Nr. 25061)",
           "board": "DEP",
-          "direction": "Wien Aspern Nord",
-          "planned": "18:58",
-          "expected": "19:20",
-          "delay": 22,
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "20:03",
+          "expected": "20:20",
+          "delay": 17,
           "cancelled": false
         }
       ],
-      "records": 81,
+      "records": 79,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 81,
+      "alerts": [
+        {
+          "train": "WB 967",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "19:52",
+          "expected": "20:04",
+          "delay": 12,
+          "cancelled": false
+        }
+      ],
+      "records": 85,
       "errors": []
     },
     {
@@ -43,21 +53,21 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "S 3 (Zug-Nr. 25456)",
+          "train": "S 80 (Zug-Nr. 25061)",
           "board": "ARR",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "18:50",
-          "expected": "19:14",
-          "delay": 24,
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "20:08",
+          "expected": "20:25",
+          "delay": 17,
           "cancelled": false
         },
         {
-          "train": "S 80 (Zug-Nr. 25456)",
+          "train": "S 3 (Zug-Nr. 25061)",
           "board": "DEP",
-          "direction": "Wien Aspern Nord",
-          "planned": "18:51",
-          "expected": "19:14",
-          "delay": 23,
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "20:09",
+          "expected": "20:25",
+          "delay": 16,
           "cancelled": false
         }
       ],

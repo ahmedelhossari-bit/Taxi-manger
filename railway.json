@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T12:33:05.356370+00:00",
+  "updated": "2026-12-06T13:45:58.141805+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,34 +8,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "WB 1004",
+          "train": "IC 648",
           "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "13:45",
-          "expected": "14:09",
-          "delay": 24,
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "14:48",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJ 251",
+          "board": "ARR",
+          "direction": "Berlin Hbf (Tiefgeschoß)",
+          "planned": "14:54",
+          "expected": "15:51",
+          "delay": 57,
           "cancelled": false
         },
         {
-          "train": "EC 103",
-          "board": "ARR",
-          "direction": "Warszawa Wschodnia",
-          "planned": "13:49",
-          "expected": "14:00",
-          "delay": 11,
-          "cancelled": false
-        },
-        {
-          "train": "RJ 110",
+          "train": "IC 648",
           "board": "DEP",
-          "direction": "München Hbf",
-          "planned": "13:24",
-          "expected": "13:39",
-          "delay": 15,
-          "cancelled": false
+          "direction": "Salzburg Hbf",
+          "planned": "14:57",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 91,
+      "records": 85,
       "errors": []
     },
     {
@@ -43,7 +43,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 84,
+      "records": 83,
       "errors": []
     },
     {
@@ -52,43 +52,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJ 110",
+          "train": "IC 648",
           "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "13:29",
-          "expected": "13:42",
-          "delay": 13,
-          "cancelled": false
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "15:02",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         },
         {
-          "train": "WB 1004",
-          "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "13:38",
-          "expected": "14:05",
-          "delay": 27,
-          "cancelled": false
-        },
-        {
-          "train": "RJ 110",
+          "train": "IC 648",
           "board": "DEP",
-          "direction": "München Hbf",
-          "planned": "13:31",
-          "expected": "13:43",
-          "delay": 12,
-          "cancelled": false
-        },
-        {
-          "train": "WB 1004",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "13:40",
-          "expected": "14:06",
-          "delay": 26,
-          "cancelled": false
+          "direction": "Salzburg Hbf",
+          "planned": "15:04",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 123,
+      "records": 122,
       "errors": []
     },
     {
@@ -107,7 +89,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 28,
+      "records": 29,
       "errors": []
     }
   ]

@@ -1,13 +1,13 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-06T20:29:48.221618+00:00",
+  "updated": "2026-12-06T21:22:52.126765+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
       "alerts": [],
-      "records": 91,
+      "records": 96,
       "errors": []
     },
     {
@@ -15,15 +15,25 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 78,
+      "records": 76,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 139,
+      "alerts": [
+        {
+          "train": "RJX13483",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "23:25",
+          "expected": "23:41",
+          "delay": 16,
+          "cancelled": false
+        }
+      ],
+      "records": 131,
       "errors": []
     },
     {
@@ -42,7 +52,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 27,
+      "records": 25,
       "errors": []
     }
   ]

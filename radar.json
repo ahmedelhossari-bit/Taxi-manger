@@ -1,124 +1,80 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-07T15:57:38.602357+00:00",
+  "updated": "2026-12-07T17:04:23.594993+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 60,
-      "alertCause": "heavy traffic",
-      "reasonId": 46,
-      "reasonName": "Verkehrsüberlastung",
-      "name": "I20261207-0024",
-      "parentName": "I20261207-0024",
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261207-0030-F01",
+      "parentName": "I20261207-0030",
       "priority": "1",
       "owner": "WL",
-      "title": "49: Verkehrsüberlastung",
-      "description": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-      "descriptionHTML": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
+      "title": "U6: Rettungseinsatz",
+      "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "49: Verkehrsüberlastung",
-            "descriptionPlain": "Linie 49: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-            "descriptionHtml": "<p><strong>Linie 49:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>"
+            "title": "U6: Rettungseinsatz",
+            "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-07T16:40:00.000+0100",
-        "resume": "2026-12-07T16:40:00.000+0100",
-        "created": "2026-12-07T16:40:00.000+0100",
-        "lastUpdate": "2026-12-07T16:41:00.000+0100"
+        "start": "2026-12-07T17:07:00.000+0100",
+        "resume": "2026-12-07T17:19:00.000+0100",
+        "created": "2026-12-07T17:19:00.000+0100",
+        "lastUpdate": "2026-12-07T17:19:00.000+0100"
       },
+      "location": "Gumpendorfer Straße",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "49": "ptTram"
+          "U6": "ptMetro"
         }
       },
       "relatedLines": [
-        "49"
+        "U6"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 149,
-          "lineName": "49",
-          "vehicleType": "ptTram"
+          "lineId": 306,
+          "lineName": "U6",
+          "vehicleType": "ptMetro"
         }
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 60,
-      "alertCause": "heavy traffic",
-      "reasonId": 46,
-      "reasonName": "Verkehrsüberlastung",
-      "name": "I20261207-0023",
-      "parentName": "I20261207-0023",
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261207-0034-F01",
+      "parentName": "I20261207-0034",
       "priority": "1",
       "owner": "WL",
-      "title": "O: Verkehrsüberlastung",
-      "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-      "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
+      "title": "U1: Betriebsstörung",
+      "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "O: Verkehrsüberlastung",
-            "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-            "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>"
+            "title": "U1: Betriebsstörung",
+            "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-07T16:40:00.000+0100",
-        "resume": "2026-12-07T16:40:00.000+0100",
-        "created": "2026-12-07T16:40:00.000+0100",
-        "lastUpdate": "2026-12-07T16:41:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "O": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "O"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 170,
-          "lineName": "O",
-          "vehicleType": "ptTram"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261207-0027",
-      "parentName": "I20261207-0027",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U1: Schadhaftes Fahrzeug",
-      "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U1: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-07T16:48:00.000+0100",
-        "resume": "2026-12-07T16:48:00.000+0100",
-        "created": "2026-12-07T16:49:00.000+0100",
-        "lastUpdate": "2026-12-07T16:49:00.000+0100"
+        "start": "2026-12-07T17:31:00.000+0100",
+        "resume": "2026-12-07T17:33:00.000+0100",
+        "created": "2026-12-07T17:33:00.000+0100",
+        "lastUpdate": "2026-12-07T17:33:00.000+0100"
       },
       "status": "active",
       "attributes": {
@@ -135,87 +91,101 @@
           "lineName": "U1",
           "vehicleType": "ptMetro"
         }
+      ],
+      "relatedStops": [
+        4138
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 60,
-      "alertCause": "heavy traffic",
-      "reasonId": 46,
-      "reasonName": "Verkehrsüberlastung",
-      "name": "I20261207-0028",
-      "parentName": "I20261207-0028",
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261207-0029-F01",
+      "parentName": "I20261207-0029",
       "priority": "1",
       "owner": "WL",
-      "title": "2: Verkehrsüberlastung",
-      "description": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-      "descriptionHTML": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
+      "title": "D: Verkehrsunfall",
+      "description": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "2: Verkehrsüberlastung",
-            "descriptionPlain": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-            "descriptionHtml": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>"
+            "title": "D: Verkehrsunfall",
+            "descriptionPlain": "Linie D: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie D: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-07T16:55:00.000+0100",
-        "resume": "2026-12-07T16:55:00.000+0100",
-        "created": "2026-12-07T16:56:00.000+0100",
-        "lastUpdate": "2026-12-07T16:56:00.000+0100"
+        "start": "2026-12-07T16:59:00.000+0100",
+        "end": "2026-12-07T18:01:00.000+0100",
+        "resume": "2026-12-07T18:01:00.000+0100",
+        "created": "2026-12-07T17:11:00.000+0100",
+        "lastUpdate": "2026-12-07T18:01:00.000+0100"
       },
-      "status": "active",
+      "location": "Burgring",
+      "status": "resolved",
       "attributes": {
         "relatedLineTypes": {
-          "2": "ptTram"
+          "D": "ptTram"
         }
       },
       "relatedLines": [
-        "2"
+        "D"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 102,
-          "lineName": "2",
+          "lineId": 136,
+          "lineName": "D",
           "vehicleType": "ptTram"
         }
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "I20260925-0011",
-      "parentName": "I20260925-0011",
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261207-0031",
+      "parentName": "I20261207-0031",
       "priority": "1",
       "owner": "WL",
-      "title": "26E: Gleisbauarbeiten",
-      "description": "Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen.",
-      "descriptionHTML": "<p>Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen. </p>",
+      "title": "37: Falschparker",
+      "description": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+      "descriptionHTML": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Falschparker.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "37: Falschparker",
+            "descriptionPlain": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
+            "descriptionHtml": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Falschparker.</p>"
+          }
+        }
+      ],
       "time": {
-        "start": "2026-09-25T08:55:00.000+0200",
-        "end": "2026-12-12T23:55:00.000+0100",
-        "created": "2026-09-25T09:29:00.000+0200",
-        "lastUpdate": "2026-09-26T13:51:00.000+0200"
+        "start": "2026-12-07T17:14:00.000+0100",
+        "end": "2026-12-07T18:03:00.000+0100",
+        "resume": "2026-12-07T17:14:00.000+0100",
+        "created": "2026-12-07T17:14:00.000+0100",
+        "lastUpdate": "2026-12-07T18:03:00.000+0100"
       },
-      "location": "Donaufelder",
-      "status": "active",
+      "status": "resolved",
       "attributes": {
         "relatedLineTypes": {
-          "26E": "ptTram"
+          "37": "ptTram"
         }
       },
       "relatedLines": [
-        "26E"
+        "37"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 626,
-          "lineName": "26E",
-          "vehicleType": "ptBus"
+          "lineId": 137,
+          "lineName": "37",
+          "vehicleType": "ptTram"
         }
       ]
     },
@@ -293,175 +263,125 @@
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 14,
-      "alertCause": "emergency medical services",
-      "reasonId": 9,
-      "reasonName": "Rettungseinsatz",
-      "name": "I20261207-0021-F01",
-      "parentName": "I20261207-0021",
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261207-0032-F01",
+      "parentName": "I20261207-0032",
       "priority": "1",
       "owner": "WL",
-      "title": "5: Rettungseinsatz",
-      "description": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "title": "U4: Betriebsstörung",
+      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "5: Rettungseinsatz",
-            "descriptionPlain": "Linie 5: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 5: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+            "title": "U4: Betriebsstörung",
+            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-07T15:45:00.000+0100",
-        "resume": "2026-12-07T15:55:00.000+0100",
-        "created": "2026-12-07T15:55:00.000+0100",
-        "lastUpdate": "2026-12-07T15:55:00.000+0100"
+        "start": "2026-12-07T17:16:00.000+0100",
+        "resume": "2026-12-07T17:17:00.000+0100",
+        "created": "2026-12-07T17:17:00.000+0100",
+        "lastUpdate": "2026-12-07T17:17:00.000+0100"
       },
+      "location": "Braunschweiggasse",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "5": "ptTram"
+          "U4": "ptMetro"
         }
       },
       "relatedLines": [
-        "5"
+        "U4"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 105,
-          "lineName": "5",
-          "vehicleType": "ptTram"
-        }
-      ],
-      "relatedStops": [
-        351
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 14,
-      "alertCause": "emergency medical services",
-      "reasonId": 9,
-      "reasonName": "Rettungseinsatz",
-      "name": "I20261207-0022-F01",
-      "parentName": "I20261207-0022",
-      "priority": "1",
-      "owner": "WL",
-      "title": "60: Rettungseinsatz",
-      "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "60: Rettungseinsatz",
-            "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-07T16:00:00.000+0100",
-        "resume": "2026-12-07T16:03:00.000+0100",
-        "created": "2026-12-07T16:03:00.000+0100",
-        "lastUpdate": "2026-12-07T16:03:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "60": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 160,
-          "lineName": "60",
-          "vehicleType": "ptTram"
-        }
-      ],
-      "relatedStops": [
-        1620
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 60,
-      "alertCause": "heavy traffic",
-      "reasonId": 46,
-      "reasonName": "Verkehrsüberlastung",
-      "name": "I20261207-0026",
-      "parentName": "I20261207-0026",
-      "priority": "1",
-      "owner": "WL",
-      "title": "22A: Verkehrsüberlastung",
-      "description": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-      "descriptionHTML": "<p>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "22A: Verkehrsüberlastung",
-            "descriptionPlain": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-            "descriptionHtml": "<p>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-07T16:46:00.000+0100",
-        "resume": "2026-12-07T16:46:00.000+0100",
-        "created": "2026-12-07T16:46:00.000+0100",
-        "lastUpdate": "2026-12-07T16:46:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "22A": "ptBusCity"
-        }
-      },
-      "relatedLines": [
-        "22A"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 422,
-          "lineName": "22A",
-          "vehicleType": "ptBusCity"
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
         }
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 60,
-      "alertCause": "heavy traffic",
-      "reasonId": 46,
-      "reasonName": "Verkehrsüberlastung",
-      "name": "I20261207-0025",
-      "parentName": "I20261207-0025",
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261207-0033",
+      "parentName": "I20261207-0033",
       "priority": "1",
       "owner": "WL",
-      "title": "2: Verkehrsüberlastung",
-      "description": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-      "descriptionHTML": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
+      "title": "U2: Verspätungen",
+      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
       "languages": [
         {
           "de": {
-            "title": "2: Verkehrsüberlastung",
-            "descriptionPlain": "Linie 2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-            "descriptionHtml": "<p><strong>Linie 2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>"
+            "title": "U2: Verspätungen",
+            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-07T16:41:00.000+0100",
-        "end": "2026-12-07T16:55:00.000+0100",
-        "resume": "2026-12-07T16:41:00.000+0100",
-        "created": "2026-12-07T16:41:00.000+0100",
-        "lastUpdate": "2026-12-07T16:55:00.000+0100"
+        "start": "2026-12-07T17:28:00.000+0100",
+        "resume": "2026-12-07T17:28:00.000+0100",
+        "created": "2026-12-07T17:29:00.000+0100",
+        "lastUpdate": "2026-12-07T17:29:00.000+0100"
       },
-      "status": "resolved",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U2": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U2"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 302,
+          "lineName": "U2",
+          "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261207-0035-F01",
+      "parentName": "I20261207-0035",
+      "priority": "1",
+      "owner": "WL",
+      "title": "2: Falschparker",
+      "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "2: Falschparker",
+            "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-07T17:50:00.000+0100",
+        "resume": "2026-12-07T17:58:00.000+0100",
+        "created": "2026-12-07T17:58:00.000+0100",
+        "lastUpdate": "2026-12-07T17:58:00.000+0100"
+      },
+      "location": "Wilhelminenstraße",
+      "status": "active",
       "attributes": {
         "relatedLineTypes": {
           "2": "ptTram"
@@ -479,26 +399,132 @@
       ]
     },
     {
-      "refTrafficInfoCategoryId": 3,
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261207-0029-F02",
+      "parentName": "I20261207-0029",
+      "priority": "1",
+      "owner": "WL",
+      "title": "1: Verkehrsunfall",
+      "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "1: Verkehrsunfall",
+            "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-07T16:59:00.000+0100",
+        "end": "2026-12-07T18:01:00.000+0100",
+        "resume": "2026-12-07T18:01:00.000+0100",
+        "created": "2026-12-07T17:11:00.000+0100",
+        "lastUpdate": "2026-12-07T18:01:00.000+0100"
+      },
+      "location": "Burgring",
+      "status": "resolved",
+      "attributes": {
+        "relatedLineTypes": {
+          "1": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "1"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 101,
+          "lineName": "1",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 60,
+      "alertCause": "heavy traffic",
+      "reasonId": 46,
+      "reasonName": "Verkehrsüberlastung",
+      "name": "I20261207-0023",
+      "parentName": "I20261207-0023",
+      "priority": "1",
+      "owner": "WL",
+      "title": "O: Verkehrsüberlastung",
+      "description": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+      "descriptionHTML": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "O: Verkehrsüberlastung",
+            "descriptionPlain": "Linie O: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+            "descriptionHtml": "<p><strong>Linie O:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verkehrsüberlastung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-07T16:40:00.000+0100",
+        "resume": "2026-12-07T16:40:00.000+0100",
+        "created": "2026-12-07T16:40:00.000+0100",
+        "lastUpdate": "2026-12-07T16:41:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "O": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 170,
+          "lineName": "O",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
       "alertCauseId": 255,
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R318-437",
-      "parentName": "R318-437",
+      "name": "I20260925-0011",
+      "parentName": "I20260925-0011",
       "priority": "1",
       "owner": "WL",
-      "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
-      "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
+      "title": "26E: Gleisbauarbeiten",
+      "description": "Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen.",
+      "descriptionHTML": "<p>Die Kapazitäten der Ersatzlinie 26E sind nicht mit denen einer Straßenbahn vergleichbar. Weichen Sie daher nach Möglichkeit auf die U1 und die S-Bahn über Leopoldau S U oder Praterstern S U aus. Ab Kagraner Platz U können Sie auf die Linie 31A und ab Leopoldauer Straße auf die Linie 29A umsteigen. Alternativ können Sie auch mit der Linie 31A bis Siemensstraße S fahren und dort in die S-Bahn umsteigen. Außerdem können Sie ab Kagran U auf die Linie 27A und ab Leopoldauer Straße auf die Linie 29A umsteigen. </p>",
       "time": {
-        "start": "2026-12-03T00:00:21.000+0100",
-        "end": "2026-12-07T23:59:59.000+0100"
+        "start": "2026-09-25T08:55:00.000+0200",
+        "end": "2026-12-12T23:55:00.000+0100",
+        "created": "2026-09-25T09:29:00.000+0200",
+        "lastUpdate": "2026-09-26T13:51:00.000+0200"
+      },
+      "location": "Donaufelder",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "26E": "ptTram"
+        }
       },
       "relatedLines": [
-        "37A"
+        "26E"
       ],
-      "relatedStops": [
-        318
+      "relatedLinesDetails": [
+        {
+          "lineId": 626,
+          "lineName": "26E",
+          "vehicleType": "ptBus"
+        }
       ]
     },
     {
@@ -522,6 +548,29 @@
       ],
       "relatedStops": [
         293
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R318-437",
+      "parentName": "R318-437",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
+      "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
+      "time": {
+        "start": "2026-12-03T00:00:21.000+0100",
+        "end": "2026-12-07T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "37A"
+      ],
+      "relatedStops": [
+        318
       ]
     },
     {
@@ -568,6 +617,29 @@
       ],
       "relatedStops": [
         2379
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-126",
+      "parentName": "R2373-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten in\nTokiostraße",
+      "description": "Züge halten in\nTokiostraße",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-07T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2373
       ]
     },
     {
@@ -760,52 +832,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2373-125",
-      "parentName": "R2373-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Züge halten\nDonaufelder Straße 175-177",
-      "description": "Züge halten\nDonaufelder Straße 175-177",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-07T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2373-126",
-      "parentName": "R2373-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Züge halten in\nTokiostraße",
-      "description": "Züge halten in\nTokiostraße",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-07T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2373-127",
       "parentName": "R2373-127",
       "priority": "1",
@@ -818,6 +844,29 @@
       },
       "relatedLines": [
         "27"
+      ],
+      "relatedStops": [
+        2373
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-125",
+      "parentName": "R2373-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten\nDonaufelder Straße 175-177",
+      "description": "Züge halten\nDonaufelder Straße 175-177",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-07T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
       ],
       "relatedStops": [
         2373
@@ -938,21 +987,44 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1606-160",
-      "parentName": "R1606-160",
+      "name": "R1368-102",
+      "parentName": "R1368-102",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
       "time": {
-        "start": "2026-12-07T15:59:13.000+0100",
-        "end": "2026-12-07T16:58:00.000+0100"
+        "start": "2026-12-07T17:51:26.000+0100",
+        "end": "2026-12-07T18:50:00.000+0100"
       },
       "relatedLines": [
-        "60"
+        "2"
       ],
       "relatedStops": [
-        1606
+        1368
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1367-102",
+      "parentName": "R1367-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-07T17:51:26.000+0100",
+        "end": "2026-12-07T18:50:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        1367
       ]
     },
     {

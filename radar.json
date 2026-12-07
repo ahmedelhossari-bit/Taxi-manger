@@ -1,6 +1,6 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-07T03:51:45.481607+00:00",
+  "updated": "2026-12-07T05:10:20.712503+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
@@ -112,26 +112,233 @@
       ]
     },
     {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R318-437",
-      "parentName": "R318-437",
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 3,
+      "alertCause": "police activity",
+      "reasonId": 47,
+      "reasonName": "Polizeieinsatz",
+      "name": "I20261207-0001-F01",
+      "parentName": "I20261207-0001",
       "priority": "1",
       "owner": "WL",
-      "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
-      "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
+      "title": "U4: Polizeieinsatz",
+      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U4: Polizeieinsatz",
+            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
       "time": {
-        "start": "2026-12-03T00:00:21.000+0100",
-        "end": "2026-12-07T23:59:59.000+0100"
+        "start": "2026-12-07T05:22:00.000+0100",
+        "resume": "2026-12-07T05:45:00.000+0100",
+        "created": "2026-12-07T05:45:00.000+0100",
+        "lastUpdate": "2026-12-07T05:45:00.000+0100"
+      },
+      "location": "Friedensbrücke",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U4": "ptMetro"
+        }
       },
       "relatedLines": [
-        "37A"
+        "U4"
       ],
-      "relatedStops": [
-        318
+      "relatedLinesDetails": [
+        {
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 40,
+      "alertCause": "level crossing failure",
+      "reasonId": 42,
+      "reasonName": "Störung an einem Bahnübergang",
+      "name": "I20261207-0002-F01",
+      "parentName": "I20261207-0002",
+      "priority": "1",
+      "owner": "WL",
+      "title": "16A: Störung an einem Bahnübergang",
+      "description": "Linie 16A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 16A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "16A: Störung an einem Bahnübergang",
+            "descriptionPlain": "Linie 16A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 16A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-07T05:45:00.000+0100",
+        "resume": "2026-12-07T05:53:00.000+0100",
+        "created": "2026-12-07T05:53:00.000+0100",
+        "lastUpdate": "2026-12-07T05:53:00.000+0100"
+      },
+      "location": "Himberger Straße",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "16A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "16A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 416,
+          "lineName": "16A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 40,
+      "alertCause": "level crossing failure",
+      "reasonId": 42,
+      "reasonName": "Störung an einem Bahnübergang",
+      "name": "I20261207-0002-F02",
+      "parentName": "I20261207-0002",
+      "priority": "1",
+      "owner": "WL",
+      "title": "17A: Störung an einem Bahnübergang",
+      "description": "Linie 17A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 17A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "17A: Störung an einem Bahnübergang",
+            "descriptionPlain": "Linie 17A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 17A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-07T05:45:00.000+0100",
+        "resume": "2026-12-07T05:53:00.000+0100",
+        "created": "2026-12-07T05:53:00.000+0100",
+        "lastUpdate": "2026-12-07T05:53:00.000+0100"
+      },
+      "location": "Himberger Straße",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "17A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "17A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 417,
+          "lineName": "17A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 40,
+      "alertCause": "level crossing failure",
+      "reasonId": 42,
+      "reasonName": "Störung an einem Bahnübergang",
+      "name": "I20261207-0002-F03",
+      "parentName": "I20261207-0002",
+      "priority": "1",
+      "owner": "WL",
+      "title": "67A: Störung an einem Bahnübergang",
+      "description": "Linie 67A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 67A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "67A: Störung an einem Bahnübergang",
+            "descriptionPlain": "Linie 67A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 67A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-07T05:45:00.000+0100",
+        "resume": "2026-12-07T05:53:00.000+0100",
+        "created": "2026-12-07T05:53:00.000+0100",
+        "lastUpdate": "2026-12-07T05:53:00.000+0100"
+      },
+      "location": "Himberger Straße",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "67A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "67A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 467,
+          "lineName": "67A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 40,
+      "alertCause": "level crossing failure",
+      "reasonId": 42,
+      "reasonName": "Störung an einem Bahnübergang",
+      "name": "I20261207-0002-F04",
+      "parentName": "I20261207-0002",
+      "priority": "1",
+      "owner": "WL",
+      "title": "67B: Störung an einem Bahnübergang",
+      "description": "Linie 67B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 67B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "67B: Störung an einem Bahnübergang",
+            "descriptionPlain": "Linie 67B: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 67B: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-07T05:45:00.000+0100",
+        "resume": "2026-12-07T05:53:00.000+0100",
+        "created": "2026-12-07T05:53:00.000+0100",
+        "lastUpdate": "2026-12-07T05:53:00.000+0100"
+      },
+      "location": "Himberger Straße",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "67B": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "67B"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 267,
+          "lineName": "67B",
+          "vehicleType": "ptBusCity"
+        }
       ]
     },
     {
@@ -163,67 +370,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2380-626",
-      "parentName": "R2380-626",
+      "name": "R318-437",
+      "parentName": "R318-437",
       "priority": "1",
       "owner": "WL",
-      "title": "Busse halten\nHoßplatz 11",
-      "description": "Busse halten\nHoßplatz 11",
+      "title": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
+      "description": "Bauarbeiten\nBusse halten Pasettistraße vor Hellwagstraße (bei Linie 5A)",
       "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
+        "start": "2026-12-03T00:00:21.000+0100",
         "end": "2026-12-07T23:59:59.000+0100"
       },
       "relatedLines": [
-        "26E"
+        "37A"
       ],
       "relatedStops": [
-        2380
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2379-626",
-      "parentName": "R2379-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Busse halten\nBessemerstraße 1-3",
-      "description": "Busse halten\nBessemerstraße 1-3",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-07T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2379
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2558-125",
-      "parentName": "R2558-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-07T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2558
+        318
       ]
     },
     {
@@ -255,29 +416,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2343-626",
-      "parentName": "R2343-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-07T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2343
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2343-125",
       "parentName": "R2343-125",
       "priority": "1",
@@ -290,6 +428,29 @@
       },
       "relatedLines": [
         "25"
+      ],
+      "relatedStops": [
+        2343
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2343-626",
+      "parentName": "R2343-626",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-07T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26E"
       ],
       "relatedStops": [
         2343
@@ -416,6 +577,29 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2373-127",
+      "parentName": "R2373-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linie 25 in\nTokiostraße benützen",
+      "description": "Linie 25 in\nTokiostraße benützen",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-07T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        2373
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R2373-126",
       "parentName": "R2373-126",
       "priority": "1",
@@ -439,21 +623,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2373-127",
-      "parentName": "R2373-127",
+      "name": "R2379-626",
+      "parentName": "R2379-626",
       "priority": "1",
       "owner": "WL",
-      "title": "Linie 25 in\nTokiostraße benützen",
-      "description": "Linie 25 in\nTokiostraße benützen",
+      "title": "Busse halten\nBessemerstraße 1-3",
+      "description": "Busse halten\nBessemerstraße 1-3",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
         "end": "2026-12-07T23:59:59.000+0100"
       },
       "relatedLines": [
-        "27"
+        "26E"
       ],
       "relatedStops": [
-        2373
+        2379
       ]
     },
     {
@@ -485,6 +669,52 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2380-626",
+      "parentName": "R2380-626",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Busse halten\nHoßplatz 11",
+      "description": "Busse halten\nHoßplatz 11",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-07T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26E"
+      ],
+      "relatedStops": [
+        2380
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2558-125",
+      "parentName": "R2558-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-07T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2558
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R3886-480",
       "parentName": "R3886-480",
       "priority": "1",
@@ -500,75 +730,6 @@
       ],
       "relatedStops": [
         3886
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R407-506",
-      "parentName": "R407-506",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Bauarbeiten\nBusse halten Quellenstraße 189",
-      "description": "Bauarbeiten\nBusse halten Quellenstraße 189",
-      "time": {
-        "start": "2026-12-07T00:54:15.000+0100",
-        "end": "2026-12-07T05:04:00.000+0100"
-      },
-      "relatedLines": [
-        "N6"
-      ],
-      "relatedStops": [
-        407
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R402-506",
-      "parentName": "R402-506",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
-      "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
-      "time": {
-        "start": "2026-12-07T00:55:16.000+0100",
-        "end": "2026-12-07T05:05:00.000+0100"
-      },
-      "relatedLines": [
-        "N6"
-      ],
-      "relatedStops": [
-        402
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2372-520",
-      "parentName": "R2372-520",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nBusse halten auf der Hauptfahrbahn",
-      "description": "Gleisbauarbeiten\nBusse halten auf der Hauptfahrbahn",
-      "time": {
-        "start": "2026-12-07T01:16:19.000+0100",
-        "end": "2026-12-07T04:52:00.000+0100"
-      },
-      "relatedLines": [
-        "N20"
-      ],
-      "relatedStops": [
-        2372
       ]
     },
     {

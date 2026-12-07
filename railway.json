@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-07T16:54:00.106546+00:00",
+  "updated": "2026-12-07T17:55:26.943650+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,51 +8,43 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 100",
-          "board": "ARR",
-          "direction": "Wien Westbahnhof",
-          "planned": "17:58",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "IC 534",
-          "board": "ARR",
-          "direction": "Graz Hbf",
-          "planned": "18:07",
-          "expected": "18:22",
-          "delay": 15,
+          "train": "NJ 40490",
+          "board": "DEP",
+          "direction": "Amsterdam Centraal",
+          "planned": "18:36",
+          "expected": "19:06",
+          "delay": 30,
           "cancelled": false
         },
         {
-          "train": "RJX 67",
+          "train": "NJ 492",
           "board": "DEP",
-          "direction": "Budapest-Keleti",
-          "planned": "17:40",
-          "expected": "17:54",
-          "delay": 14,
-          "cancelled": false
-        },
-        {
-          "train": "REX 6 (Zug-Nr. 7688)",
-          "board": "DEP",
-          "direction": "Deutschkreutz",
-          "planned": "17:59",
-          "expected": "18:12",
-          "delay": 13,
+          "direction": "Hamburg-Altona",
+          "planned": "18:36",
+          "expected": "19:06",
+          "delay": 30,
           "cancelled": false
         }
       ],
-      "records": 91,
+      "records": 94,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 82,
+      "alerts": [
+        {
+          "train": "WB 79219",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "18:52",
+          "expected": "19:02",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 79,
       "errors": []
     },
     {
@@ -61,43 +53,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "IC 534",
-          "board": "ARR",
-          "direction": "Graz Hbf",
-          "planned": "18:00",
-          "expected": "18:18",
-          "delay": 18,
-          "cancelled": false
-        },
-        {
-          "train": "REX 6 (Zug-Nr. 7688)",
-          "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "18:04",
-          "expected": "18:16",
-          "delay": 12,
-          "cancelled": false
-        },
-        {
-          "train": "IC 534",
+          "train": "NJ 40490",
           "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "18:02",
-          "expected": "18:19",
-          "delay": 17,
+          "direction": "Amsterdam Centraal",
+          "planned": "18:44",
+          "expected": "19:11",
+          "delay": 27,
           "cancelled": false
         },
         {
-          "train": "REX 6 (Zug-Nr. 7688)",
+          "train": "NJ 492",
           "board": "DEP",
-          "direction": "Deutschkreutz",
-          "planned": "18:06",
-          "expected": "18:17",
-          "delay": 11,
+          "direction": "Hamburg-Altona",
+          "planned": "18:44",
+          "expected": "19:11",
+          "delay": 27,
           "cancelled": false
         }
       ],
-      "records": 124,
+      "records": 123,
       "errors": []
     },
     {

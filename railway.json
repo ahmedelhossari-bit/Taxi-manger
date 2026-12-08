@@ -1,13 +1,32 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-08T08:54:18.537358+00:00",
+  "updated": "2026-12-08T09:58:21.379707+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 92,
+      "alerts": [
+        {
+          "train": "RJ 53",
+          "board": "ARR",
+          "direction": "Praha hl.n.",
+          "planned": "10:54",
+          "expected": "11:04",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22920)",
+          "board": "ARR",
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "11:03",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 86,
       "errors": []
     },
     {
@@ -15,15 +34,25 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 77,
+      "records": 82,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 135,
+      "alerts": [
+        {
+          "train": "CJX 9 (Zug-Nr. 22920)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "10:58",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 129,
       "errors": []
     },
     {
@@ -40,10 +69,12 @@
     {
       "name": "Flughafen Wien",
       "id": "1293001",
-      "status": "OK",
+      "status": "PARTIAL",
       "alerts": [],
-      "records": 28,
-      "errors": []
+      "records": 15,
+      "errors": [
+        "<urlopen error [Errno 111] Connection refused>"
+      ]
     }
   ]
 }

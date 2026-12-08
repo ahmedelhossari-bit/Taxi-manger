@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-08T16:43:15.095484+00:00",
+  "updated": "2026-12-08T17:38:30.368041+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,58 +8,13 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX13477",
+          "train": "RJX 165",
           "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "17:32",
-          "expected": "18:11",
-          "delay": 39,
+          "direction": "Zürich HB",
+          "planned": "18:32",
+          "expected": "18:42",
+          "delay": 10,
           "cancelled": false
-        },
-        {
-          "train": "RJX 67",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "17:32",
-          "expected": "18:11",
-          "delay": 39,
-          "cancelled": false
-        },
-        {
-          "train": "REX22760 (Zug-Nr. 22760)",
-          "board": "ARR",
-          "direction": "Wolfsthal Bahnhof",
-          "planned": "18:06",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJX 67",
-          "board": "DEP",
-          "direction": "Budapest-Keleti",
-          "planned": "17:40",
-          "expected": "18:18",
-          "delay": 38,
-          "cancelled": false
-        },
-        {
-          "train": "RJX13477",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "17:42",
-          "expected": "18:16",
-          "delay": 34,
-          "cancelled": false
-        },
-        {
-          "train": "S 22760 (Zug-Nr. 22760)",
-          "board": "DEP",
-          "direction": "Mödling Bahnhof",
-          "planned": "18:12",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
         },
         {
           "train": "NJ 448",
@@ -69,17 +24,54 @@
           "expected": "18:43",
           "delay": 30,
           "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25054)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "18:28",
+          "expected": "18:38",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 40490",
+          "board": "DEP",
+          "direction": "Amsterdam Centraal",
+          "planned": "18:36",
+          "expected": "18:46",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 492",
+          "board": "DEP",
+          "direction": "Hamburg-Altona",
+          "planned": "18:36",
+          "expected": "18:46",
+          "delay": 10,
+          "cancelled": false
         }
       ],
-      "records": 89,
+      "records": 84,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 81,
+      "alerts": [
+        {
+          "train": "WB 79219",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "18:52",
+          "expected": "19:04",
+          "delay": 12,
+          "cancelled": false
+        }
+      ],
+      "records": 84,
       "errors": []
     },
     {
@@ -88,58 +80,22 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX13477",
+          "train": "RJX13479",
           "board": "ARR",
           "direction": "Bregenz Bahnhof",
-          "planned": "17:25",
-          "expected": "18:07",
-          "delay": 42,
+          "planned": "19:25",
+          "expected": "21:09",
+          "delay": 104,
           "cancelled": false
         },
         {
-          "train": "RJX 67",
+          "train": "RJX 69",
           "board": "ARR",
           "direction": "München Hbf",
-          "planned": "17:25",
-          "expected": "18:07",
-          "delay": 42,
+          "planned": "19:25",
+          "expected": "21:09",
+          "delay": 104,
           "cancelled": false
-        },
-        {
-          "train": "S 22760 (Zug-Nr. 22760)",
-          "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "18:17",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJX13477",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "17:27",
-          "expected": "18:08",
-          "delay": 41,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 67",
-          "board": "DEP",
-          "direction": "Budapest-Keleti",
-          "planned": "17:27",
-          "expected": "18:08",
-          "delay": 41,
-          "cancelled": false
-        },
-        {
-          "train": "S 22760 (Zug-Nr. 22760)",
-          "board": "DEP",
-          "direction": "Mödling Bahnhof",
-          "planned": "18:19",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
         },
         {
           "train": "NJ 448",
@@ -149,9 +105,18 @@
           "expected": "18:47",
           "delay": 27,
           "cancelled": false
+        },
+        {
+          "train": "RJX 165",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "18:27",
+          "expected": "18:38",
+          "delay": 11,
+          "cancelled": false
         }
       ],
-      "records": 135,
+      "records": 125,
       "errors": []
     },
     {
@@ -171,25 +136,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX13477",
+          "train": "IC 745",
           "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "17:57",
-          "expected": "18:29",
-          "delay": 32,
-          "cancelled": false
+          "direction": "Salzburg Hbf",
+          "planned": "20:27",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         },
         {
-          "train": "REX22760 (Zug-Nr. 22760)",
+          "train": "IC 840",
           "board": "DEP",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "17:46",
+          "direction": "Vöcklabruck",
+          "planned": "20:34",
           "expected": null,
           "delay": null,
           "cancelled": true
         }
       ],
-      "records": 30,
+      "records": 28,
       "errors": []
     }
   ]

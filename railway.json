@@ -1,13 +1,86 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-08T04:15:27.301679+00:00",
+  "updated": "2026-12-08T05:29:41.563642+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 110,
+      "alerts": [
+        {
+          "train": "S 80 (Zug-Nr. 25006)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "06:26",
+          "expected": "07:10",
+          "delay": 44,
+          "cancelled": false
+        },
+        {
+          "train": "EC 463",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "06:32",
+          "expected": "06:44",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "REX 64 (Zug-Nr. 2606)",
+          "board": "ARR",
+          "direction": "Eisenstadt Bahnhof",
+          "planned": "06:42",
+          "expected": "06:52",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "REX 63 (Zug-Nr. 7906)",
+          "board": "ARR",
+          "direction": "Fertöszentmiklós",
+          "planned": "06:42",
+          "expected": "06:52",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "REX 8 (Zug-Nr. 2503)",
+          "board": "ARR",
+          "direction": "Bratislava hl.st.",
+          "planned": "06:46",
+          "expected": "06:56",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 19947",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "07:18",
+          "expected": "07:41",
+          "delay": 23,
+          "cancelled": false
+        },
+        {
+          "train": "REX 92 (Zug-Nr. 2789)",
+          "board": "DEP",
+          "direction": "Aspang Markt",
+          "planned": "06:26",
+          "expected": "06:56",
+          "delay": 30,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25006)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "06:28",
+          "expected": "07:11",
+          "delay": 43,
+          "cancelled": false
+        }
+      ],
+      "records": 109,
       "errors": []
     },
     {
@@ -15,15 +88,97 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 86,
+      "records": 84,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 138,
+      "alerts": [
+        {
+          "train": "S 3 (Zug-Nr. 25006)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "06:20",
+          "expected": "07:05",
+          "delay": 45,
+          "cancelled": false
+        },
+        {
+          "train": "EC 463",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "06:24",
+          "expected": "06:38",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "REX 92 (Zug-Nr. 2789)",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "06:31",
+          "expected": "06:59",
+          "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 131",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "06:58",
+          "expected": "07:09",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 19947",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "07:10",
+          "expected": "07:37",
+          "delay": 27,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25006)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "06:21",
+          "expected": "07:05",
+          "delay": 44,
+          "cancelled": false
+        },
+        {
+          "train": "EC 463",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "06:27",
+          "expected": "06:40",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "REX 92 (Zug-Nr. 2789)",
+          "board": "DEP",
+          "direction": "Aspang Markt",
+          "planned": "06:34",
+          "expected": "07:01",
+          "delay": 27,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 131",
+          "board": "DEP",
+          "direction": "Trieste Centrale",
+          "planned": "07:00",
+          "expected": "07:10",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 140,
       "errors": []
     },
     {
@@ -42,7 +197,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 26,
+      "records": 28,
       "errors": []
     }
   ]

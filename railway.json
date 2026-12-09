@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-09T02:02:42.470254+00:00",
+  "updated": "2026-12-09T03:23:31.820771+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,16 +8,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJ 263",
+          "train": "REX 7 (Zug-Nr. 22703)",
           "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "03:20",
-          "expected": "03:36",
-          "delay": 16,
+          "direction": "Wien Meidling Bahnhof",
+          "planned": "04:20",
+          "expected": "04:31",
+          "delay": 11,
           "cancelled": false
+        },
+        {
+          "train": "REX 7 (Zug-Nr. 22704)",
+          "board": "ARR",
+          "direction": "Wolfsthal Bahnhof",
+          "planned": "05:06",
+          "expected": "05:19",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "REX 7 (Zug-Nr. 22706)",
+          "board": "ARR",
+          "direction": "Wolfsthal Bahnhof",
+          "planned": "05:36",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 7 (Zug-Nr. 22703)",
+          "board": "DEP",
+          "direction": "Wolfsthal",
+          "planned": "04:22",
+          "expected": "04:32",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22706)",
+          "board": "DEP",
+          "direction": "Mödling",
+          "planned": "05:42",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 23,
+      "records": 97,
       "errors": []
     },
     {
@@ -25,7 +61,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 12,
+      "records": 63,
       "errors": []
     },
     {
@@ -34,25 +70,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJ 263",
-          "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "03:13",
-          "expected": "03:31",
-          "delay": 18,
+          "train": "REX 7 (Zug-Nr. 22703)",
+          "board": "DEP",
+          "direction": "Wolfsthal",
+          "planned": "04:15",
+          "expected": "04:27",
+          "delay": 12,
           "cancelled": false
         },
         {
-          "train": "RJ 263",
+          "train": "REX 1 (Zug-Nr. 22305)",
           "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "03:15",
-          "expected": "03:32",
-          "delay": 17,
-          "cancelled": false
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "05:37",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 42,
+      "records": 140,
       "errors": []
     },
     {
@@ -70,8 +106,27 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [],
-      "records": 8,
+      "alerts": [
+        {
+          "train": "REX 7 (Zug-Nr. 22704)",
+          "board": "ARR",
+          "direction": "Wolfsthal Bahnhof",
+          "planned": "04:40",
+          "expected": "05:03",
+          "delay": 23,
+          "cancelled": false
+        },
+        {
+          "train": "REX 7 (Zug-Nr. 22704)",
+          "board": "DEP",
+          "direction": "Mödling",
+          "planned": "04:46",
+          "expected": "05:03",
+          "delay": 17,
+          "cancelled": false
+        }
+      ],
+      "records": 25,
       "errors": []
     }
   ]

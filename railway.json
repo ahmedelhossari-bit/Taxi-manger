@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-09T19:40:12.558404+00:00",
+  "updated": "2026-12-09T20:50:41.589499+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,19 +8,55 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "S 1 (Zug-Nr. 28946)",
+          "train": "RJX19961",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "21:32",
+          "expected": "22:10",
+          "delay": 38,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 261",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "21:32",
+          "expected": "22:10",
+          "delay": 38,
+          "cancelled": false
+        },
+        {
+          "train": "S 1 (Zug-Nr. 28962)",
           "board": "ARR",
           "direction": "Wien Liesing Bahnhof",
-          "planned": "21:11",
+          "planned": "22:11",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "S 1 (Zug-Nr. 28839)",
+          "train": "RJX 169",
+          "board": "ARR",
+          "direction": "Sargans",
+          "planned": "22:32",
+          "expected": "22:45",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 261",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "21:40",
+          "expected": "22:13",
+          "delay": 33,
+          "cancelled": false
+        },
+        {
+          "train": "S 1 (Zug-Nr. 28879)",
           "board": "DEP",
           "direction": "Wien Liesing",
-          "planned": "21:17",
+          "planned": "22:17",
           "expected": null,
           "delay": null,
           "cancelled": true
@@ -33,7 +69,17 @@
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
+      "alerts": [
+        {
+          "train": "WB 969",
+          "board": "ARR",
+          "direction": "Stuttgart Hbf",
+          "planned": "21:52",
+          "expected": "22:02",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
       "records": 74,
       "errors": []
     },
@@ -43,30 +89,12 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "S 1 (Zug-Nr. 28946)",
-          "board": "ARR",
-          "direction": "Wien Liesing Bahnhof",
-          "planned": "21:05",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "S 1 (Zug-Nr. 28839)",
-          "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 1-2)",
-          "planned": "21:22",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
           "train": "RJX19961",
           "board": "ARR",
           "direction": "Bregenz Bahnhof",
           "planned": "21:25",
-          "expected": "21:55",
-          "delay": 30,
+          "expected": "22:05",
+          "delay": 40,
           "cancelled": false
         },
         {
@@ -74,35 +102,53 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "21:25",
-          "expected": "21:55",
-          "delay": 30,
+          "expected": "22:05",
+          "delay": 40,
           "cancelled": false
         },
         {
-          "train": "S 1 (Zug-Nr. 28946)",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "21:06",
+          "train": "S 1 (Zug-Nr. 28962)",
+          "board": "ARR",
+          "direction": "Wien Liesing Bahnhof",
+          "planned": "22:05",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "S 1 (Zug-Nr. 28839)",
-          "board": "DEP",
-          "direction": "Wien Liesing",
-          "planned": "21:24",
+          "train": "S 1 (Zug-Nr. 28879)",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 1-2)",
+          "planned": "22:22",
           "expected": null,
           "delay": null,
           "cancelled": true
+        },
+        {
+          "train": "RJX 169",
+          "board": "ARR",
+          "direction": "Sargans",
+          "planned": "22:25",
+          "expected": "22:40",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "IC 559",
+          "board": "ARR",
+          "direction": "Graz Hbf",
+          "planned": "22:29",
+          "expected": "22:41",
+          "delay": 12,
+          "cancelled": false
         },
         {
           "train": "RJX19961",
           "board": "DEP",
           "direction": "Wien Hbf",
           "planned": "21:27",
-          "expected": "21:56",
-          "delay": 29,
+          "expected": "22:06",
+          "delay": 39,
           "cancelled": false
         },
         {
@@ -110,12 +156,48 @@
           "board": "DEP",
           "direction": "Budapest-Keleti",
           "planned": "21:27",
-          "expected": "21:56",
-          "delay": 29,
+          "expected": "22:06",
+          "delay": 39,
+          "cancelled": false
+        },
+        {
+          "train": "S 1 (Zug-Nr. 28962)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "22:06",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "S 1 (Zug-Nr. 28879)",
+          "board": "DEP",
+          "direction": "Wien Liesing",
+          "planned": "22:24",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJX 169",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "22:27",
+          "expected": "22:41",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "IC 559",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "22:31",
+          "expected": "22:42",
+          "delay": 11,
           "cancelled": false
         }
       ],
-      "records": 125,
+      "records": 127,
       "errors": []
     },
     {
@@ -134,7 +216,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 30,
+      "records": 26,
       "errors": []
     }
   ]

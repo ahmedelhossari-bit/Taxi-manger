@@ -1,6 +1,6 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-09T06:57:43.842657+00:00",
+  "updated": "2026-12-09T09:06:43.014742+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
@@ -8,8 +8,8 @@
       "alertCause": "defective vehicle",
       "reasonId": 20,
       "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261209-0007",
-      "parentName": "I20261209-0007",
+      "name": "I20261209-0013",
+      "parentName": "I20261209-0013",
       "priority": "1",
       "owner": "WL",
       "title": "U4: Verspätungen",
@@ -25,10 +25,10 @@
         }
       ],
       "time": {
-        "start": "2026-12-09T06:13:00.000+0100",
-        "resume": "2026-12-09T06:13:00.000+0100",
-        "created": "2026-12-09T06:14:00.000+0100",
-        "lastUpdate": "2026-12-09T06:14:00.000+0100"
+        "start": "2026-12-09T08:13:00.000+0100",
+        "resume": "2026-12-09T08:13:00.000+0100",
+        "created": "2026-12-09T08:13:00.000+0100",
+        "lastUpdate": "2026-12-09T08:13:00.000+0100"
       },
       "status": "active",
       "attributes": {
@@ -44,6 +44,97 @@
           "lineId": 304,
           "lineName": "U4",
           "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261209-0016-F01",
+      "parentName": "I20261209-0016",
+      "priority": "1",
+      "owner": "WL",
+      "title": "9: Falschparker",
+      "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "9: Falschparker",
+            "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-09T09:22:00.000+0100",
+        "resume": "2026-12-09T09:27:00.000+0100",
+        "created": "2026-12-09T09:27:00.000+0100",
+        "lastUpdate": "2026-12-09T09:27:00.000+0100"
+      },
+      "location": "Hormayrgasse",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "9": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "9"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 109,
+          "lineName": "9",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261209-0017",
+      "parentName": "I20261209-0017",
+      "priority": "1",
+      "owner": "WL",
+      "title": "4A: Betriebsstörung",
+      "description": "Linie 4A: Fahrtbehinderung in Richtung Wittelsbachstraße. Voraussichtliche Dauer: 10:25 Uhr. Grund: Betriebsstörung im Bereich Neulinggasse 29.",
+      "descriptionHTML": "<p>Linie 4A:<br>Fahrtbehinderung in Richtung Wittelsbachstraße.</p><p>Voraussichtliche Dauer: 10:25 Uhr.</p><p>Grund: Betriebsstörung im Bereich Neulinggasse 29.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "4A: Betriebsstörung",
+            "descriptionPlain": "Linie 4A: Fahrtbehinderung in Richtung Wittelsbachstraße. Voraussichtliche Dauer: 10:25 Uhr. Grund: Betriebsstörung im Bereich Neulinggasse 29.",
+            "descriptionHtml": "<p>Linie 4A:<br>Fahrtbehinderung in Richtung Wittelsbachstraße.</p><p>Voraussichtliche Dauer: 10:25 Uhr.</p><p>Grund: Betriebsstörung im Bereich Neulinggasse 29.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-09T10:03:00.000+0100",
+        "created": "2026-12-09T10:04:00.000+0100",
+        "lastUpdate": "2026-12-09T10:04:00.000+0100"
+      },
+      "location": "Neulinggasse 29",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "4A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "4A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 404,
+          "lineName": "4A",
+          "vehicleType": "ptBusCity"
         }
       ]
     },
@@ -97,56 +188,144 @@
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261209-0010",
-      "parentName": "I20261209-0010",
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261209-0011",
+      "parentName": "I20261209-0011",
       "priority": "1",
       "owner": "WL",
-      "title": "6, 11: Schadhaftes Fahrzeug",
-      "description": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 08:15 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Quellenplatz.",
-      "descriptionHTML": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 08:15 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Quellenplatz.</p>",
+      "title": "U6: Verspätungen",
+      "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+      "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
       "languages": [
         {
           "de": {
-            "title": "6, 11: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie 6: Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U. Linie 11: Umleitung in Richtung Otto-Probst-Platz zwischen Absberggasse und Quellenplatz über Hauptbahnhof S U. Voraussichtliche Dauer: 08:15 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Quellenplatz.",
-            "descriptionHtml": "<p><strong>Linie 6:</strong><br>Betrieb nur zwischen Burggasse, Stadthalle U und Reumannplatz U.<br><strong>Linie 11:</strong><br>Umleitung in Richtung Otto-Probst-Platz<br>zwischen Absberggasse und Quellenplatz <br>über Hauptbahnhof S U.</p><p>Voraussichtliche Dauer: 08:15 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Quellenplatz.</p>"
+            "title": "U6: Verspätungen",
+            "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+            "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-09T07:54:00.000+0100",
-        "created": "2026-12-09T07:55:00.000+0100",
-        "lastUpdate": "2026-12-09T07:57:00.000+0100"
+        "start": "2026-12-09T07:59:00.000+0100",
+        "resume": "2026-12-09T07:59:00.000+0100",
+        "created": "2026-12-09T07:59:00.000+0100",
+        "lastUpdate": "2026-12-09T07:59:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "6": "ptTram",
-          "11": "ptTram"
+          "U6": "ptMetro"
         }
       },
       "relatedLines": [
-        "6",
-        "11"
+        "U6"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 106,
-          "lineName": "6",
-          "vehicleType": "ptTram"
-        },
+          "lineId": 306,
+          "lineName": "U6",
+          "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 60,
+      "alertCause": "heavy traffic",
+      "reasonId": 46,
+      "reasonName": "Verkehrsüberlastung",
+      "name": "I20261209-0012",
+      "parentName": "I20261209-0012",
+      "priority": "1",
+      "owner": "WL",
+      "title": "63A: Verkehrsüberlastung",
+      "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+      "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+      "languages": [
         {
-          "lineId": 111,
-          "lineName": "11",
-          "vehicleType": "ptTram"
+          "de": {
+            "title": "63A: Verkehrsüberlastung",
+            "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+            "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>"
+          }
         }
       ],
-      "relatedStops": [
-        403
+      "time": {
+        "start": "2026-12-09T08:12:00.000+0100",
+        "resume": "2026-12-09T08:12:00.000+0100",
+        "created": "2026-12-09T08:13:00.000+0100",
+        "lastUpdate": "2026-12-09T08:13:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "63A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "63A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 463,
+          "lineName": "63A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 60,
+      "alertCause": "heavy traffic",
+      "reasonId": 46,
+      "reasonName": "Verkehrsüberlastung",
+      "name": "I20261209-0014",
+      "parentName": "I20261209-0014",
+      "priority": "1",
+      "owner": "WL",
+      "title": "93A, 98A: Verkehrsüberlastung",
+      "description": "Linie 93A: Unregelmäßige Intervalle in beiden Richtungen. Linie 98A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+      "descriptionHTML": "<p>Linie 93A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 98A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "93A, 98A: Verkehrsüberlastung",
+            "descriptionPlain": "Linie 93A: Unregelmäßige Intervalle in beiden Richtungen. Linie 98A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+            "descriptionHtml": "<p>Linie 93A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 98A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-09T08:50:00.000+0100",
+        "resume": "2026-12-09T08:50:00.000+0100",
+        "created": "2026-12-09T08:51:00.000+0100",
+        "lastUpdate": "2026-12-09T08:51:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "93A": "ptBusCity",
+          "98A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "93A",
+        "98A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 493,
+          "lineName": "93A",
+          "vehicleType": "ptBusCity"
+        },
+        {
+          "lineId": 498,
+          "lineName": "98A",
+          "vehicleType": "ptBusCity"
+        }
       ]
     },
     {
@@ -184,6 +363,54 @@
           "lineName": "26E",
           "vehicleType": "ptBus"
         }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 85,
+      "alertCause": "poor weather",
+      "reasonId": 40,
+      "reasonName": "Aktuelle Wetterlage",
+      "name": "I20261209-0015-F01",
+      "parentName": "I20261209-0015",
+      "priority": "1",
+      "owner": "WL",
+      "title": "48A: Aktuelle Wetterlage",
+      "description": "Linie 48A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 48A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "48A: Aktuelle Wetterlage",
+            "descriptionPlain": "Linie 48A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 48A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-09T09:05:00.000+0100",
+        "resume": "2026-12-09T09:44:00.000+0100",
+        "created": "2026-12-09T09:44:00.000+0100",
+        "lastUpdate": "2026-12-09T09:44:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "48A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "48A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 448,
+          "lineName": "48A",
+          "vehicleType": "ptBusCity"
+        }
+      ],
+      "relatedStops": [
+        1419
       ]
     },
     {
@@ -301,54 +528,6 @@
           "lineName": "27",
           "vehicleType": "ptTram"
         }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 14,
-      "alertCause": "emergency medical services",
-      "reasonId": 9,
-      "reasonName": "Rettungseinsatz",
-      "name": "I20261209-0008-F01",
-      "parentName": "I20261209-0008",
-      "priority": "1",
-      "owner": "WL",
-      "title": "46: Rettungseinsatz",
-      "description": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "46: Rettungseinsatz",
-            "descriptionPlain": "Linie 46: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 46: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-09T06:38:00.000+0100",
-        "resume": "2026-12-09T06:55:00.000+0100",
-        "created": "2026-12-09T06:55:00.000+0100",
-        "lastUpdate": "2026-12-09T06:55:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "46": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "46"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 146,
-          "lineName": "46",
-          "vehicleType": "ptTram"
-        }
-      ],
-      "relatedStops": [
-        1379
       ]
     },
     {
@@ -472,121 +651,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2373-127",
-      "parentName": "R2373-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linie 25 in\nTokiostraße benützen",
-      "description": "Linie 25 in\nTokiostraße benützen",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2373-125",
-      "parentName": "R2373-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Züge halten\nDonaufelder Straße 175-177",
-      "description": "Züge halten\nDonaufelder Straße 175-177",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2372-125",
-      "parentName": "R2372-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2372
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2371-125",
-      "parentName": "R2371-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2371
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2370-125",
-      "parentName": "R2370-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2370
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2558-125",
       "parentName": "R2558-125",
       "priority": "1",
@@ -656,6 +720,29 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2343-626",
+      "parentName": "R2343-626",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26E"
+      ],
+      "relatedStops": [
+        2343
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R2359-125",
       "parentName": "R2359-125",
       "priority": "1",
@@ -679,21 +766,113 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2343-626",
-      "parentName": "R2343-626",
+      "name": "R2370-125",
+      "parentName": "R2370-125",
       "priority": "1",
       "owner": "WL",
-      "title": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "description": "Ersatzbus\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
       "time": {
         "start": "2026-12-03T00:00:22.000+0100",
         "end": "2026-12-09T23:59:59.000+0100"
       },
       "relatedLines": [
-        "26E"
+        "25"
       ],
       "relatedStops": [
-        2343
+        2370
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2371-125",
+      "parentName": "R2371-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2371
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2372-125",
+      "parentName": "R2372-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2372
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-127",
+      "parentName": "R2373-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linie 25 in\nTokiostraße benützen",
+      "description": "Linie 25 in\nTokiostraße benützen",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        2373
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2373-125",
+      "parentName": "R2373-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten\nDonaufelder Straße 175-177",
+      "description": "Züge halten\nDonaufelder Straße 175-177",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2373
       ]
     },
     {
@@ -771,21 +950,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R429-106",
-      "parentName": "R429-106",
+      "name": "R223-109",
+      "parentName": "R223-109",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
       "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
+        "start": "2026-12-09T09:23:34.000+0100",
+        "end": "2026-12-09T10:23:00.000+0100"
       },
       "relatedLines": [
-        "6"
+        "9"
       ],
       "relatedStops": [
-        429
+        223
       ]
     },
     {
@@ -794,21 +973,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R428-106",
-      "parentName": "R428-106",
+      "name": "R526-109",
+      "parentName": "R526-109",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
       "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
+        "start": "2026-12-09T09:23:34.000+0100",
+        "end": "2026-12-09T10:23:00.000+0100"
       },
       "relatedLines": [
-        "6"
+        "9"
       ],
       "relatedStops": [
-        428
+        526
       ]
     },
     {
@@ -817,21 +996,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R427-106",
-      "parentName": "R427-106",
+      "name": "R525-109",
+      "parentName": "R525-109",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
       "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
+        "start": "2026-12-09T09:23:34.000+0100",
+        "end": "2026-12-09T10:23:00.000+0100"
       },
       "relatedLines": [
-        "6"
+        "9"
       ],
       "relatedStops": [
-        427
+        525
       ]
     },
     {
@@ -840,136 +1019,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R426-106",
-      "parentName": "R426-106",
+      "name": "R1483-404",
+      "parentName": "R1483-404",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fahrtbehinderung\nBetriebsstörung",
+      "description": "Fahrtbehinderung\nBetriebsstörung",
       "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
+        "start": "2026-12-09T10:05:09.000+0100",
+        "end": "2026-12-09T11:04:00.000+0100"
       },
       "relatedLines": [
-        "6"
+        "4A"
       ],
       "relatedStops": [
-        426
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R430-106",
-      "parentName": "R430-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        430
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R424-106",
-      "parentName": "R424-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        424
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R423-106",
-      "parentName": "R423-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        423
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R411-106",
-      "parentName": "R411-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        411
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R425-106",
-      "parentName": "R425-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-09T07:54:25.000+0100",
-        "end": "2026-12-09T08:54:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        425
+        1483
       ]
     },
     {

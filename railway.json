@@ -1,59 +1,13 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-09T03:23:31.820771+00:00",
+  "updated": "2026-12-09T04:59:22.184229+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "REX 7 (Zug-Nr. 22703)",
-          "board": "ARR",
-          "direction": "Wien Meidling Bahnhof",
-          "planned": "04:20",
-          "expected": "04:31",
-          "delay": 11,
-          "cancelled": false
-        },
-        {
-          "train": "REX 7 (Zug-Nr. 22704)",
-          "board": "ARR",
-          "direction": "Wolfsthal Bahnhof",
-          "planned": "05:06",
-          "expected": "05:19",
-          "delay": 13,
-          "cancelled": false
-        },
-        {
-          "train": "REX 7 (Zug-Nr. 22706)",
-          "board": "ARR",
-          "direction": "Wolfsthal Bahnhof",
-          "planned": "05:36",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "REX 7 (Zug-Nr. 22703)",
-          "board": "DEP",
-          "direction": "Wolfsthal",
-          "planned": "04:22",
-          "expected": "04:32",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
-          "train": "S 2 (Zug-Nr. 22706)",
-          "board": "DEP",
-          "direction": "Mödling",
-          "planned": "05:42",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        }
-      ],
-      "records": 97,
+      "alerts": [],
+      "records": 90,
       "errors": []
     },
     {
@@ -61,7 +15,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 63,
+      "records": 71,
       "errors": []
     },
     {
@@ -70,25 +24,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 7 (Zug-Nr. 22703)",
-          "board": "DEP",
-          "direction": "Wolfsthal",
-          "planned": "04:15",
-          "expected": "04:27",
-          "delay": 12,
+          "train": "RJX 368",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "05:33",
+          "expected": "06:00",
+          "delay": 27,
           "cancelled": false
         },
         {
-          "train": "REX 1 (Zug-Nr. 22305)",
-          "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "05:37",
+          "train": "S 2 (Zug-Nr. 22713)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "06:08",
           "expected": null,
           "delay": null,
           "cancelled": true
+        },
+        {
+          "train": "RJX 368",
+          "board": "DEP",
+          "direction": "Sargans",
+          "planned": "05:35",
+          "expected": "06:01",
+          "delay": 26,
+          "cancelled": false
         }
       ],
-      "records": 140,
+      "records": 122,
       "errors": []
     },
     {
@@ -108,25 +71,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 7 (Zug-Nr. 22704)",
+          "train": "REX 7 (Zug-Nr. 22708)",
           "board": "ARR",
           "direction": "Wolfsthal Bahnhof",
-          "planned": "04:40",
-          "expected": "05:03",
-          "delay": 23,
+          "planned": "05:40",
+          "expected": "05:59",
+          "delay": 19,
           "cancelled": false
         },
         {
-          "train": "REX 7 (Zug-Nr. 22704)",
+          "train": "RJ 821",
+          "board": "ARR",
+          "direction": "Wels Hbf",
+          "planned": "05:57",
+          "expected": "06:12",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "REX 7 (Zug-Nr. 22708)",
           "board": "DEP",
           "direction": "Mödling",
-          "planned": "04:46",
-          "expected": "05:03",
-          "delay": 17,
+          "planned": "05:46",
+          "expected": "06:00",
+          "delay": 14,
           "cancelled": false
         }
       ],
-      "records": 25,
+      "records": 33,
       "errors": []
     }
   ]

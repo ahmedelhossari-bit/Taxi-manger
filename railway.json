@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-09T15:35:06.399860+00:00",
+  "updated": "2026-12-09T17:13:27.942140+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,61 +8,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "S 60 (Zug-Nr. 26055)",
+          "train": "WB 1006",
           "board": "ARR",
-          "direction": "Wampersdorf Bahnhof",
-          "planned": "16:17",
-          "expected": "16:36",
+          "direction": "Villach Hbf",
+          "planned": "17:45",
+          "expected": "18:30",
+          "delay": 45,
+          "cancelled": false
+        },
+        {
+          "train": "WB 1009",
+          "board": "DEP",
+          "direction": "Villach Hbf",
+          "planned": "18:15",
+          "expected": "18:34",
           "delay": 19,
           "cancelled": false
         },
         {
-          "train": "REX 6 (Zug-Nr. 7625)",
-          "board": "ARR",
-          "direction": "Deutschkreutz Bahnhof",
-          "planned": "16:37",
-          "expected": "16:47",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
-          "train": "REX 65 (Zug-Nr. 7825)",
-          "board": "ARR",
-          "direction": "Eisenstadt Bahnhof",
-          "planned": "16:37",
-          "expected": "16:47",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
-          "train": "S 60 (Zug-Nr. 26055)",
+          "train": "S 1 (Zug-Nr. 28719)",
           "board": "DEP",
-          "direction": "Bruck/Leitha",
-          "planned": "16:21",
-          "expected": "16:37",
-          "delay": 16,
-          "cancelled": false
-        },
-        {
-          "train": "D 1122",
-          "board": "DEP",
-          "direction": "St.Valentin",
-          "planned": "16:40",
-          "expected": "17:02",
-          "delay": 22,
-          "cancelled": false
-        },
-        {
-          "train": "REX 1 (Zug-Nr. 22351)",
-          "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "16:59",
+          "direction": "Wien Liesing",
+          "planned": "18:17",
           "expected": null,
           "delay": null,
           "cancelled": true
         }
       ],
-      "records": 84,
+      "records": 90,
       "errors": []
     },
     {
@@ -70,7 +43,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 83,
+      "records": 82,
       "errors": []
     },
     {
@@ -79,106 +52,61 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX19977",
+          "train": "WB 1006",
           "board": "ARR",
-          "direction": "Innsbruck Hbf",
-          "planned": "16:25",
-          "expected": "16:35",
-          "delay": 10,
+          "direction": "Villach Hbf",
+          "planned": "17:38",
+          "expected": "18:26",
+          "delay": 48,
           "cancelled": false
         },
         {
-          "train": "REX 6 (Zug-Nr. 7625)",
-          "board": "ARR",
-          "direction": "Deutschkreutz Bahnhof",
-          "planned": "16:29",
-          "expected": "16:43",
-          "delay": 14,
-          "cancelled": false
-        },
-        {
-          "train": "REX 65 (Zug-Nr. 7825)",
-          "board": "ARR",
-          "direction": "Eisenstadt Bahnhof",
-          "planned": "16:29",
-          "expected": "16:43",
-          "delay": 14,
-          "cancelled": false
-        },
-        {
-          "train": "D 1122",
+          "train": "WB 1009",
           "board": "ARR",
           "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "16:45",
-          "expected": "17:05",
-          "delay": 20,
+          "planned": "18:20",
+          "expected": "18:38",
+          "delay": 18,
           "cancelled": false
         },
         {
-          "train": "REX 1 (Zug-Nr. 22351)",
+          "train": "S 1 (Zug-Nr. 28719)",
           "board": "ARR",
-          "direction": "Breclav",
-          "planned": "17:04",
+          "direction": "Wien Hbf (Bahnsteige 1-2)",
+          "planned": "18:22",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "S 1 (Zug-Nr. 28882)",
-          "board": "ARR",
-          "direction": "Wien Liesing Bahnhof",
-          "planned": "17:05",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "REX 6 (Zug-Nr. 7625)",
+          "train": "WB 1006",
           "board": "DEP",
           "direction": "Wien Hbf",
-          "planned": "16:31",
-          "expected": "16:43",
-          "delay": 12,
+          "planned": "17:40",
+          "expected": "18:27",
+          "delay": 47,
           "cancelled": false
         },
         {
-          "train": "REX 65 (Zug-Nr. 7825)",
+          "train": "WB 1009",
           "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "16:31",
-          "expected": "16:43",
-          "delay": 12,
+          "direction": "Villach Hbf",
+          "planned": "18:22",
+          "expected": "18:39",
+          "delay": 17,
           "cancelled": false
         },
         {
-          "train": "D 1122",
+          "train": "S 1 (Zug-Nr. 28719)",
           "board": "DEP",
-          "direction": "St.Valentin",
-          "planned": "16:47",
-          "expected": "17:06",
-          "delay": 19,
-          "cancelled": false
-        },
-        {
-          "train": "S 1 (Zug-Nr. 28882)",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "17:06",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "REX 1 (Zug-Nr. 22351)",
-          "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "17:07",
+          "direction": "Wien Liesing",
+          "planned": "18:24",
           "expected": null,
           "delay": null,
           "cancelled": true
         }
       ],
-      "records": 124,
+      "records": 122,
       "errors": []
     },
     {

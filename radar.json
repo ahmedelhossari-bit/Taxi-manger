@@ -1,95 +1,49 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-09T10:57:29.749323+00:00",
+  "updated": "2026-12-09T12:38:13.670963+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 71,
-      "alertCause": "vehicle on the line",
-      "reasonId": 25,
-      "reasonName": "Falschparker",
-      "name": "I20261209-0019-F01",
-      "parentName": "I20261209-0019",
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261209-0028",
+      "parentName": "I20261209-0028",
       "priority": "1",
       "owner": "WL",
-      "title": "37: Falschparker",
-      "description": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 37: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "title": "64A: Verkehrsunfall",
+      "description": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+      "descriptionHTML": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
       "languages": [
         {
           "de": {
-            "title": "37: Falschparker",
-            "descriptionPlain": "Linie 37: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 37: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+            "title": "64A: Verkehrsunfall",
+            "descriptionPlain": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+            "descriptionHtml": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-09T10:47:00.000+0100",
-        "resume": "2026-12-09T10:54:00.000+0100",
-        "created": "2026-12-09T10:54:00.000+0100",
-        "lastUpdate": "2026-12-09T10:54:00.000+0100"
+        "start": "2026-12-09T12:52:00.000+0100",
+        "resume": "2026-12-09T12:52:00.000+0100",
+        "created": "2026-12-09T12:52:00.000+0100",
+        "lastUpdate": "2026-12-09T12:52:00.000+0100"
       },
-      "location": "Hohe Warte 21",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "37": "ptTram"
+          "64A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "37"
+        "64A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 137,
-          "lineName": "37",
-          "vehicleType": "ptTram"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 5,
-      "alertCause": "fire",
-      "reasonId": 11,
-      "reasonName": "Feuerwehreinsatz",
-      "name": "I20261209-0023",
-      "parentName": "I20261209-0023",
-      "priority": "1",
-      "owner": "WL",
-      "title": "5: Feuerwehreinsatz",
-      "description": "Linie 5: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 12:30 Uhr. Grund: Feuerwehreinsatz im Bereich Kaiserstraße 101.",
-      "descriptionHTML": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 12:30 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Kaiserstraße 101.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "5: Feuerwehreinsatz",
-            "descriptionPlain": "Linie 5: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 12:30 Uhr. Grund: Feuerwehreinsatz im Bereich Kaiserstraße 101.",
-            "descriptionHtml": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in beiden Richtungen.<br></p><p>Voraussichtliche Dauer: 12:30 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Kaiserstraße 101.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-09T11:50:00.000+0100",
-        "created": "2026-12-09T11:51:00.000+0100",
-        "lastUpdate": "2026-12-09T11:51:00.000+0100"
-      },
-      "location": "Kaiserstraße 101",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "5": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "5"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 105,
-          "lineName": "5",
-          "vehicleType": "ptTram"
+          "lineId": 464,
+          "lineName": "64A",
+          "vehicleType": "ptBusCity"
         }
       ]
     },
@@ -140,98 +94,95 @@
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 60,
-      "alertCause": "heavy traffic",
-      "reasonId": 46,
-      "reasonName": "Verkehrsüberlastung",
-      "name": "I20261209-0012",
-      "parentName": "I20261209-0012",
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261209-0026-F01",
+      "parentName": "I20261209-0026",
       "priority": "1",
       "owner": "WL",
-      "title": "63A: Verkehrsüberlastung",
-      "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-      "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+      "title": "U4: Rettungseinsatz",
+      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "63A: Verkehrsüberlastung",
-            "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-            "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>"
+            "title": "U4: Rettungseinsatz",
+            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-09T08:12:00.000+0100",
-        "resume": "2026-12-09T08:12:00.000+0100",
-        "created": "2026-12-09T08:13:00.000+0100",
-        "lastUpdate": "2026-12-09T08:13:00.000+0100"
+        "start": "2026-12-09T12:21:00.000+0100",
+        "resume": "2026-12-09T12:38:00.000+0100",
+        "created": "2026-12-09T12:38:00.000+0100",
+        "lastUpdate": "2026-12-09T12:38:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "63A": "ptBusCity"
+          "U4": "ptMetro"
         }
       },
       "relatedLines": [
-        "63A"
+        "U4"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 463,
-          "lineName": "63A",
-          "vehicleType": "ptBusCity"
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
         }
+      ],
+      "relatedStops": [
+        4423
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 60,
-      "alertCause": "heavy traffic",
-      "reasonId": 46,
-      "reasonName": "Verkehrsüberlastung",
-      "name": "I20261209-0014",
-      "parentName": "I20261209-0014",
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261209-0027-F01",
+      "parentName": "I20261209-0027",
       "priority": "1",
       "owner": "WL",
-      "title": "93A, 98A: Verkehrsüberlastung",
-      "description": "Linie 93A: Unregelmäßige Intervalle in beiden Richtungen. Linie 98A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-      "descriptionHTML": "<p>Linie 93A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 98A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+      "title": "2: Rettungseinsatz",
+      "description": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "93A, 98A: Verkehrsüberlastung",
-            "descriptionPlain": "Linie 93A: Unregelmäßige Intervalle in beiden Richtungen. Linie 98A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
-            "descriptionHtml": "<p>Linie 93A:<br>Unregelmäßige Intervalle in beiden Richtungen.<br>Linie 98A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>"
+            "title": "2: Rettungseinsatz",
+            "descriptionPlain": "Linie 2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-09T08:50:00.000+0100",
-        "resume": "2026-12-09T08:50:00.000+0100",
-        "created": "2026-12-09T08:51:00.000+0100",
-        "lastUpdate": "2026-12-09T08:51:00.000+0100"
+        "start": "2026-12-09T12:36:00.000+0100",
+        "resume": "2026-12-09T12:46:00.000+0100",
+        "created": "2026-12-09T12:46:00.000+0100",
+        "lastUpdate": "2026-12-09T12:46:00.000+0100"
       },
+      "location": "Taborstraße / Rotensterngasse",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "93A": "ptBusCity",
-          "98A": "ptBusCity"
+          "2": "ptTram"
         }
       },
       "relatedLines": [
-        "93A",
-        "98A"
+        "2"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 493,
-          "lineName": "93A",
-          "vehicleType": "ptBusCity"
-        },
-        {
-          "lineId": 498,
-          "lineName": "98A",
-          "vehicleType": "ptBusCity"
+          "lineId": 102,
+          "lineName": "2",
+          "vehicleType": "ptTram"
         }
       ]
     },
@@ -391,6 +342,51 @@
     },
     {
       "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261209-0024",
+      "parentName": "I20261209-0024",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U3: Verspätungen",
+      "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U3: Verspätungen",
+            "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-09T11:57:00.000+0100",
+        "resume": "2026-12-09T11:57:00.000+0100",
+        "created": "2026-12-09T11:58:00.000+0100",
+        "lastUpdate": "2026-12-09T11:58:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U3": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U3"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 303,
+          "lineName": "U3",
+          "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
       "alertCauseId": 67,
       "alertCause": "roadway damage",
       "reasonId": 28,
@@ -400,21 +396,21 @@
       "priority": "1",
       "owner": "WL",
       "title": "41: Gleisschaden",
-      "description": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Gersthofer Straße 134.",
-      "descriptionHTML": "<p>Linie 41:<br>Betrieb nur zwischen Schottentor U und Gersthof S.<br>Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Gersthofer Straße 134.</p>",
+      "description": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Ein Schienenersatzverkehr zwischen Gersthof und Pötzleinsdorf mit Bussen wurde eingerichtet. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Gersthofer Straße 134.",
+      "descriptionHTML": "<p>Linie 41:<br>Betrieb nur zwischen Schottentor U und Gersthof S.<br>Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße.</p><p>Ein Schienenersatzverkehr zwischen Gersthof und Pötzleinsdorf mit Bussen wurde eingerichtet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Gersthofer Straße 134.</p>",
       "languages": [
         {
           "de": {
             "title": "41: Gleisschaden",
-            "descriptionPlain": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Gersthofer Straße 134.",
-            "descriptionHtml": "<p>Linie 41:<br>Betrieb nur zwischen Schottentor U und Gersthof S.<br>Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Gersthofer Straße 134.</p>"
+            "descriptionPlain": "Linie 41: Betrieb nur zwischen Schottentor U und Gersthof S. Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße. Ein Schienenersatzverkehr zwischen Gersthof und Pötzleinsdorf mit Bussen wurde eingerichtet. Voraussichtliche Dauer: Nicht absehbar. Grund: Gleisschaden im Bereich Gersthofer Straße 134.",
+            "descriptionHtml": "<p>Linie 41:<br>Betrieb nur zwischen Schottentor U und Gersthof S.<br>Weiterfahrt über Linie 40 bis Gersthof, Herbeckstraße.</p><p>Ein Schienenersatzverkehr zwischen Gersthof und Pötzleinsdorf mit Bussen wurde eingerichtet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Gleisschaden im Bereich Gersthofer Straße 134.</p>"
           }
         }
       ],
       "time": {
         "start": "2026-12-09T11:20:00.000+0100",
         "created": "2026-12-09T11:22:00.000+0100",
-        "lastUpdate": "2026-12-09T11:22:00.000+0100"
+        "lastUpdate": "2026-12-09T12:44:00.000+0100"
       },
       "location": "Gersthofer Straße 134",
       "status": "active",
@@ -432,75 +428,6 @@
           "lineName": "41",
           "vehicleType": "ptTram"
         }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 71,
-      "alertCause": "vehicle on the line",
-      "reasonId": 25,
-      "reasonName": "Falschparker",
-      "name": "I20261209-0022-F01",
-      "parentName": "I20261209-0022",
-      "priority": "1",
-      "owner": "WL",
-      "title": "60: Falschparker",
-      "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "60: Falschparker",
-            "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-09T11:31:00.000+0100",
-        "resume": "2026-12-09T11:35:00.000+0100",
-        "created": "2026-12-09T11:35:00.000+0100",
-        "lastUpdate": "2026-12-09T11:35:00.000+0100"
-      },
-      "location": "Speisinger Straße 213",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "60": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 160,
-          "lineName": "60",
-          "vehicleType": "ptTram"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R293-474",
-      "parentName": "R293-474",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
-      "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
-      "time": {
-        "start": "2026-12-03T00:00:21.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "74A"
-      ],
-      "relatedStops": [
-        293
       ]
     },
     {
@@ -524,6 +451,29 @@
       ],
       "relatedStops": [
         318
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R293-474",
+      "parentName": "R293-474",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
+      "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
+      "time": {
+        "start": "2026-12-03T00:00:21.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "74A"
+      ],
+      "relatedStops": [
+        293
       ]
     },
     {
@@ -693,6 +643,29 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2370-125",
+      "parentName": "R2370-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2370
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R2359-125",
       "parentName": "R2359-125",
       "priority": "1",
@@ -708,98 +681,6 @@
       ],
       "relatedStops": [
         2359
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2345-127",
-      "parentName": "R2345-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Züge halten bei\nLinie 31",
-      "description": "Züge halten bei\nLinie 31",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2345
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2558-125",
-      "parentName": "R2558-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2558
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2378-626",
-      "parentName": "R2378-626",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Busse halten\nSatzingerweg 41",
-      "description": "Busse halten\nSatzingerweg 41",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26E"
-      ],
-      "relatedStops": [
-        2378
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2343-125",
-      "parentName": "R2343-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-03T00:00:22.000+0100",
-        "end": "2026-12-09T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2343
       ]
     },
     {
@@ -831,8 +712,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2370-125",
-      "parentName": "R2370-125",
+      "name": "R2343-125",
+      "parentName": "R2343-125",
       "priority": "1",
       "owner": "WL",
       "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
@@ -845,7 +726,76 @@
         "25"
       ],
       "relatedStops": [
-        2370
+        2343
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2378-626",
+      "parentName": "R2378-626",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Busse halten\nSatzingerweg 41",
+      "description": "Busse halten\nSatzingerweg 41",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26E"
+      ],
+      "relatedStops": [
+        2378
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2558-125",
+      "parentName": "R2558-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "description": "Gleisbauarbeiten\nLinie 26E hält Donaufelder Straße 148",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2558
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2345-127",
+      "parentName": "R2345-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten bei\nLinie 31",
+      "description": "Züge halten bei\nLinie 31",
+      "time": {
+        "start": "2026-12-03T00:00:22.000+0100",
+        "end": "2026-12-09T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        2345
       ]
     },
     {
@@ -969,21 +919,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1629-160",
-      "parentName": "R1629-160",
+      "name": "R1634-160",
+      "parentName": "R1634-160",
       "priority": "1",
       "owner": "WL",
       "title": "Fahrtbehinderung\nFalschparker",
       "description": "Fahrtbehinderung\nFalschparker",
       "time": {
         "start": "2026-12-09T11:25:16.000+0100",
-        "end": "2026-12-09T12:24:00.000+0100"
+        "end": "2026-12-09T18:00:00.000+0100"
       },
       "relatedLines": [
         "60"
       ],
       "relatedStops": [
-        1629
+        1634
       ]
     },
     {
@@ -1015,8 +965,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1634-160",
-      "parentName": "R1634-160",
+      "name": "R1631-160",
+      "parentName": "R1631-160",
       "priority": "1",
       "owner": "WL",
       "title": "Fahrtbehinderung\nFalschparker",
@@ -1029,30 +979,7 @@
         "60"
       ],
       "relatedStops": [
-        1634
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1633-160",
-      "parentName": "R1633-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFalschparker",
-      "description": "Fahrtbehinderung\nFalschparker",
-      "time": {
-        "start": "2026-12-09T11:25:16.000+0100",
-        "end": "2026-12-09T18:00:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1633
+        1631
       ]
     },
     {
@@ -1084,8 +1011,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1631-160",
-      "parentName": "R1631-160",
+      "name": "R1633-160",
+      "parentName": "R1633-160",
       "priority": "1",
       "owner": "WL",
       "title": "Fahrtbehinderung\nFalschparker",
@@ -1098,7 +1025,7 @@
         "60"
       ],
       "relatedStops": [
-        1631
+        1633
       ]
     },
     {
@@ -1122,6 +1049,29 @@
       ],
       "relatedStops": [
         1636
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R366-105",
+      "parentName": "R366-105",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+      "time": {
+        "start": "2026-12-09T11:52:19.000+0100",
+        "end": "2026-12-09T16:45:00.000+0100"
+      },
+      "relatedLines": [
+        "5"
+      ],
+      "relatedStops": [
+        366
       ]
     },
     {
@@ -1176,21 +1126,90 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R366-105",
-      "parentName": "R366-105",
+      "name": "R134-102",
+      "parentName": "R134-102",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
+      "title": "Rettungseinsatz\nBetrieb ab Heinestraße",
+      "description": "Rettungseinsatz\nBetrieb ab Heinestraße",
       "time": {
-        "start": "2026-12-09T11:52:19.000+0100",
-        "end": "2026-12-09T16:45:00.000+0100"
+        "start": "2026-12-09T12:39:22.000+0100",
+        "end": "2026-12-09T14:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "2"
       ],
       "relatedStops": [
-        366
+        134
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1001-102",
+      "parentName": "R1001-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Rettungseinsatz\nBetrieb ab Heinestraße",
+      "description": "Rettungseinsatz\nBetrieb ab Heinestraße",
+      "time": {
+        "start": "2026-12-09T12:39:23.000+0100",
+        "end": "2026-12-09T14:30:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        1001
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1002-102",
+      "parentName": "R1002-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Rettungseinsatz\nBetrieb ab Heinestraße",
+      "description": "Rettungseinsatz\nBetrieb ab Heinestraße",
+      "time": {
+        "start": "2026-12-09T12:39:23.000+0100",
+        "end": "2026-12-09T14:30:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        1002
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R55-102",
+      "parentName": "R55-102",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Rettungseinsatz\nUmleitung über die Linien 1, O und 5 bis zur Heinestraße",
+      "description": "Rettungseinsatz\nUmleitung über die Linien 1, O und 5 bis zur Heinestraße",
+      "time": {
+        "start": "2026-12-09T12:40:53.000+0100",
+        "end": "2026-12-09T18:45:00.000+0100"
+      },
+      "relatedLines": [
+        "2"
+      ],
+      "relatedStops": [
+        55
       ]
     },
     {

@@ -1,13 +1,23 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-10T00:16:48.762222+00:00",
+  "updated": "2026-12-10T02:18:11.670303+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 5,
+      "alerts": [
+        {
+          "train": "CJX 9 (Zug-Nr. 22903)",
+          "board": "DEP",
+          "direction": "Payerbach-Reichenau",
+          "planned": "04:55",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 42,
       "errors": []
     },
     {
@@ -15,15 +25,43 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 0,
+      "records": 33,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 5,
+      "alerts": [
+        {
+          "train": "CJX 9 (Zug-Nr. 22903)",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 1-2)",
+          "planned": "05:00",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22301)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "04:37",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22903)",
+          "board": "DEP",
+          "direction": "Payerbach-Reichenau",
+          "planned": "05:04",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 70,
       "errors": []
     },
     {
@@ -42,7 +80,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 6,
+      "records": 12,
       "errors": []
     }
   ]

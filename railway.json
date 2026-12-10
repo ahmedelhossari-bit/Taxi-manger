@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-10T02:18:11.670303+00:00",
+  "updated": "2026-12-10T04:06:33.141623+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,16 +8,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "CJX 9 (Zug-Nr. 22903)",
+          "train": "REX 1 (Zug-Nr. 22300)",
+          "board": "ARR",
+          "direction": "Wien Meidling Bahnhof",
+          "planned": "05:00",
+          "expected": "05:15",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22300)",
           "board": "DEP",
-          "direction": "Payerbach-Reichenau",
-          "planned": "04:55",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Breclav",
+          "planned": "05:02",
+          "expected": "05:16",
+          "delay": 14,
+          "cancelled": false
         }
       ],
-      "records": 42,
+      "records": 95,
       "errors": []
     },
     {
@@ -25,7 +34,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 33,
+      "records": 66,
       "errors": []
     },
     {
@@ -34,34 +43,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "CJX 9 (Zug-Nr. 22903)",
-          "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 1-2)",
-          "planned": "05:00",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "train": "REX 1 (Zug-Nr. 22300)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "04:54",
+          "expected": "05:11",
+          "delay": 17,
+          "cancelled": false
         },
         {
-          "train": "REX 1 (Zug-Nr. 22301)",
+          "train": "REX 1 (Zug-Nr. 22305)",
           "board": "DEP",
           "direction": "Wr.Neustadt Hbf",
-          "planned": "04:37",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "CJX 9 (Zug-Nr. 22903)",
-          "board": "DEP",
-          "direction": "Payerbach-Reichenau",
-          "planned": "05:04",
+          "planned": "05:37",
           "expected": null,
           "delay": null,
           "cancelled": true
         }
       ],
-      "records": 70,
+      "records": 129,
       "errors": []
     },
     {
@@ -80,7 +80,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 12,
+      "records": 29,
       "errors": []
     }
   ]

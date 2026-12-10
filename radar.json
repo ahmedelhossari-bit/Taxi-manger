@@ -1,6 +1,6 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-10T20:46:13.941245+00:00",
+  "updated": "2026-12-10T22:00:43.262328+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
@@ -8,26 +8,27 @@
       "alertCause": "roadway damage",
       "reasonId": 28,
       "reasonName": "Gleisschaden",
-      "name": "I20261210-0032",
+      "name": "I20261210-0032-F01",
       "parentName": "I20261210-0032",
       "priority": "1",
       "owner": "WL",
       "title": "1: Gleisschaden",
-      "description": "Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien 7A und 15A. Voraussichtliche Dauer: 22:00 Uhr. Grund: Gleisschaden im Bereich Knöllgasse.",
-      "descriptionHTML": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Prater Hauptallee und Knöllgasse.<br>Weiterfahrt zum Reumannplatz U.</p><p>Ersatz: Linien 7A und 15A.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Gleisschaden im Bereich Knöllgasse.</p>",
+      "description": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
             "title": "1: Gleisschaden",
-            "descriptionPlain": "Linie 1: Betrieb nur zwischen Prater Hauptallee und Knöllgasse. Weiterfahrt zum Reumannplatz U. Ersatz: Linien 7A und 15A. Voraussichtliche Dauer: 22:00 Uhr. Grund: Gleisschaden im Bereich Knöllgasse.",
-            "descriptionHtml": "<p><strong>Linie 1: </strong><br>Betrieb nur zwischen Prater Hauptallee und Knöllgasse.<br>Weiterfahrt zum Reumannplatz U.</p><p>Ersatz: Linien 7A und 15A.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Gleisschaden im Bereich Knöllgasse.</p>"
+            "descriptionPlain": "Linie 1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
         "start": "2026-12-10T20:55:00.000+0100",
-        "created": "2026-12-10T20:56:00.000+0100",
-        "lastUpdate": "2026-12-10T20:56:00.000+0100"
+        "resume": "2026-12-10T22:14:00.000+0100",
+        "created": "2026-12-10T22:14:00.000+0100",
+        "lastUpdate": "2026-12-10T22:14:00.000+0100"
       },
       "location": "Knöllgasse",
       "status": "active",
@@ -43,51 +44,6 @@
         {
           "lineId": 101,
           "lineName": "1",
-          "vehicleType": "ptTram"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 5,
-      "alertCause": "fire",
-      "reasonId": 11,
-      "reasonName": "Feuerwehreinsatz",
-      "name": "I20261210-0034",
-      "parentName": "I20261210-0034",
-      "priority": "1",
-      "owner": "WL",
-      "title": "9: Feuerwehreinsatz",
-      "description": "Linie 9: Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Rosensteingasse. Ersatz: Linien U6, 43. Voraussichtliche Dauer: 22:00 Uhr. Grund: Feuerwehreinsatz im Bereich Taubergasse 58.",
-      "descriptionHTML": "<p><strong>Linie 9:</strong><br>Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Rosensteingasse.</p><p>Ersatz: Linien U6, 43.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Taubergasse 58.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "9: Feuerwehreinsatz",
-            "descriptionPlain": "Linie 9: Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Rosensteingasse. Ersatz: Linien U6, 43. Voraussichtliche Dauer: 22:00 Uhr. Grund: Feuerwehreinsatz im Bereich Taubergasse 58.",
-            "descriptionHtml": "<p><strong>Linie 9:</strong><br>Kein Betrieb zwischen Johann-Nepomuk-Berger-Platz und Rosensteingasse.</p><p>Ersatz: Linien U6, 43.</p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Taubergasse 58.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-10T21:25:00.000+0100",
-        "created": "2026-12-10T21:26:00.000+0100",
-        "lastUpdate": "2026-12-10T21:26:00.000+0100"
-      },
-      "location": "Taubergasse 58",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "9": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "9"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 109,
-          "lineName": "9",
           "vehicleType": "ptTram"
         }
       ]
@@ -126,6 +82,52 @@
           "lineId": 626,
           "lineName": "26E",
           "vehicleType": "ptBus"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 5,
+      "alertCause": "fire",
+      "reasonId": 11,
+      "reasonName": "Feuerwehreinsatz",
+      "name": "I20261210-0034-F01",
+      "parentName": "I20261210-0034",
+      "priority": "1",
+      "owner": "WL",
+      "title": "9: Feuerwehreinsatz",
+      "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "9: Feuerwehreinsatz",
+            "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-10T21:25:00.000+0100",
+        "resume": "2026-12-10T22:24:00.000+0100",
+        "created": "2026-12-10T22:24:00.000+0100",
+        "lastUpdate": "2026-12-10T22:24:00.000+0100"
+      },
+      "location": "Taubergasse 58",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "9": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "9"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 109,
+          "lineName": "9",
+          "vehicleType": "ptTram"
         }
       ]
     },
@@ -437,6 +439,52 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2359-125",
+      "parentName": "R2359-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "description": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
+      "time": {
+        "start": "2026-12-10T00:00:03.000+0100",
+        "end": "2026-12-10T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2359
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2370-125",
+      "parentName": "R2370-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-10T00:00:03.000+0100",
+        "end": "2026-12-10T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2370
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R3886-480",
       "parentName": "R3886-480",
       "priority": "1",
@@ -529,52 +577,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2359-125",
-      "parentName": "R2359-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "description": "Ersatzbus 26E\nhält Karl-Waldbrunner-Platz vor Schloßhofer Straße",
-      "time": {
-        "start": "2026-12-10T00:00:03.000+0100",
-        "end": "2026-12-10T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2359
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2370-125",
-      "parentName": "R2370-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-10T00:00:03.000+0100",
-        "end": "2026-12-10T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2370
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2558-125",
       "parentName": "R2558-125",
       "priority": "1",
@@ -613,213 +615,6 @@
       ],
       "relatedStops": [
         1974
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R401-101",
-      "parentName": "R401-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden \nUmleitung zum Reumannplatz ",
-      "description": "Gleisschaden \nUmleitung zum Reumannplatz ",
-      "time": {
-        "start": "2026-12-10T20:57:24.000+0100",
-        "end": "2026-12-10T22:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        401
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1876-101",
-      "parentName": "R1876-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nGleisschaden",
-      "description": "Fahrtbehinderung\nGleisschaden",
-      "time": {
-        "start": "2026-12-10T20:57:57.000+0100",
-        "end": "2026-12-10T22:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        1876
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1875-101",
-      "parentName": "R1875-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nGleisschaden",
-      "description": "Fahrtbehinderung\nGleisschaden",
-      "time": {
-        "start": "2026-12-10T20:57:57.000+0100",
-        "end": "2026-12-10T22:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        1875
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1883-101",
-      "parentName": "R1883-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb ab Knöllgasse ",
-      "description": "Gleisschaden\nBetrieb ab Knöllgasse ",
-      "time": {
-        "start": "2026-12-10T20:58:27.000+0100",
-        "end": "2026-12-10T22:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        1883
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1882-101",
-      "parentName": "R1882-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb ab Knöllgasse ",
-      "description": "Gleisschaden\nBetrieb ab Knöllgasse ",
-      "time": {
-        "start": "2026-12-10T20:58:27.000+0100",
-        "end": "2026-12-10T22:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        1882
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1880-101",
-      "parentName": "R1880-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb ab Knöllgasse ",
-      "description": "Gleisschaden\nBetrieb ab Knöllgasse ",
-      "time": {
-        "start": "2026-12-10T20:58:27.000+0100",
-        "end": "2026-12-10T22:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        1880
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1884-101",
-      "parentName": "R1884-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nZüge halten bei Linie 6",
-      "description": "Gleisschaden\nZüge halten bei Linie 6",
-      "time": {
-        "start": "2026-12-10T20:58:27.000+0100",
-        "end": "2026-12-10T22:30:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        1884
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R548-109",
-      "parentName": "R548-109",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse ",
-      "description": "Feuerwehreinsatz\nBetrieb ab Rosensteingasse ",
-      "time": {
-        "start": "2026-12-10T21:27:58.000+0100",
-        "end": "2026-12-10T22:27:00.000+0100"
-      },
-      "relatedLines": [
-        "9"
-      ],
-      "relatedStops": [
-        548
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R223-109",
-      "parentName": "R223-109",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Feuerwehreinsatz\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-      "description": "Feuerwehreinsatz\nBetrieb ab Johann-Nepomuk-Berger-Platz",
-      "time": {
-        "start": "2026-12-10T21:28:25.000+0100",
-        "end": "2026-12-10T22:27:00.000+0100"
-      },
-      "relatedLines": [
-        "9"
-      ],
-      "relatedStops": [
-        223
       ]
     },
     {

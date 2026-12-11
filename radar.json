@@ -1,100 +1,99 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-11T05:59:19.082305+00:00",
+  "updated": "2026-12-11T07:51:11.901181+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261211-0003",
-      "parentName": "I20261211-0003",
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261211-0006-F01",
+      "parentName": "I20261211-0006",
       "priority": "1",
       "owner": "WL",
-      "title": "31: Schadhaftes Fahrzeug",
-      "description": "Linie 31: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p><strong>Linie 31:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "title": "U1: Betriebsstörung",
+      "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "31: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie 31: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p><strong>Linie 31:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+            "title": "U1: Betriebsstörung",
+            "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-11T06:18:00.000+0100",
-        "resume": "2026-12-11T06:18:00.000+0100",
-        "created": "2026-12-11T06:21:00.000+0100",
-        "lastUpdate": "2026-12-11T06:21:00.000+0100"
+        "start": "2026-12-11T06:57:00.000+0100",
+        "resume": "2026-12-11T07:38:00.000+0100",
+        "created": "2026-12-11T07:38:00.000+0100",
+        "lastUpdate": "2026-12-11T07:38:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "31": "ptTram"
+          "U1": "ptMetro"
         }
       },
       "relatedLines": [
-        "31"
+        "U1"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 131,
-          "lineName": "31",
-          "vehicleType": "ptTram"
-        }
-      ],
-      "relatedStops": [
-        2166
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 48,
-      "alertCause": "track circuit problem",
-      "reasonId": 33,
-      "reasonName": "Stromstörung",
-      "name": "I20261211-0005",
-      "parentName": "I20261211-0005",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U4: Stromstörung",
-      "description": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing. Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn. Voraussichtliche Dauer: 08:00 Uhr. Grund: Stromstörung im Haltestellenbereich Ober St. Veit.",
-      "descriptionHTML": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing.</p><p>Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn.</p><p>Voraussichtliche Dauer: 08:00 Uhr.</p><p>Grund: Stromstörung im Haltestellenbereich Ober St. Veit.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U4: Stromstörung",
-            "descriptionPlain": "Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing. Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn. Voraussichtliche Dauer: 08:00 Uhr. Grund: Stromstörung im Haltestellenbereich Ober St. Veit.",
-            "descriptionHtml": "<p>Die Linie U4 fährt derzeit nur zwischen Heiligenstadt und Hietzing.</p><p>Ersatz: Linien 10, 49, 52A, 53A, 54A und die S-Bahn.</p><p>Voraussichtliche Dauer: 08:00 Uhr.</p><p>Grund: Stromstörung im Haltestellenbereich Ober St. Veit.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-11T06:37:00.000+0100",
-        "created": "2026-12-11T06:38:00.000+0100",
-        "lastUpdate": "2026-12-11T06:56:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U4": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U4"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 304,
-          "lineName": "U4",
+          "lineId": 301,
+          "lineName": "U1",
           "vehicleType": "ptMetro"
         }
       ],
       "relatedStops": [
-        4403
+        4123
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261211-0010",
+      "parentName": "I20261211-0010",
+      "priority": "1",
+      "owner": "WL",
+      "title": "59A: Rettungseinsatz",
+      "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+      "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "59A: Rettungseinsatz",
+            "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+            "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-11T08:26:00.000+0100",
+        "resume": "2026-12-11T08:26:00.000+0100",
+        "created": "2026-12-11T08:29:00.000+0100",
+        "lastUpdate": "2026-12-11T08:29:00.000+0100"
+      },
+      "location": "Wilhelmstraße",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "59A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "59A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 459,
+          "lineName": "59A",
+          "vehicleType": "ptBusCity"
+        }
       ]
     },
     {
@@ -132,143 +131,6 @@
           "lineName": "26E",
           "vehicleType": "ptBus"
         }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261211-0002",
-      "parentName": "I20261211-0002",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U2: Verspätungen",
-      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U2: Verspätungen",
-            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-11T06:04:00.000+0100",
-        "resume": "2026-12-11T06:04:00.000+0100",
-        "created": "2026-12-11T06:15:00.000+0100",
-        "lastUpdate": "2026-12-11T06:15:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U2": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U2"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 302,
-          "lineName": "U2",
-          "vehicleType": "ptMetro"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261211-0004",
-      "parentName": "I20261211-0004",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U3: Verspätungen",
-      "description": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U3: Verspätungen",
-            "descriptionPlain": "Linie U3: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p><strong>Linie U3:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-11T06:29:00.000+0100",
-        "resume": "2026-12-11T06:29:00.000+0100",
-        "created": "2026-12-11T06:30:00.000+0100",
-        "lastUpdate": "2026-12-11T06:30:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U3": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U3"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 303,
-          "lineName": "U3",
-          "vehicleType": "ptMetro"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 137,
-      "alertCause": "miscellaneous",
-      "reasonId": 14,
-      "reasonName": "Betriebsstörung",
-      "name": "I20261211-0006",
-      "parentName": "I20261211-0006",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U1: Betriebsstörung",
-      "description": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 07:15 Uhr. Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.",
-      "descriptionHTML": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Oberlaa U.<br></p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U1: Betriebsstörung",
-            "descriptionPlain": "Linie U1: Fahrtbehinderung in Richtung Oberlaa U. Voraussichtliche Dauer: 07:15 Uhr. Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.",
-            "descriptionHtml": "<p><strong>Linie U1:</strong><br>Fahrtbehinderung in Richtung Oberlaa U.<br></p><p>Voraussichtliche Dauer: 07:15 Uhr.</p><p>Grund: Betriebsstörung im Haltestellenbereich Kaisermühlen-VIC.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-11T06:57:00.000+0100",
-        "created": "2026-12-11T06:57:00.000+0100",
-        "lastUpdate": "2026-12-11T06:57:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U1": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U1"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 301,
-          "lineName": "U1",
-          "vehicleType": "ptMetro"
-        }
-      ],
-      "relatedStops": [
-        4123
       ]
     },
     {
@@ -344,26 +206,190 @@
       ]
     },
     {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2378-626",
-      "parentName": "R2378-626",
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 48,
+      "alertCause": "track circuit problem",
+      "reasonId": 33,
+      "reasonName": "Stromstörung",
+      "name": "I20261211-0005-F01",
+      "parentName": "I20261211-0005",
       "priority": "1",
       "owner": "WL",
-      "title": "Busse halten\nSatzingerweg 41",
-      "description": "Busse halten\nSatzingerweg 41",
+      "title": "U4: Stromstörung",
+      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U4: Stromstörung",
+            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
       "time": {
-        "start": "2026-12-11T00:00:11.000+0100",
-        "end": "2026-12-11T23:59:59.000+0100"
+        "start": "2026-12-11T06:37:00.000+0100",
+        "resume": "2026-12-11T07:36:00.000+0100",
+        "created": "2026-12-11T07:36:00.000+0100",
+        "lastUpdate": "2026-12-11T07:36:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U4": "ptMetro"
+        }
       },
       "relatedLines": [
-        "26E"
+        "U4"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
+        }
       ],
       "relatedStops": [
-        2378
+        4403
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261211-0007-F01",
+      "parentName": "I20261211-0007",
+      "priority": "1",
+      "owner": "WL",
+      "title": "31: Verkehrsunfall",
+      "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "31: Verkehrsunfall",
+            "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-11T07:54:00.000+0100",
+        "resume": "2026-12-11T07:57:00.000+0100",
+        "created": "2026-12-11T07:57:00.000+0100",
+        "lastUpdate": "2026-12-11T07:57:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "31": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "31"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 131,
+          "lineName": "31",
+          "vehicleType": "ptTram"
+        }
+      ],
+      "relatedStops": [
+        2166
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261211-0009",
+      "parentName": "I20261211-0009",
+      "priority": "1",
+      "owner": "WL",
+      "title": "73B: Verkehrsunfall",
+      "description": "Linie 73B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+      "descriptionHTML": "<p>Linie 73B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "73B: Verkehrsunfall",
+            "descriptionPlain": "Linie 73B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+            "descriptionHtml": "<p>Linie 73B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-11T08:20:00.000+0100",
+        "resume": "2026-12-11T08:20:00.000+0100",
+        "created": "2026-12-11T08:23:00.000+0100",
+        "lastUpdate": "2026-12-11T08:23:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "73B": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "73B"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 273,
+          "lineName": "73B",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 40,
+      "alertCause": "level crossing failure",
+      "reasonId": 42,
+      "reasonName": "Störung an einem Bahnübergang",
+      "name": "I20261211-0008",
+      "parentName": "I20261211-0008",
+      "priority": "1",
+      "owner": "WL",
+      "title": "10: Störung an einem Bahnübergang",
+      "description": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Störung an einem Bahnübergang.",
+      "descriptionHTML": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Störung an einem Bahnübergang.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "10: Störung an einem Bahnübergang",
+            "descriptionPlain": "Linie 10: Unregelmäßige Intervalle in beiden Richtungen. Grund: Störung an einem Bahnübergang.",
+            "descriptionHtml": "<p><strong>Linie 10:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Störung an einem Bahnübergang.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-11T08:19:00.000+0100",
+        "end": "2026-12-11T09:07:00.000+0100",
+        "resume": "2026-12-11T08:19:00.000+0100",
+        "created": "2026-12-11T08:20:00.000+0100",
+        "lastUpdate": "2026-12-11T08:47:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "10": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "10"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 110,
+          "lineName": "10",
+          "vehicleType": "ptTram"
+        }
       ]
     },
     {
@@ -395,90 +421,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2373-125",
-      "parentName": "R2373-125",
+      "name": "R2378-626",
+      "parentName": "R2378-626",
       "priority": "1",
       "owner": "WL",
-      "title": "Züge halten\nDonaufelder Straße 175-177",
-      "description": "Züge halten\nDonaufelder Straße 175-177",
+      "title": "Busse halten\nSatzingerweg 41",
+      "description": "Busse halten\nSatzingerweg 41",
       "time": {
         "start": "2026-12-11T00:00:11.000+0100",
         "end": "2026-12-11T23:59:59.000+0100"
       },
       "relatedLines": [
-        "25"
+        "26E"
       ],
       "relatedStops": [
-        2373
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2372-125",
-      "parentName": "R2372-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-11T00:00:11.000+0100",
-        "end": "2026-12-11T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2372
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R293-474",
-      "parentName": "R293-474",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
-      "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
-      "time": {
-        "start": "2026-12-11T00:00:11.000+0100",
-        "end": "2026-12-11T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "74A"
-      ],
-      "relatedStops": [
-        293
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2371-125",
-      "parentName": "R2371-125",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
-      "time": {
-        "start": "2026-12-11T00:00:11.000+0100",
-        "end": "2026-12-11T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "25"
-      ],
-      "relatedStops": [
-        2371
+        2378
       ]
     },
     {
@@ -548,6 +505,29 @@
       ],
       "relatedStops": [
         2343
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R293-474",
+      "parentName": "R293-474",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
+      "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
+      "time": {
+        "start": "2026-12-11T00:00:11.000+0100",
+        "end": "2026-12-11T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "74A"
+      ],
+      "relatedStops": [
+        293
       ]
     },
     {
@@ -671,6 +651,75 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2373-125",
+      "parentName": "R2373-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Züge halten\nDonaufelder Straße 175-177",
+      "description": "Züge halten\nDonaufelder Straße 175-177",
+      "time": {
+        "start": "2026-12-11T00:00:11.000+0100",
+        "end": "2026-12-11T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2373
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2372-125",
+      "parentName": "R2372-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-11T00:00:11.000+0100",
+        "end": "2026-12-11T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2372
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2371-125",
+      "parentName": "R2371-125",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Linien 25 und 26\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-11T00:00:11.000+0100",
+        "end": "2026-12-11T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "25"
+      ],
+      "relatedStops": [
+        2371
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R2558-125",
       "parentName": "R2558-125",
       "priority": "1",
@@ -732,98 +781,6 @@
       ],
       "relatedStops": [
         1974
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2195-131",
-      "parentName": "R2195-131",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-11T06:18:39.000+0100",
-        "end": "2026-12-11T07:18:00.000+0100"
-      },
-      "relatedLines": [
-        "31"
-      ],
-      "relatedStops": [
-        2195
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2196-131",
-      "parentName": "R2196-131",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-11T06:18:39.000+0100",
-        "end": "2026-12-11T07:18:00.000+0100"
-      },
-      "relatedLines": [
-        "31"
-      ],
-      "relatedStops": [
-        2196
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2197-131",
-      "parentName": "R2197-131",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-11T06:18:39.000+0100",
-        "end": "2026-12-11T07:18:00.000+0100"
-      },
-      "relatedLines": [
-        "31"
-      ],
-      "relatedStops": [
-        2197
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2198-131",
-      "parentName": "R2198-131",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-11T06:18:39.000+0100",
-        "end": "2026-12-11T07:18:00.000+0100"
-      },
-      "relatedLines": [
-        "31"
-      ],
-      "relatedStops": [
-        2198
       ]
     },
     {
@@ -904,66 +861,6 @@
       },
       "relatedStops": [
         852
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R385-0",
-      "parentName": "R385-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "time": {
-        "start": "2026-12-11T06:49:40.000+0100",
-        "end": "2026-12-11T12:30:00.000+0100"
-      },
-      "relatedStops": [
-        385
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R397-0",
-      "parentName": "R397-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "time": {
-        "start": "2026-12-11T06:49:40.000+0100",
-        "end": "2026-12-11T12:30:00.000+0100"
-      },
-      "relatedStops": [
-        397
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R429-0",
-      "parentName": "R429-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "time": {
-        "start": "2026-12-11T06:49:40.000+0100",
-        "end": "2026-12-11T12:30:00.000+0100"
-      },
-      "relatedStops": [
-        429
       ]
     },
     {
@@ -1172,18 +1069,18 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1610-0",
-      "parentName": "R1610-0",
+      "name": "R385-0",
+      "parentName": "R385-0",
       "priority": "1",
       "owner": "WL",
       "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
       "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
       "time": {
-        "start": "2026-12-11T06:49:41.000+0100",
+        "start": "2026-12-11T06:49:40.000+0100",
         "end": "2026-12-11T12:30:00.000+0100"
       },
       "relatedStops": [
-        1610
+        385
       ]
     },
     {
@@ -1192,18 +1089,18 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R574-0",
-      "parentName": "R574-0",
+      "name": "R397-0",
+      "parentName": "R397-0",
       "priority": "1",
       "owner": "WL",
       "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
       "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
       "time": {
-        "start": "2026-12-11T06:49:41.000+0100",
+        "start": "2026-12-11T06:49:40.000+0100",
         "end": "2026-12-11T12:30:00.000+0100"
       },
       "relatedStops": [
-        574
+        397
       ]
     },
     {
@@ -1212,58 +1109,18 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R572-0",
-      "parentName": "R572-0",
+      "name": "R429-0",
+      "parentName": "R429-0",
       "priority": "1",
       "owner": "WL",
       "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
       "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
       "time": {
-        "start": "2026-12-11T06:49:41.000+0100",
+        "start": "2026-12-11T06:49:40.000+0100",
         "end": "2026-12-11T12:30:00.000+0100"
       },
       "relatedStops": [
-        572
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R576-0",
-      "parentName": "R576-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "time": {
-        "start": "2026-12-11T06:49:41.000+0100",
-        "end": "2026-12-11T12:30:00.000+0100"
-      },
-      "relatedStops": [
-        576
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R669-0",
-      "parentName": "R669-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "time": {
-        "start": "2026-12-11T06:49:41.000+0100",
-        "end": "2026-12-11T12:30:00.000+0100"
-      },
-      "relatedStops": [
-        669
+        429
       ]
     },
     {
@@ -1292,8 +1149,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R699-0",
-      "parentName": "R699-0",
+      "name": "R669-0",
+      "parentName": "R669-0",
       "priority": "1",
       "owner": "WL",
       "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
@@ -1303,7 +1160,127 @@
         "end": "2026-12-11T12:30:00.000+0100"
       },
       "relatedStops": [
-        699
+        669
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R574-0",
+      "parentName": "R574-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "time": {
+        "start": "2026-12-11T06:49:41.000+0100",
+        "end": "2026-12-11T12:30:00.000+0100"
+      },
+      "relatedStops": [
+        574
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R352-0",
+      "parentName": "R352-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "time": {
+        "start": "2026-12-11T06:49:41.000+0100",
+        "end": "2026-12-11T12:30:00.000+0100"
+      },
+      "relatedStops": [
+        352
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1596-0",
+      "parentName": "R1596-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "time": {
+        "start": "2026-12-11T06:49:41.000+0100",
+        "end": "2026-12-11T12:30:00.000+0100"
+      },
+      "relatedStops": [
+        1596
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1610-0",
+      "parentName": "R1610-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "time": {
+        "start": "2026-12-11T06:49:41.000+0100",
+        "end": "2026-12-11T12:30:00.000+0100"
+      },
+      "relatedStops": [
+        1610
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R576-0",
+      "parentName": "R576-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "time": {
+        "start": "2026-12-11T06:49:41.000+0100",
+        "end": "2026-12-11T12:30:00.000+0100"
+      },
+      "relatedStops": [
+        576
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R572-0",
+      "parentName": "R572-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "time": {
+        "start": "2026-12-11T06:49:41.000+0100",
+        "end": "2026-12-11T12:30:00.000+0100"
+      },
+      "relatedStops": [
+        572
       ]
     },
     {
@@ -1372,26 +1349,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1462-0",
-      "parentName": "R1462-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "time": {
-        "start": "2026-12-11T06:49:41.000+0100",
-        "end": "2026-12-11T12:30:00.000+0100"
-      },
-      "relatedStops": [
-        1462
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R176-0",
       "parentName": "R176-0",
       "priority": "1",
@@ -1432,8 +1389,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R352-0",
-      "parentName": "R352-0",
+      "name": "R1462-0",
+      "parentName": "R1462-0",
       "priority": "1",
       "owner": "WL",
       "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
@@ -1443,7 +1400,7 @@
         "end": "2026-12-11T12:30:00.000+0100"
       },
       "relatedStops": [
-        352
+        1462
       ]
     },
     {
@@ -1472,26 +1429,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1596-0",
-      "parentName": "R1596-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "time": {
-        "start": "2026-12-11T06:49:41.000+0100",
-        "end": "2026-12-11T12:30:00.000+0100"
-      },
-      "relatedStops": [
-        1596
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R725-0",
       "parentName": "R725-0",
       "priority": "1",
@@ -1504,6 +1441,26 @@
       },
       "relatedStops": [
         725
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R699-0",
+      "parentName": "R699-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "time": {
+        "start": "2026-12-11T06:49:41.000+0100",
+        "end": "2026-12-11T12:30:00.000+0100"
+      },
+      "relatedStops": [
+        699
       ]
     },
     {
@@ -1532,26 +1489,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2940-0",
-      "parentName": "R2940-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
-      "time": {
-        "start": "2026-12-11T06:49:42.000+0100",
-        "end": "2026-12-11T12:30:00.000+0100"
-      },
-      "relatedStops": [
-        2940
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2923-0",
       "parentName": "R2923-0",
       "priority": "1",
@@ -1564,6 +1501,26 @@
       },
       "relatedStops": [
         2923
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2940-0",
+      "parentName": "R2940-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "description": "Störung U4\nKein Betrieb zw Hietzing und Hütteldorf",
+      "time": {
+        "start": "2026-12-11T06:49:42.000+0100",
+        "end": "2026-12-11T12:30:00.000+0100"
+      },
+      "relatedStops": [
+        2940
       ]
     },
     {

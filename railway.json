@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-11T18:53:19.269446+00:00",
+  "updated": "2026-12-11T20:16:18.164658+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,43 +8,162 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX13479",
+          "train": "RJ 557",
+          "board": "ARR",
+          "direction": "Lienz in Osttirol Bahnhof",
+          "planned": "20:36",
+          "expected": "21:59",
+          "delay": 83,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22771)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "20:45",
+          "expected": "21:34",
+          "delay": 49,
+          "cancelled": false
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22262)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "20:50",
+          "expected": "21:39",
+          "delay": 49,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25064)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "20:56",
+          "expected": "21:36",
+          "delay": 40,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22364)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "21:00",
+          "expected": "21:43",
+          "delay": 43,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22960)",
+          "board": "ARR",
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "21:03",
+          "expected": "21:38",
+          "delay": 35,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 132",
+          "board": "ARR",
+          "direction": "Trieste Centrale",
+          "planned": "21:07",
+          "expected": "21:24",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "EC 340",
+          "board": "ARR",
+          "direction": "Budapest-Keleti",
+          "planned": "21:20",
+          "expected": "21:36",
+          "delay": 16,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19961",
           "board": "ARR",
           "direction": "Bregenz Bahnhof",
-          "planned": "19:32",
-          "expected": "20:03",
-          "delay": 31,
+          "planned": "21:32",
+          "expected": "22:23",
+          "delay": 51,
           "cancelled": false
         },
         {
-          "train": "RJX 69",
+          "train": "RJX 261",
           "board": "ARR",
           "direction": "München Hbf",
-          "planned": "19:32",
-          "expected": "20:03",
-          "delay": 31,
+          "planned": "21:32",
+          "expected": "22:23",
+          "delay": 51,
           "cancelled": false
         },
         {
-          "train": "RJX13479",
+          "train": "REX 1 (Zug-Nr. 22368)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "22:00",
+          "expected": "22:21",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "REX 7 (Zug-Nr. 22771)",
           "board": "DEP",
           "direction": "Flughafen Wien",
-          "planned": "19:40",
-          "expected": "20:08",
-          "delay": 28,
+          "planned": "20:53",
+          "expected": "21:34",
+          "delay": 41,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25064)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "20:58",
+          "expected": "21:37",
+          "delay": 39,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22364)",
+          "board": "DEP",
+          "direction": "Bernhardsthal",
+          "planned": "21:02",
+          "expected": "21:44",
+          "delay": 42,
+          "cancelled": false
+        },
+        {
+          "train": "S 1 (Zug-Nr. 28839)",
+          "board": "DEP",
+          "direction": "Wien Liesing",
+          "planned": "21:17",
+          "expected": "21:27",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 261",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "21:40",
+          "expected": "22:26",
+          "delay": 46,
           "cancelled": false
         }
       ],
-      "records": 81,
+      "records": 87,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
-      "status": "OK",
+      "status": "PARTIAL",
       "alerts": [],
-      "records": 79,
-      "errors": []
+      "records": 34,
+      "errors": [
+        "{'meth': 'StationBoard', 'err': 'FAIL', 'errTxt': 'HCI Service: request failed', 'errTxtOut': 'Während der Suche ist ein interner Fehler aufgetreten'}"
+      ]
     },
     {
       "name": "Wien Meidling",
@@ -52,43 +171,250 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX13479",
+          "train": "RJ 557",
+          "board": "ARR",
+          "direction": "Lienz in Osttirol Bahnhof",
+          "planned": "20:29",
+          "expected": "21:55",
+          "delay": 86,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22771)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "20:38",
+          "expected": "21:29",
+          "delay": 51,
+          "cancelled": false
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22262)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "20:44",
+          "expected": "21:35",
+          "delay": 51,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25064)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "20:50",
+          "expected": "21:31",
+          "delay": 41,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22364)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "20:52",
+          "expected": "21:37",
+          "delay": 45,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22960)",
+          "board": "ARR",
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "20:57",
+          "expected": "21:34",
+          "delay": 37,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 132",
+          "board": "ARR",
+          "direction": "Trieste Centrale",
+          "planned": "21:00",
+          "expected": "21:20",
+          "delay": 20,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25065)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "21:08",
+          "expected": "21:23",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22776)",
+          "board": "ARR",
+          "direction": "Wolfsthal Bahnhof",
+          "planned": "21:17",
+          "expected": "21:35",
+          "delay": 18,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25066)",
+          "board": "ARR",
+          "direction": "Mödling Bahnhof",
+          "planned": "21:20",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22366)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "21:22",
+          "expected": "21:40",
+          "delay": 18,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19961",
           "board": "ARR",
           "direction": "Bregenz Bahnhof",
-          "planned": "19:25",
-          "expected": "19:58",
-          "delay": 33,
+          "planned": "21:25",
+          "expected": "22:19",
+          "delay": 54,
           "cancelled": false
         },
         {
-          "train": "RJX 69",
+          "train": "RJX 261",
           "board": "ARR",
           "direction": "München Hbf",
-          "planned": "19:25",
-          "expected": "19:58",
-          "delay": 33,
+          "planned": "21:25",
+          "expected": "22:19",
+          "delay": 54,
           "cancelled": false
         },
         {
-          "train": "RJX13479",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "19:27",
-          "expected": "19:59",
-          "delay": 32,
+          "train": "S 1 (Zug-Nr. 28954)",
+          "board": "ARR",
+          "direction": "Wien Liesing Bahnhof",
+          "planned": "21:35",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22368)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "21:52",
+          "expected": "22:15",
+          "delay": 23,
           "cancelled": false
         },
         {
-          "train": "RJX 69",
+          "train": "RJ 557",
           "board": "DEP",
           "direction": "Wien Hbf",
-          "planned": "19:27",
-          "expected": "19:59",
-          "delay": 32,
+          "planned": "20:31",
+          "expected": "21:56",
+          "delay": 85,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22771)",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "20:40",
+          "expected": "21:31",
+          "delay": 51,
+          "cancelled": false
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22262)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "20:45",
+          "expected": "21:36",
+          "delay": 51,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25064)",
+          "board": "DEP",
+          "direction": "Wien Aspern Nord",
+          "planned": "20:51",
+          "expected": "21:32",
+          "delay": 41,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22364)",
+          "board": "DEP",
+          "direction": "Bernhardsthal",
+          "planned": "20:54",
+          "expected": "21:38",
+          "delay": 44,
+          "cancelled": false
+        },
+        {
+          "train": "CJX 9 (Zug-Nr. 22960)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "20:58",
+          "expected": "21:34",
+          "delay": 36,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 132",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "21:02",
+          "expected": "21:21",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "S 3 (Zug-Nr. 25065)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "21:09",
+          "expected": "21:23",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "S 2 (Zug-Nr. 22776)",
+          "board": "DEP",
+          "direction": "Mödling",
+          "planned": "21:19",
+          "expected": "21:36",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19961",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "21:27",
+          "expected": "22:20",
+          "delay": 53,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 261",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "21:27",
+          "expected": "22:20",
+          "delay": 53,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22368)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "21:54",
+          "expected": "22:16",
+          "delay": 22,
           "cancelled": false
         }
       ],
-      "records": 126,
+      "records": 135,
       "errors": []
     },
     {
@@ -108,16 +434,16 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX13479",
+          "train": "REX 7 (Zug-Nr. 22771)",
           "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "19:57",
-          "expected": "20:21",
-          "delay": 24,
+          "direction": "Mödling Bahnhof",
+          "planned": "21:15",
+          "expected": "21:50",
+          "delay": 35,
           "cancelled": false
         }
       ],
-      "records": 31,
+      "records": 30,
       "errors": []
     }
   ]

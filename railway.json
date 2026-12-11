@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-11T17:43:22.959527+00:00",
+  "updated": "2026-12-11T18:53:19.269446+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,34 +8,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 165",
+          "train": "RJX13479",
           "board": "ARR",
-          "direction": "Zürich HB",
-          "planned": "18:32",
-          "expected": "18:43",
-          "delay": 11,
+          "direction": "Bregenz Bahnhof",
+          "planned": "19:32",
+          "expected": "20:03",
+          "delay": 31,
           "cancelled": false
         },
         {
-          "train": "NJ 40490",
-          "board": "DEP",
-          "direction": "Amsterdam Centraal",
-          "planned": "18:36",
-          "expected": "19:06",
-          "delay": 30,
+          "train": "RJX 69",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "19:32",
+          "expected": "20:03",
+          "delay": 31,
           "cancelled": false
         },
         {
-          "train": "NJ 492",
+          "train": "RJX13479",
           "board": "DEP",
-          "direction": "Hamburg-Altona",
-          "planned": "18:36",
-          "expected": "19:06",
-          "delay": 30,
+          "direction": "Flughafen Wien",
+          "planned": "19:40",
+          "expected": "20:08",
+          "delay": 28,
           "cancelled": false
         }
       ],
-      "records": 95,
+      "records": 81,
       "errors": []
     },
     {
@@ -43,7 +43,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 77,
+      "records": 79,
       "errors": []
     },
     {
@@ -52,25 +52,43 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "NJ 40490",
-          "board": "DEP",
-          "direction": "Amsterdam Centraal",
-          "planned": "18:44",
-          "expected": "19:11",
-          "delay": 27,
+          "train": "RJX13479",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "19:25",
+          "expected": "19:58",
+          "delay": 33,
           "cancelled": false
         },
         {
-          "train": "NJ 492",
+          "train": "RJX 69",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "19:25",
+          "expected": "19:58",
+          "delay": 33,
+          "cancelled": false
+        },
+        {
+          "train": "RJX13479",
           "board": "DEP",
-          "direction": "Hamburg-Altona",
-          "planned": "18:44",
-          "expected": "19:11",
-          "delay": 27,
+          "direction": "Flughafen Wien",
+          "planned": "19:27",
+          "expected": "19:59",
+          "delay": 32,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 69",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "19:27",
+          "expected": "19:59",
+          "delay": 32,
           "cancelled": false
         }
       ],
-      "records": 123,
+      "records": 126,
       "errors": []
     },
     {
@@ -88,8 +106,18 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [],
-      "records": 33,
+      "alerts": [
+        {
+          "train": "RJX13479",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "19:57",
+          "expected": "20:21",
+          "delay": 24,
+          "cancelled": false
+        }
+      ],
+      "records": 31,
       "errors": []
     }
   ]

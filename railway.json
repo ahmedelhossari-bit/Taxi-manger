@@ -1,13 +1,23 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-11T02:40:31.394164+00:00",
+  "updated": "2026-12-11T04:18:24.959113+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 86,
+      "alerts": [
+        {
+          "train": "RJX 368",
+          "board": "DEP",
+          "direction": "Sargans",
+          "planned": "05:28",
+          "expected": "05:58",
+          "delay": 30,
+          "cancelled": false
+        }
+      ],
+      "records": 91,
       "errors": []
     },
     {
@@ -15,15 +25,43 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 56,
+      "records": 71,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 124,
+      "alerts": [
+        {
+          "train": "RJX 368",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "05:33",
+          "expected": "06:02",
+          "delay": 29,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 368",
+          "board": "DEP",
+          "direction": "Sargans",
+          "planned": "05:35",
+          "expected": "06:03",
+          "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22305)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "05:37",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 129,
       "errors": []
     },
     {
@@ -42,7 +80,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 15,
+      "records": 29,
       "errors": []
     }
   ]

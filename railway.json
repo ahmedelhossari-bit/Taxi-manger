@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-12T16:55:45.084486+00:00",
+  "updated": "2026-12-12T17:55:07.323399+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,16 +8,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJ 656",
+          "train": "RJX 52",
+          "board": "ARR",
+          "direction": "Villach Hbf",
+          "planned": "19:07",
+          "expected": "19:26",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "REX 92 (Zug-Nr. 2764)",
+          "board": "ARR",
+          "direction": "Fürstenfeld Bahnhof",
+          "planned": "19:32",
+          "expected": "19:54",
+          "delay": 22,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 52",
           "board": "DEP",
-          "direction": "Salzburg Hbf",
-          "planned": "17:24",
-          "expected": "18:00",
-          "delay": 36,
+          "direction": "Praha hl.n.",
+          "planned": "19:10",
+          "expected": "19:28",
+          "delay": 18,
           "cancelled": false
         }
       ],
-      "records": 94,
+      "records": 89,
       "errors": []
     },
     {
@@ -25,7 +43,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 95,
+      "records": 91,
       "errors": []
     },
     {
@@ -34,34 +52,43 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJ 656",
+          "train": "RJX 52",
           "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "17:29",
-          "expected": "18:03",
-          "delay": 34,
+          "direction": "Villach Hbf",
+          "planned": "19:00",
+          "expected": "19:21",
+          "delay": 21,
           "cancelled": false
         },
         {
-          "train": "RJX 165",
+          "train": "REX 92 (Zug-Nr. 2764)",
           "board": "ARR",
-          "direction": "Zürich HB",
-          "planned": "18:25",
-          "expected": "18:35",
-          "delay": 10,
+          "direction": "Fürstenfeld Bahnhof",
+          "planned": "19:26",
+          "expected": "19:50",
+          "delay": 24,
           "cancelled": false
         },
         {
-          "train": "RJ 656",
+          "train": "RJX 52",
           "board": "DEP",
-          "direction": "Salzburg Hbf",
-          "planned": "17:31",
-          "expected": "18:04",
-          "delay": 33,
+          "direction": "Praha hl.n.",
+          "planned": "19:02",
+          "expected": "19:22",
+          "delay": 20,
+          "cancelled": false
+        },
+        {
+          "train": "REX 92 (Zug-Nr. 2764)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "19:27",
+          "expected": "19:51",
+          "delay": 24,
           "cancelled": false
         }
       ],
-      "records": 129,
+      "records": 133,
       "errors": []
     },
     {

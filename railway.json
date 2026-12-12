@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-12T17:55:07.323399+00:00",
+  "updated": "2026-12-12T18:53:46.063555+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,42 +8,61 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 52",
-          "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "19:07",
-          "expected": "19:26",
-          "delay": 19,
-          "cancelled": false
-        },
-        {
           "train": "REX 92 (Zug-Nr. 2764)",
           "board": "ARR",
           "direction": "Fürstenfeld Bahnhof",
           "planned": "19:32",
-          "expected": "19:54",
-          "delay": 22,
+          "expected": "20:16",
+          "delay": 44,
           "cancelled": false
         },
         {
-          "train": "RJX 52",
-          "board": "DEP",
-          "direction": "Praha hl.n.",
-          "planned": "19:10",
-          "expected": "19:28",
-          "delay": 18,
+          "train": "RJX 264",
+          "board": "ARR",
+          "direction": "Budapest-Keleti",
+          "planned": "20:20",
+          "expected": "20:34",
+          "delay": 14,
           "cancelled": false
+        },
+        {
+          "train": "REX 8 (Zug-Nr. 2532)",
+          "board": "DEP",
+          "direction": "Bratislava hl.st.",
+          "planned": "20:14",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 89,
+      "records": 81,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 91,
+      "alerts": [
+        {
+          "train": "WB 967",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "19:52",
+          "expected": "20:11",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "REX 51 (Zug-Nr. 1662)",
+          "board": "DEP",
+          "direction": "St.Pölten Hbf",
+          "planned": "19:53",
+          "expected": "20:03",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 86,
       "errors": []
     },
     {
@@ -52,30 +71,21 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 52",
-          "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "19:00",
-          "expected": "19:21",
-          "delay": 21,
-          "cancelled": false
-        },
-        {
           "train": "REX 92 (Zug-Nr. 2764)",
           "board": "ARR",
           "direction": "Fürstenfeld Bahnhof",
           "planned": "19:26",
-          "expected": "19:50",
-          "delay": 24,
+          "expected": "20:11",
+          "delay": 45,
           "cancelled": false
         },
         {
-          "train": "RJX 52",
-          "board": "DEP",
-          "direction": "Praha hl.n.",
-          "planned": "19:02",
-          "expected": "19:22",
-          "delay": 20,
+          "train": "RJX 167",
+          "board": "ARR",
+          "direction": "Sargans",
+          "planned": "20:25",
+          "expected": "20:54",
+          "delay": 29,
           "cancelled": false
         },
         {
@@ -83,12 +93,21 @@
           "board": "DEP",
           "direction": "Wien Hbf",
           "planned": "19:27",
-          "expected": "19:51",
-          "delay": 24,
+          "expected": "20:12",
+          "delay": 45,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 167",
+          "board": "DEP",
+          "direction": "Bratislava hl.st.",
+          "planned": "20:27",
+          "expected": "20:55",
+          "delay": 28,
           "cancelled": false
         }
       ],
-      "records": 133,
+      "records": 132,
       "errors": []
     },
     {

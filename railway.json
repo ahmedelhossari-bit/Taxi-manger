@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-12T18:53:46.063555+00:00",
+  "updated": "2026-12-12T20:14:08.728368+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,34 +8,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 92 (Zug-Nr. 2764)",
+          "train": "RJX19961",
           "board": "ARR",
-          "direction": "Fürstenfeld Bahnhof",
-          "planned": "19:32",
-          "expected": "20:16",
-          "delay": 44,
+          "direction": "Bregenz Bahnhof",
+          "planned": "21:32",
+          "expected": "21:58",
+          "delay": 26,
           "cancelled": false
         },
         {
-          "train": "RJX 264",
+          "train": "RJX 261",
           "board": "ARR",
-          "direction": "Budapest-Keleti",
-          "planned": "20:20",
-          "expected": "20:34",
-          "delay": 14,
+          "direction": "München Hbf",
+          "planned": "21:32",
+          "expected": "21:58",
+          "delay": 26,
           "cancelled": false
         },
         {
-          "train": "REX 8 (Zug-Nr. 2532)",
+          "train": "EC 107",
+          "board": "ARR",
+          "direction": "Warszawa Wschodnia",
+          "planned": "21:49",
+          "expected": "22:37",
+          "delay": 48,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 261",
           "board": "DEP",
-          "direction": "Bratislava hl.st.",
-          "planned": "20:14",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Budapest-Keleti",
+          "planned": "21:40",
+          "expected": "22:01",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "EC 107",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "22:00",
+          "expected": "22:40",
+          "delay": 40,
+          "cancelled": false
         }
       ],
-      "records": 81,
+      "records": 91,
       "errors": []
     },
     {
@@ -44,25 +62,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "WB 967",
+          "train": "WB 79221",
           "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "19:52",
-          "expected": "20:11",
-          "delay": 19,
+          "direction": "Innsbruck Hbf",
+          "planned": "20:52",
+          "expected": "21:24",
+          "delay": 32,
           "cancelled": false
         },
         {
-          "train": "REX 51 (Zug-Nr. 1662)",
-          "board": "DEP",
-          "direction": "St.Pölten Hbf",
-          "planned": "19:53",
-          "expected": "20:03",
-          "delay": 10,
+          "train": "WB 969",
+          "board": "ARR",
+          "direction": "Stuttgart Hbf",
+          "planned": "21:52",
+          "expected": "22:20",
+          "delay": 28,
           "cancelled": false
+        },
+        {
+          "train": "REX 51 (Zug-Nr. 1667)",
+          "board": "ARR",
+          "direction": "St.Pölten Hbf",
+          "planned": "22:07",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 86,
+      "records": 79,
       "errors": []
     },
     {
@@ -71,43 +98,61 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 92 (Zug-Nr. 2764)",
+          "train": "RJX19961",
           "board": "ARR",
-          "direction": "Fürstenfeld Bahnhof",
-          "planned": "19:26",
-          "expected": "20:11",
-          "delay": 45,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 167",
-          "board": "ARR",
-          "direction": "Sargans",
-          "planned": "20:25",
-          "expected": "20:54",
+          "direction": "Bregenz Bahnhof",
+          "planned": "21:25",
+          "expected": "21:54",
           "delay": 29,
           "cancelled": false
         },
         {
-          "train": "REX 92 (Zug-Nr. 2764)",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "19:27",
-          "expected": "20:12",
-          "delay": 45,
+          "train": "RJX 261",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "21:25",
+          "expected": "21:54",
+          "delay": 29,
           "cancelled": false
         },
         {
-          "train": "RJX 167",
+          "train": "EC 107",
+          "board": "ARR",
+          "direction": "Warszawa Wschodnia",
+          "planned": "22:06",
+          "expected": "22:44",
+          "delay": 38,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19961",
           "board": "DEP",
-          "direction": "Bratislava hl.st.",
-          "planned": "20:27",
-          "expected": "20:55",
+          "direction": "Wien Hbf",
+          "planned": "21:27",
+          "expected": "21:55",
           "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 261",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "21:27",
+          "expected": "21:55",
+          "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "EC 107",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "22:08",
+          "expected": "22:45",
+          "delay": 37,
           "cancelled": false
         }
       ],
-      "records": 132,
+      "records": 136,
       "errors": []
     },
     {

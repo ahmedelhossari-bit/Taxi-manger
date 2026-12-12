@@ -1,61 +1,15 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-12T20:16:05.051728+00:00",
+  "updated": "2026-12-12T21:31:23.004423+00:00",
   "events": [
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 14,
-      "alertCause": "emergency medical services",
-      "reasonId": 9,
-      "reasonName": "Rettungseinsatz",
-      "name": "I20261212-0038",
-      "parentName": "I20261212-0038",
-      "priority": "1",
-      "owner": "WL",
-      "title": "37: Rettungseinsatz",
-      "description": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-      "descriptionHTML": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "37: Rettungseinsatz",
-            "descriptionPlain": "Linie 37: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-            "descriptionHtml": "<p><strong>Linie 37:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-12T20:14:00.000+0100",
-        "end": "2026-12-12T21:15:00.000+0100",
-        "resume": "2026-12-12T20:14:00.000+0100",
-        "created": "2026-12-12T20:14:00.000+0100",
-        "lastUpdate": "2026-12-12T21:15:00.000+0100"
-      },
-      "status": "resolved",
-      "attributes": {
-        "relatedLineTypes": {
-          "37": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "37"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 137,
-          "lineName": "37",
-          "vehicleType": "ptTram"
-        }
-      ]
-    },
     {
       "refTrafficInfoCategoryId": 2,
       "alertCauseId": 53,
       "alertCause": "defective vehicle",
       "reasonId": 20,
       "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261212-0040-F01",
-      "parentName": "I20261212-0040",
+      "name": "I20261212-0041-F01",
+      "parentName": "I20261212-0041",
       "priority": "1",
       "owner": "WL",
       "title": "U2: Schadhaftes Fahrzeug",
@@ -71,13 +25,12 @@
         }
       ],
       "time": {
-        "start": "2026-12-12T21:03:00.000+0100",
-        "end": "2026-12-12T21:15:00.000+0100",
-        "resume": "2026-12-12T21:15:00.000+0100",
-        "created": "2026-12-12T21:11:00.000+0100",
-        "lastUpdate": "2026-12-12T21:15:00.000+0100"
+        "start": "2026-12-12T21:15:00.000+0100",
+        "resume": "2026-12-12T21:21:00.000+0100",
+        "created": "2026-12-12T21:21:00.000+0100",
+        "lastUpdate": "2026-12-12T21:21:00.000+0100"
       },
-      "status": "resolved",
+      "status": "active",
       "attributes": {
         "relatedLineTypes": {
           "U2": "ptMetro"
@@ -92,9 +45,6 @@
           "lineName": "U2",
           "vehicleType": "ptMetro"
         }
-      ],
-      "relatedStops": [
-        4201
       ]
     },
     {
@@ -325,46 +275,6 @@
       ],
       "relatedStops": [
         2013
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R17-0",
-      "parentName": "R17-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "time": {
-        "start": "2026-12-12T15:01:37.000+0100",
-        "end": "2026-12-12T22:30:00.000+0100"
-      },
-      "relatedStops": [
-        17
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R47-0",
-      "parentName": "R47-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "time": {
-        "start": "2026-12-12T15:01:37.000+0100",
-        "end": "2026-12-12T22:30:00.000+0100"
-      },
-      "relatedStops": [
-        47
       ]
     },
     {

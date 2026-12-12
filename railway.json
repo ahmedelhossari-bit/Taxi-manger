@@ -1,39 +1,60 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-12T13:50:58.565842+00:00",
+  "updated": "2026-12-12T14:55:08.875755+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
-      "status": "OK",
+      "status": "PARTIAL",
       "alerts": [
         {
-          "train": "RJ 551",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "14:42",
-          "expected": "14:52",
-          "delay": 10,
+          "train": "RJX19977",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "16:32",
+          "expected": "16:48",
+          "delay": 16,
           "cancelled": false
         }
       ],
-      "records": 92,
-      "errors": []
+      "records": 43,
+      "errors": [
+        "{'meth': 'StationBoard', 'err': 'FAIL', 'errTxt': 'HCI Service: request failed', 'errTxtOut': 'Während der Suche ist ein interner Fehler aufgetreten'}"
+      ]
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 92,
+      "records": 97,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 129,
+      "alerts": [
+        {
+          "train": "RJX19977",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "16:25",
+          "expected": "16:43",
+          "delay": 18,
+          "cancelled": false
+        },
+        {
+          "train": "RJX19977",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "16:27",
+          "expected": "16:44",
+          "delay": 17,
+          "cancelled": false
+        }
+      ],
+      "records": 127,
       "errors": []
     },
     {
@@ -51,7 +72,17 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [],
+      "alerts": [
+        {
+          "train": "RJX19985",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "15:57",
+          "expected": "16:12",
+          "delay": 15,
+          "cancelled": false
+        }
+      ],
       "records": 28,
       "errors": []
     }

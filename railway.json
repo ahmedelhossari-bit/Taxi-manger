@@ -1,30 +1,30 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-13T16:31:29.177335+00:00",
+  "updated": "2026-12-13T17:40:45.323468+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 89,
+      "alerts": [
+        {
+          "train": "REX 8 (Zug-Nr. 2527)",
+          "board": "ARR",
+          "direction": "Bratislava hl.st.",
+          "planned": "18:46",
+          "expected": "19:05",
+          "delay": 19,
+          "cancelled": false
+        }
+      ],
+      "records": 81,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "WB 921",
-          "board": "ARR",
-          "direction": "Saalfelden Bahnhof",
-          "planned": "17:22",
-          "expected": "17:35",
-          "delay": 13,
-          "cancelled": false
-        }
-      ],
+      "alerts": [],
       "records": 86,
       "errors": []
     },
@@ -34,37 +34,19 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 867",
+          "train": "REX 92 (Zug-Nr. 1718)",
           "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "17:25",
-          "expected": "17:35",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 67",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "17:25",
-          "expected": "17:35",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
-          "train": "R 97 (Zug-Nr. 6550)",
-          "board": "ARR",
-          "direction": "Gutenstein Bahnhof",
-          "planned": "18:10",
+          "direction": "Fürstenfeld Bahnhof",
+          "planned": "19:26",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "R 97 (Zug-Nr. 6550)",
+          "train": "REX 92 (Zug-Nr. 1718)",
           "board": "DEP",
           "direction": "Wien Hbf",
-          "planned": "18:12",
+          "planned": "19:27",
           "expected": null,
           "delay": null,
           "cancelled": true

@@ -1,13 +1,68 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-13T14:06:02.136673+00:00",
+  "updated": "2026-12-13T15:17:18.699756+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 88,
+      "alerts": [
+        {
+          "train": "REX 8 (Zug-Nr. 2521)",
+          "board": "ARR",
+          "direction": "Bratislava hl.st.",
+          "planned": "15:46",
+          "expected": "16:18",
+          "delay": 32,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25047)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "16:31",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJX 767",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "16:32",
+          "expected": "16:50",
+          "delay": 18,
+          "cancelled": false
+        },
+        {
+          "train": "RJ 113",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "16:36",
+          "expected": "16:46",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "REX 8 (Zug-Nr. 2524)",
+          "board": "DEP",
+          "direction": "Bratislava hl.st.",
+          "planned": "16:14",
+          "expected": "16:24",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25047)",
+          "board": "DEP",
+          "direction": "Mödling",
+          "planned": "16:33",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 89,
       "errors": []
     },
     {
@@ -16,24 +71,70 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 44",
+          "train": "WB 919",
           "board": "ARR",
-          "direction": "Kosice",
-          "planned": "15:00",
-          "expected": "15:14",
+          "direction": "Salzburg Hbf",
+          "planned": "16:22",
+          "expected": "16:36",
           "delay": 14,
           "cancelled": false
         }
       ],
-      "records": 86,
+      "records": 85,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 128,
+      "alerts": [
+        {
+          "train": "RJX 767",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "16:25",
+          "expected": "16:46",
+          "delay": 21,
+          "cancelled": false
+        },
+        {
+          "train": "RJ 113",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "16:29",
+          "expected": "16:42",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "S 80 (Zug-Nr. 25047)",
+          "board": "ARR",
+          "direction": "Wien Aspern Nord Bahnhst",
+          "planned": "16:38",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJX 767",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "16:27",
+          "expected": "16:47",
+          "delay": 20,
+          "cancelled": false
+        },
+        {
+          "train": "RJ 113",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "16:31",
+          "expected": "16:43",
+          "delay": 12,
+          "cancelled": false
+        }
+      ],
+      "records": 127,
       "errors": []
     },
     {

@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-13T21:52:41.916045+00:00",
+  "updated": "2026-12-13T22:55:10.135472+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,75 +8,12 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 107",
-          "board": "ARR",
-          "direction": "Warszawa Wschodnia",
-          "planned": "21:49",
-          "expected": "23:11",
-          "delay": 82,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 569",
-          "board": "ARR",
-          "direction": "Feldkirch Bahnhof",
-          "planned": "22:32",
-          "expected": "23:07",
-          "delay": 35,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 169",
-          "board": "ARR",
-          "direction": "Zürich HB",
-          "planned": "22:32",
-          "expected": "23:07",
-          "delay": 35,
-          "cancelled": false
-        },
-        {
-          "train": "IC 559",
-          "board": "ARR",
-          "direction": "Graz Hbf",
-          "planned": "22:36",
-          "expected": "22:53",
-          "delay": 17,
-          "cancelled": false
-        },
-        {
-          "train": "ICE 1219",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "22:48",
-          "expected": "23:28",
-          "delay": 40,
-          "cancelled": false
-        },
-        {
-          "train": "RJ 259",
-          "board": "ARR",
-          "direction": "Praha hl.n.",
-          "planned": "22:49",
-          "expected": "23:00",
-          "delay": 11,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 530",
-          "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "23:07",
-          "expected": "23:21",
-          "delay": 14,
-          "cancelled": false
-        },
-        {
           "train": "EN 40406",
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "23:16",
-          "expected": "00:17",
-          "delay": 61,
+          "expected": "00:19",
+          "delay": 63,
           "cancelled": false
         },
         {
@@ -84,8 +21,8 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "23:16",
-          "expected": "00:17",
-          "delay": 61,
+          "expected": "00:19",
+          "delay": 63,
           "cancelled": false
         },
         {
@@ -93,8 +30,8 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "23:16",
-          "expected": "00:17",
-          "delay": 61,
+          "expected": "00:19",
+          "delay": 63,
           "cancelled": false
         },
         {
@@ -102,26 +39,8 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "23:16",
-          "expected": "00:17",
-          "delay": 61,
-          "cancelled": false
-        },
-        {
-          "train": "EC 107",
-          "board": "DEP",
-          "direction": "Wien Westbahnhof",
-          "planned": "22:00",
-          "expected": "23:14",
-          "delay": 74,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 569",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "22:42",
-          "expected": "23:08",
-          "delay": 26,
+          "expected": "00:19",
+          "delay": 63,
           "cancelled": false
         },
         {
@@ -129,8 +48,8 @@
           "board": "DEP",
           "direction": "Warszawa Wschodnia",
           "planned": "23:19",
-          "expected": "00:20",
-          "delay": 61,
+          "expected": "00:22",
+          "delay": 63,
           "cancelled": false
         },
         {
@@ -138,8 +57,8 @@
           "board": "DEP",
           "direction": "Przemysl Glowny",
           "planned": "23:19",
-          "expected": "00:20",
-          "delay": 61,
+          "expected": "00:22",
+          "delay": 63,
           "cancelled": false
         },
         {
@@ -147,8 +66,8 @@
           "board": "DEP",
           "direction": "Warszawa Wschodnia",
           "planned": "23:19",
-          "expected": "00:20",
-          "delay": 61,
+          "expected": "00:22",
+          "delay": 63,
           "cancelled": false
         },
         {
@@ -156,31 +75,23 @@
           "board": "DEP",
           "direction": "Przemysl Glowny",
           "planned": "23:19",
-          "expected": "00:20",
-          "delay": 61,
+          "expected": "00:22",
+          "delay": 63,
           "cancelled": false
         }
       ],
-      "records": 101,
+      "records": 74,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
-      "status": "OK",
-      "alerts": [
-        {
-          "train": "EC 107",
-          "board": "ARR",
-          "direction": "Warszawa Wschodnia",
-          "planned": "22:30",
-          "expected": "23:31",
-          "delay": 61,
-          "cancelled": false
-        }
-      ],
-      "records": 84,
-      "errors": []
+      "status": "PARTIAL",
+      "alerts": [],
+      "records": 29,
+      "errors": [
+        "{'meth': 'StationBoard', 'err': 'FAIL', 'errTxt': 'HCI Service: request failed', 'errTxtOut': 'Während der Suche ist ein interner Fehler aufgetreten'}"
+      ]
     },
     {
       "name": "Wien Meidling",
@@ -188,57 +99,12 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 107",
-          "board": "ARR",
-          "direction": "Warszawa Wschodnia",
-          "planned": "22:06",
-          "expected": "23:19",
-          "delay": 73,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 569",
-          "board": "ARR",
-          "direction": "Feldkirch Bahnhof",
-          "planned": "22:25",
-          "expected": "23:03",
-          "delay": 38,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 169",
-          "board": "ARR",
-          "direction": "Zürich HB",
-          "planned": "22:25",
-          "expected": "23:03",
-          "delay": 38,
-          "cancelled": false
-        },
-        {
-          "train": "ICE 1219",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "22:40",
-          "expected": "23:24",
-          "delay": 44,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 530",
-          "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "23:00",
-          "expected": "23:15",
-          "delay": 15,
-          "cancelled": false
-        },
-        {
           "train": "EN 40406",
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "23:09",
-          "expected": "00:13",
-          "delay": 64,
+          "expected": "00:15",
+          "delay": 66,
           "cancelled": false
         },
         {
@@ -246,8 +112,8 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "23:09",
-          "expected": "00:13",
-          "delay": 64,
+          "expected": "00:15",
+          "delay": 66,
           "cancelled": false
         },
         {
@@ -255,8 +121,8 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "23:09",
-          "expected": "00:13",
-          "delay": 64,
+          "expected": "00:15",
+          "delay": 66,
           "cancelled": false
         },
         {
@@ -264,53 +130,8 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "23:09",
-          "expected": "00:13",
-          "delay": 64,
-          "cancelled": false
-        },
-        {
-          "train": "EC 107",
-          "board": "DEP",
-          "direction": "Wien Westbahnhof",
-          "planned": "22:08",
-          "expected": "23:20",
-          "delay": 72,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 569",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "22:27",
-          "expected": "23:04",
-          "delay": 37,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 169",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "22:27",
-          "expected": "23:04",
-          "delay": 37,
-          "cancelled": false
-        },
-        {
-          "train": "ICE 1219",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "22:42",
-          "expected": "23:25",
-          "delay": 43,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 530",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "23:02",
-          "expected": "23:16",
-          "delay": 14,
+          "expected": "00:15",
+          "delay": 66,
           "cancelled": false
         },
         {
@@ -318,8 +139,8 @@
           "board": "DEP",
           "direction": "Warszawa Wschodnia",
           "planned": "23:11",
-          "expected": "00:14",
-          "delay": 63,
+          "expected": "00:16",
+          "delay": 65,
           "cancelled": false
         },
         {
@@ -327,8 +148,8 @@
           "board": "DEP",
           "direction": "Przemysl Glowny",
           "planned": "23:11",
-          "expected": "00:14",
-          "delay": 63,
+          "expected": "00:16",
+          "delay": 65,
           "cancelled": false
         },
         {
@@ -336,8 +157,8 @@
           "board": "DEP",
           "direction": "Warszawa Wschodnia",
           "planned": "23:11",
-          "expected": "00:14",
-          "delay": 63,
+          "expected": "00:16",
+          "delay": 65,
           "cancelled": false
         },
         {
@@ -345,12 +166,12 @@
           "board": "DEP",
           "direction": "Przemysl Glowny",
           "planned": "23:11",
-          "expected": "00:14",
-          "delay": 63,
+          "expected": "00:16",
+          "delay": 65,
           "cancelled": false
         }
       ],
-      "records": 132,
+      "records": 105,
       "errors": []
     },
     {
@@ -368,18 +189,8 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "RJX 569",
-          "board": "ARR",
-          "direction": "Feldkirch Bahnhof",
-          "planned": "22:57",
-          "expected": "23:22",
-          "delay": 25,
-          "cancelled": false
-        }
-      ],
-      "records": 27,
+      "alerts": [],
+      "records": 23,
       "errors": []
     }
   ]

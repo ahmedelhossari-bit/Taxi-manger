@@ -1,96 +1,50 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-13T20:20:15.093849+00:00",
+  "updated": "2026-12-13T21:29:52.601763+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 77,
-      "alertCause": "accident",
-      "reasonId": 12,
-      "reasonName": "Verkehrsunfall",
-      "name": "I20261213-0028",
-      "parentName": "I20261213-0028",
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261213-0031",
+      "parentName": "I20261213-0031",
       "priority": "1",
       "owner": "WL",
-      "title": "61A: Verkehrsunfall",
-      "description": "Linie 61A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-      "descriptionHTML": "<p>Linie 61A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+      "title": "U1: Betriebsstörung",
+      "description": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+      "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
       "languages": [
         {
           "de": {
-            "title": "61A: Verkehrsunfall",
-            "descriptionPlain": "Linie 61A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
-            "descriptionHtml": "<p>Linie 61A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
+            "title": "U1: Betriebsstörung",
+            "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+            "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-13T20:53:00.000+0100",
-        "end": "2026-12-13T21:20:00.000+0100",
-        "resume": "2026-12-13T20:53:00.000+0100",
-        "created": "2026-12-13T20:53:00.000+0100",
-        "lastUpdate": "2026-12-13T21:20:00.000+0100"
+        "start": "2026-12-13T22:04:00.000+0100",
+        "end": "2026-12-13T22:30:00.000+0100",
+        "resume": "2026-12-13T22:04:00.000+0100",
+        "created": "2026-12-13T22:04:00.000+0100",
+        "lastUpdate": "2026-12-13T22:05:00.000+0100"
       },
-      "status": "resolved",
-      "attributes": {
-        "relatedLineTypes": {
-          "61A": "ptBusCity"
-        }
-      },
-      "relatedLines": [
-        "61A"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 461,
-          "lineName": "61A",
-          "vehicleType": "ptBusCity"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 77,
-      "alertCause": "accident",
-      "reasonId": 13,
-      "reasonName": "Fremder Verkehrsunfall",
-      "name": "I20261213-0029-F01",
-      "parentName": "I20261213-0029",
-      "priority": "1",
-      "owner": "WL",
-      "title": "60: Fremder Verkehrsunfall",
-      "description": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "60: Fremder Verkehrsunfall",
-            "descriptionPlain": "Linie 60: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 60: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-13T20:55:00.000+0100",
-        "end": "2026-12-13T22:15:00.000+0100",
-        "created": "2026-12-13T21:01:00.000+0100",
-        "lastUpdate": "2026-12-13T21:16:00.000+0100"
-      },
-      "location": "Speisinger Straße 108",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "60": "ptTram"
+          "U1": "ptMetro"
         }
       },
       "relatedLines": [
-        "60"
+        "U1"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 160,
-          "lineName": "60",
-          "vehicleType": "ptTram"
+          "lineId": 301,
+          "lineName": "U1",
+          "vehicleType": "ptMetro"
         }
       ]
     },
@@ -192,8 +146,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2179-127",
-      "parentName": "R2179-127",
+      "name": "R2176-127",
+      "parentName": "R2176-127",
       "priority": "1",
       "owner": "WL",
       "title": "Fahrtbehinderung\nGleisschaden",
@@ -206,30 +160,7 @@
         "27"
       ],
       "relatedStops": [
-        2179
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2178-127",
-      "parentName": "R2178-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nGleisschaden",
-      "description": "Fahrtbehinderung\nGleisschaden",
-      "time": {
-        "start": "2026-12-13T11:22:58.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2178
+        2176
       ]
     },
     {
@@ -261,8 +192,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2176-127",
-      "parentName": "R2176-127",
+      "name": "R2178-127",
+      "parentName": "R2178-127",
       "priority": "1",
       "owner": "WL",
       "title": "Fahrtbehinderung\nGleisschaden",
@@ -275,7 +206,30 @@
         "27"
       ],
       "relatedStops": [
-        2176
+        2178
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2179-127",
+      "parentName": "R2179-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-13T11:22:58.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        2179
       ]
     },
     {
@@ -307,29 +261,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2176-126",
-      "parentName": "R2176-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nGleisschaden",
-      "description": "Fahrtbehinderung\nGleisschaden",
-      "time": {
-        "start": "2026-12-13T11:22:58.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2176
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2177-126",
       "parentName": "R2177-126",
       "priority": "1",
@@ -345,6 +276,29 @@
       ],
       "relatedStops": [
         2177
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2176-126",
+      "parentName": "R2176-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-13T11:22:58.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2176
       ]
     },
     {
@@ -391,6 +345,98 @@
       ],
       "relatedStops": [
         2179
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2376-126",
+      "parentName": "R2376-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:30:57.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2376
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2736-126",
+      "parentName": "R2736-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:30:57.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2736
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2737-126",
+      "parentName": "R2737-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:30:57.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2737
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R885-126",
+      "parentName": "R885-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:30:57.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        885
       ]
     },
     {
@@ -491,75 +537,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2376-126",
-      "parentName": "R2376-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:30:57.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2376
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2736-126",
-      "parentName": "R2736-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:30:57.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2736
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2737-126",
-      "parentName": "R2737-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:30:57.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2737
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2345-126",
       "parentName": "R2345-126",
       "priority": "1",
@@ -575,52 +552,6 @@
       ],
       "relatedStops": [
         2345
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R885-126",
-      "parentName": "R885-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:30:57.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        885
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3186-126",
-      "parentName": "R3186-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:30:58.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        3186
       ]
     },
     {
@@ -698,6 +629,29 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R3186-126",
+      "parentName": "R3186-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:30:58.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        3186
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R3187-126",
       "parentName": "R3187-126",
       "priority": "1",
@@ -713,75 +667,6 @@
       ],
       "relatedStops": [
         3187
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3115-126",
-      "parentName": "R3115-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:30:59.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        3115
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3069-126",
-      "parentName": "R3069-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:30:59.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        3069
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2173-126",
-      "parentName": "R2173-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:30:59.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2173
       ]
     },
     {
@@ -813,21 +698,67 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2182-127",
-      "parentName": "R2182-127",
+      "name": "R2173-126",
+      "parentName": "R2173-126",
       "priority": "1",
       "owner": "WL",
-      "title": "Gleisschaden\nBetrieb ab Nordbrücke",
-      "description": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
       "time": {
-        "start": "2026-12-13T11:38:59.000+0100",
+        "start": "2026-12-13T11:30:59.000+0100",
         "end": "2026-12-13T23:59:59.000+0100"
       },
       "relatedLines": [
-        "27"
+        "26"
       ],
       "relatedStops": [
-        2182
+        2173
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3069-126",
+      "parentName": "R3069-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:30:59.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        3069
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3115-126",
+      "parentName": "R3115-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "description": "Gleisschaden\nBetrieb nur bis Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:30:59.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        3115
       ]
     },
     {
@@ -859,8 +790,8 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2185-127",
-      "parentName": "R2185-127",
+      "name": "R2182-127",
+      "parentName": "R2182-127",
       "priority": "1",
       "owner": "WL",
       "title": "Gleisschaden\nBetrieb ab Nordbrücke",
@@ -873,30 +804,7 @@
         "27"
       ],
       "relatedStops": [
-        2185
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2184-127",
-      "parentName": "R2184-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb ab Nordbrücke",
-      "description": "Gleisschaden\nBetrieb ab Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:38:59.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2184
+        2182
       ]
     },
     {
@@ -928,6 +836,52 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R2184-127",
+      "parentName": "R2184-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "description": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:38:59.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        2184
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2185-127",
+      "parentName": "R2185-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "description": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:38:59.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        2185
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R3473-127",
       "parentName": "R3473-127",
       "priority": "1",
@@ -943,6 +897,52 @@
       ],
       "relatedStops": [
         3473
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2184-126",
+      "parentName": "R2184-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "description": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:59:31.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2184
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2182-126",
+      "parentName": "R2182-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "description": "Gleisschaden\nBetrieb ab Nordbrücke",
+      "time": {
+        "start": "2026-12-13T11:59:31.000+0100",
+        "end": "2026-12-13T23:59:59.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        2182
       ]
     },
     {
@@ -997,29 +997,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2184-126",
-      "parentName": "R2184-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb ab Nordbrücke",
-      "description": "Gleisschaden\nBetrieb ab Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:59:31.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2184
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R2183-126",
       "parentName": "R2183-126",
       "priority": "1",
@@ -1035,29 +1012,6 @@
       ],
       "relatedStops": [
         2183
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2182-126",
-      "parentName": "R2182-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBetrieb ab Nordbrücke",
-      "description": "Gleisschaden\nBetrieb ab Nordbrücke",
-      "time": {
-        "start": "2026-12-13T11:59:31.000+0100",
-        "end": "2026-12-13T23:59:59.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        2182
       ]
     },
     {
@@ -1121,374 +1075,6 @@
       },
       "relatedStops": [
         17
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1625-160",
-      "parentName": "R1625-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T20:43:21.000+0100",
-        "end": "2026-12-13T21:42:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1625
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1620-160",
-      "parentName": "R1620-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T20:43:21.000+0100",
-        "end": "2026-12-13T22:14:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1620
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1606-160",
-      "parentName": "R1606-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T20:43:21.000+0100",
-        "end": "2026-12-13T22:14:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1606
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1617-160",
-      "parentName": "R1617-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T20:43:21.000+0100",
-        "end": "2026-12-13T22:14:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1617
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1618-160",
-      "parentName": "R1618-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T20:43:21.000+0100",
-        "end": "2026-12-13T22:14:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1618
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1619-160",
-      "parentName": "R1619-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T20:43:21.000+0100",
-        "end": "2026-12-13T22:14:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1619
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R574-160",
-      "parentName": "R574-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:23.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        574
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1636-160",
-      "parentName": "R1636-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:24.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1636
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1634-160",
-      "parentName": "R1634-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:24.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1634
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1633-160",
-      "parentName": "R1633-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:24.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1633
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1635-160",
-      "parentName": "R1635-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:24.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1635
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1632-160",
-      "parentName": "R1632-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:24.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1632
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1637-160",
-      "parentName": "R1637-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:24.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1637
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1638-160",
-      "parentName": "R1638-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:24.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1638
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1639-160",
-      "parentName": "R1639-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:04:24.000+0100",
-        "end": "2026-12-13T22:03:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1639
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1616-160",
-      "parentName": "R1616-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
-      "time": {
-        "start": "2026-12-13T21:15:25.000+0100",
-        "end": "2026-12-13T22:14:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1616
       ]
     },
     {

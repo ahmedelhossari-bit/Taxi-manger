@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-14T04:47:54.559319+00:00",
+  "updated": "2026-12-14T06:57:10.225321+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,78 +8,79 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 1 (Zug-Nr. 22307)",
+          "train": "REX 8 (Zug-Nr. 2505)",
           "board": "ARR",
-          "direction": "Breclav",
-          "planned": "05:56",
-          "expected": "06:10",
-          "delay": 14,
+          "direction": "Bratislava hl.st.",
+          "planned": "07:46",
+          "expected": "08:25",
+          "delay": 39,
           "cancelled": false
         },
         {
-          "train": "ICE 461",
+          "train": "IC 544",
           "board": "ARR",
-          "direction": "Stuttgart Hbf",
-          "planned": "06:03",
-          "expected": "06:28",
-          "delay": 25,
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "07:48",
+          "expected": "08:00",
+          "delay": 12,
           "cancelled": false
         },
         {
-          "train": "S 60 (Zug-Nr. 26014)",
+          "train": "REX 62 (Zug-Nr. 9404)",
           "board": "ARR",
-          "direction": "Bruck/Leitha Bahnhof",
-          "planned": "06:09",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Hegyeshalom",
+          "planned": "07:52",
+          "expected": "08:03",
+          "delay": 11,
+          "cancelled": false
         },
         {
-          "train": "REX 1 (Zug-Nr. 22204)",
-          "board": "ARR",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "06:19",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "REX 1 (Zug-Nr. 22307)",
+          "train": "REX 8 (Zug-Nr. 2508)",
           "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "05:59",
-          "expected": "06:12",
-          "delay": 13,
+          "direction": "Bratislava hl.st.",
+          "planned": "08:14",
+          "expected": "08:29",
+          "delay": 15,
           "cancelled": false
-        },
-        {
-          "train": "ICE 461",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "06:13",
-          "expected": "06:31",
-          "delay": 18,
-          "cancelled": false
-        },
-        {
-          "train": "REX 64 (Zug-Nr. 2611)",
-          "board": "DEP",
-          "direction": "Eisenstadt",
-          "planned": "06:18",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
         }
       ],
-      "records": 94,
+      "records": 87,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 75,
+      "alerts": [
+        {
+          "train": "WB 901",
+          "board": "ARR",
+          "direction": "Attnang-Puchheim Bahnhof",
+          "planned": "07:22",
+          "expected": "07:57",
+          "delay": 35,
+          "cancelled": false
+        },
+        {
+          "train": "S 50 (Zug-Nr. 20015)",
+          "board": "ARR",
+          "direction": "Eichgraben NÖ-Altlengbach Bahnhst",
+          "planned": "08:03",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "WB 904",
+          "board": "DEP",
+          "direction": "Saalfelden",
+          "planned": "07:38",
+          "expected": "08:04",
+          "delay": 26,
+          "cancelled": false
+        }
+      ],
+      "records": 89,
       "errors": []
     },
     {
@@ -88,70 +89,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "S 1 (Zug-Nr. 28700)",
+          "train": "CJX 9 (Zug-Nr. 22906)",
           "board": "ARR",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "05:52",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "ICE 461",
-          "board": "ARR",
-          "direction": "Stuttgart Hbf",
-          "planned": "05:56",
-          "expected": "06:24",
-          "delay": 28,
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "07:29",
+          "expected": "07:59",
+          "delay": 30,
           "cancelled": false
         },
         {
-          "train": "REX 1 (Zug-Nr. 22307)",
+          "train": "CJX 9 (Zug-Nr. 22915)",
           "board": "ARR",
-          "direction": "Breclav",
-          "planned": "06:04",
-          "expected": "06:15",
-          "delay": 11,
-          "cancelled": false
-        },
-        {
-          "train": "REX 1 (Zug-Nr. 22204)",
-          "board": "ARR",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "06:12",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "ICE 461",
-          "board": "DEP",
-          "direction": "Flughafen Wien",
-          "planned": "05:58",
-          "expected": "06:25",
-          "delay": 27,
-          "cancelled": false
-        },
-        {
-          "train": "REX 1 (Zug-Nr. 22307)",
-          "board": "DEP",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "06:07",
-          "expected": "06:17",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
-          "train": "REX 1 (Zug-Nr. 22204)",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "06:14",
+          "direction": "Wien Hbf (Bahnsteige 1-2)",
+          "planned": "08:00",
           "expected": null,
           "delay": null,
           "cancelled": true
         }
       ],
-      "records": 119,
+      "records": 132,
       "errors": []
     },
     {
@@ -171,25 +127,16 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "ICE 461",
+          "train": "RJX 769",
           "board": "ARR",
-          "direction": "Stuttgart Hbf",
-          "planned": "06:27",
-          "expected": "06:44",
-          "delay": 17,
-          "cancelled": false
-        },
-        {
-          "train": "ICE 1242",
-          "board": "DEP",
-          "direction": "Wien Hbf",
-          "planned": "06:34",
-          "expected": "06:49",
-          "delay": 15,
+          "direction": "Salzburg Hbf",
+          "planned": "07:57",
+          "expected": "08:07",
+          "delay": 10,
           "cancelled": false
         }
       ],
-      "records": 31,
+      "records": 33,
       "errors": []
     }
   ]

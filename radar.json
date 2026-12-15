@@ -1,7 +1,52 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-15T03:13:58.502742+00:00",
+  "updated": "2026-12-15T05:02:31.328686+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261215-0003",
+      "parentName": "I20261215-0003",
+      "priority": "1",
+      "owner": "WL",
+      "title": "35A: Rettungseinsatz",
+      "description": "Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+      "descriptionHTML": "<p>Linie 35A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "35A: Rettungseinsatz",
+            "descriptionPlain": "Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+            "descriptionHtml": "<p>Linie 35A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-15T05:40:00.000+0100",
+        "resume": "2026-12-15T05:40:00.000+0100",
+        "created": "2026-12-15T05:41:00.000+0100",
+        "lastUpdate": "2026-12-15T05:41:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "35A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "35A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 435,
+          "lineName": "35A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 3,
       "alertCauseId": 255,
@@ -46,98 +91,6 @@
       ],
       "relatedStops": [
         3886
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R407-506",
-      "parentName": "R407-506",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Bauarbeiten\nBusse halten Quellenstraße 189",
-      "description": "Bauarbeiten\nBusse halten Quellenstraße 189",
-      "time": {
-        "start": "2026-12-15T00:54:25.000+0100",
-        "end": "2026-12-15T05:04:00.000+0100"
-      },
-      "relatedLines": [
-        "N6"
-      ],
-      "relatedStops": [
-        407
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R402-506",
-      "parentName": "R402-506",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
-      "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
-      "time": {
-        "start": "2026-12-15T00:55:25.000+0100",
-        "end": "2026-12-15T05:05:00.000+0100"
-      },
-      "relatedLines": [
-        "N6"
-      ],
-      "relatedStops": [
-        402
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2013-571",
-      "parentName": "R2013-571",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBusse halten auf der Hauptfahrbahn",
-      "description": "Gleisschaden\nBusse halten auf der Hauptfahrbahn",
-      "time": {
-        "start": "2026-12-15T01:11:29.000+0100",
-        "end": "2026-12-15T04:30:00.000+0100"
-      },
-      "relatedLines": [
-        "N71"
-      ],
-      "relatedStops": [
-        2013
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2046-571",
-      "parentName": "R2046-571",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Gleisschaden\nBusse halten auf der Hauptfahrbahn",
-      "description": "Gleisschaden\nBusse halten auf der Hauptfahrbahn",
-      "time": {
-        "start": "2026-12-15T01:11:59.000+0100",
-        "end": "2026-12-15T04:30:00.000+0100"
-      },
-      "relatedLines": [
-        "N71"
-      ],
-      "relatedStops": [
-        2046
       ]
     },
     {

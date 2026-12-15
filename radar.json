@@ -1,50 +1,282 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-15T05:02:31.328686+00:00",
+  "updated": "2026-12-15T06:43:33.782235+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 60,
+      "alertCause": "heavy traffic",
+      "reasonId": 46,
+      "reasonName": "Verkehrsüberlastung",
+      "name": "I20261215-0005",
+      "parentName": "I20261215-0005",
+      "priority": "1",
+      "owner": "WL",
+      "title": "94A: Verkehrsüberlastung",
+      "description": "Linie 94A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+      "descriptionHTML": "<p>Linie 94A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "94A: Verkehrsüberlastung",
+            "descriptionPlain": "Linie 94A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+            "descriptionHtml": "<p>Linie 94A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-15T07:13:00.000+0100",
+        "resume": "2026-12-15T07:13:00.000+0100",
+        "created": "2026-12-15T07:13:00.000+0100",
+        "lastUpdate": "2026-12-15T07:13:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "94A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "94A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 494,
+          "lineName": "94A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261215-0006",
+      "parentName": "I20261215-0006",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U2: Verspätungen",
+      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U2: Verspätungen",
+            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-15T07:15:00.000+0100",
+        "resume": "2026-12-15T07:15:00.000+0100",
+        "created": "2026-12-15T07:16:00.000+0100",
+        "lastUpdate": "2026-12-15T07:16:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U2": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U2"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 302,
+          "lineName": "U2",
+          "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261215-0007",
+      "parentName": "I20261215-0007",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U4: Verspätungen",
+      "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U4: Verspätungen",
+            "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-15T07:17:00.000+0100",
+        "resume": "2026-12-15T07:17:00.000+0100",
+        "created": "2026-12-15T07:17:00.000+0100",
+        "lastUpdate": "2026-12-15T07:17:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U4": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U4"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 60,
+      "alertCause": "heavy traffic",
+      "reasonId": 46,
+      "reasonName": "Verkehrsüberlastung",
+      "name": "I20261215-0008",
+      "parentName": "I20261215-0008",
+      "priority": "1",
+      "owner": "WL",
+      "title": "63A: Verkehrsüberlastung",
+      "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+      "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "63A: Verkehrsüberlastung",
+            "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+            "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-15T07:29:00.000+0100",
+        "resume": "2026-12-15T07:29:00.000+0100",
+        "created": "2026-12-15T07:29:00.000+0100",
+        "lastUpdate": "2026-12-15T07:29:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "63A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "63A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 463,
+          "lineName": "63A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 2,
       "alertCauseId": 14,
       "alertCause": "emergency medical services",
       "reasonId": 9,
       "reasonName": "Rettungseinsatz",
-      "name": "I20261215-0003",
-      "parentName": "I20261215-0003",
+      "name": "I20261215-0009-F01",
+      "parentName": "I20261215-0009",
       "priority": "1",
       "owner": "WL",
-      "title": "35A: Rettungseinsatz",
-      "description": "Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-      "descriptionHTML": "<p>Linie 35A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+      "title": "U3: Rettungseinsatz",
+      "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "35A: Rettungseinsatz",
-            "descriptionPlain": "Linie 35A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
-            "descriptionHtml": "<p>Linie 35A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>"
+            "title": "U3: Rettungseinsatz",
+            "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-15T05:40:00.000+0100",
-        "resume": "2026-12-15T05:40:00.000+0100",
-        "created": "2026-12-15T05:41:00.000+0100",
-        "lastUpdate": "2026-12-15T05:41:00.000+0100"
+        "start": "2026-12-15T07:36:00.000+0100",
+        "resume": "2026-12-15T07:37:00.000+0100",
+        "created": "2026-12-15T07:37:00.000+0100",
+        "lastUpdate": "2026-12-15T07:37:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "35A": "ptBusCity"
+          "U3": "ptMetro"
         }
       },
       "relatedLines": [
-        "35A"
+        "U3"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 435,
-          "lineName": "35A",
-          "vehicleType": "ptBusCity"
+          "lineId": 303,
+          "lineName": "U3",
+          "vehicleType": "ptMetro"
         }
+      ],
+      "relatedStops": [
+        4927
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261215-0009",
+      "parentName": "I20261215-0009",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U3: Rettungseinsatz",
+      "description": "Linie U3: Fahrtbehinderung in Richtung Ottakring. Voraussichtliche Dauer: 08:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Schweglerstraße.",
+      "descriptionHTML": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Ottakring.<br></p><p>Voraussichtliche Dauer: 08:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Schweglerstraße.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U3: Rettungseinsatz",
+            "descriptionPlain": "Linie U3: Fahrtbehinderung in Richtung Ottakring. Voraussichtliche Dauer: 08:00 Uhr. Grund: Rettungseinsatz im Haltestellenbereich Schweglerstraße.",
+            "descriptionHtml": "<p><strong>Linie U3:</strong><br>Fahrtbehinderung in Richtung Ottakring.<br></p><p>Voraussichtliche Dauer: 08:00 Uhr.</p><p>Grund: Rettungseinsatz im Haltestellenbereich Schweglerstraße.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-15T07:36:00.000+0100",
+        "end": "2026-12-15T07:37:00.000+0100",
+        "resume": "2026-12-15T07:37:00.000+0100",
+        "created": "2026-12-15T07:37:00.000+0100",
+        "lastUpdate": "2026-12-15T07:37:00.000+0100"
+      },
+      "status": "resolved",
+      "attributes": {
+        "relatedLineTypes": {
+          "U3": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U3"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 303,
+          "lineName": "U3",
+          "vehicleType": "ptMetro"
+        }
+      ],
+      "relatedStops": [
+        4927
       ]
     },
     {

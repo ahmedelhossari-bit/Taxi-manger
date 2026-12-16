@@ -1,6 +1,6 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-16T04:22:03.770921+00:00",
+  "updated": "2026-12-16T05:09:30.347201+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
@@ -8,44 +8,86 @@
       "alertCause": "defective vehicle",
       "reasonId": 20,
       "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261216-0001",
+      "name": "I20261216-0001-F01",
       "parentName": "I20261216-0001",
       "priority": "1",
       "owner": "WL",
-      "title": "26, 27: Schadhaftes Fahrzeug",
-      "description": "Linie 26: Betrieb nur zwischen Strebersdorf und Josef-Baumann-Gasse. Weiterfahrt bis Kagran U. Linie 27: Betrieb nur zwischen Strebersdorf und Josef-Baumann-Gasse. Weiterfahrt bis Kagran U. Ersatz: Linien U1, U2, 22A, 24A, 85A, 87A, 95A und 95B. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Spargelfeldstraße.",
-      "descriptionHTML": "<p><strong>Linie 26:</strong><br>Betrieb nur zwischen Strebersdorf und Josef-Baumann-Gasse.<br>Weiterfahrt bis Kagran U.<br>Linie 27:<br>Betrieb nur zwischen Strebersdorf und Josef-Baumann-Gasse.<br>Weiterfahrt bis Kagran U.</p><p>Ersatz: Linien U1, U2, 22A, 24A, 85A, 87A, 95A und 95B.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Spargelfeldstraße.</p>",
+      "title": "26: Schadhaftes Fahrzeug",
+      "description": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "26, 27: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie 26: Betrieb nur zwischen Strebersdorf und Josef-Baumann-Gasse. Weiterfahrt bis Kagran U. Linie 27: Betrieb nur zwischen Strebersdorf und Josef-Baumann-Gasse. Weiterfahrt bis Kagran U. Ersatz: Linien U1, U2, 22A, 24A, 85A, 87A, 95A und 95B. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Spargelfeldstraße.",
-            "descriptionHtml": "<p><strong>Linie 26:</strong><br>Betrieb nur zwischen Strebersdorf und Josef-Baumann-Gasse.<br>Weiterfahrt bis Kagran U.<br>Linie 27:<br>Betrieb nur zwischen Strebersdorf und Josef-Baumann-Gasse.<br>Weiterfahrt bis Kagran U.</p><p>Ersatz: Linien U1, U2, 22A, 24A, 85A, 87A, 95A und 95B.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Spargelfeldstraße.</p>"
+            "title": "26: Schadhaftes Fahrzeug",
+            "descriptionPlain": "Linie 26: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 26: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
         "start": "2026-12-16T05:18:00.000+0100",
-        "created": "2026-12-16T05:20:00.000+0100",
-        "lastUpdate": "2026-12-16T05:20:00.000+0100"
+        "resume": "2026-12-16T05:23:00.000+0100",
+        "created": "2026-12-16T05:23:00.000+0100",
+        "lastUpdate": "2026-12-16T05:23:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "26": "ptTram",
-          "27": "ptTram"
+          "26": "ptTram"
         }
       },
       "relatedLines": [
-        "26",
-        "27"
+        "26"
       ],
       "relatedLinesDetails": [
         {
           "lineId": 126,
           "lineName": "26",
           "vehicleType": "ptTram"
-        },
+        }
+      ],
+      "relatedStops": [
+        3184
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261216-0001-F02",
+      "parentName": "I20261216-0001",
+      "priority": "1",
+      "owner": "WL",
+      "title": "27: Schadhaftes Fahrzeug",
+      "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "27: Schadhaftes Fahrzeug",
+            "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-16T05:18:00.000+0100",
+        "resume": "2026-12-16T05:23:00.000+0100",
+        "created": "2026-12-16T05:23:00.000+0100",
+        "lastUpdate": "2026-12-16T05:23:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "27": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedLinesDetails": [
         {
           "lineId": 127,
           "lineName": "27",
@@ -54,6 +96,54 @@
       ],
       "relatedStops": [
         3184
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261216-0002-F01",
+      "parentName": "I20261216-0002",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U3: Schadhaftes Fahrzeug",
+      "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U3: Schadhaftes Fahrzeug",
+            "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-16T05:42:00.000+0100",
+        "resume": "2026-12-16T05:52:00.000+0100",
+        "created": "2026-12-16T05:52:00.000+0100",
+        "lastUpdate": "2026-12-16T05:52:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U3": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U3"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 303,
+          "lineName": "U3",
+          "vehicleType": "ptMetro"
+        }
+      ],
+      "relatedStops": [
+        4926
       ]
     },
     {
@@ -154,6 +244,29 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R3069-127",
+      "parentName": "R3069-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nSchadhafter Zug",
+      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "time": {
+        "start": "2026-12-16T05:18:50.000+0100",
+        "end": "2026-12-16T06:18:00.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        3069
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R3069-126",
       "parentName": "R3069-126",
       "priority": "1",
@@ -246,144 +359,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R3069-127",
-      "parentName": "R3069-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-16T05:18:50.000+0100",
-        "end": "2026-12-16T06:18:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        3069
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3187-126",
-      "parentName": "R3187-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-16T05:18:51.000+0100",
-        "end": "2026-12-16T06:18:00.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        3187
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3184-126",
-      "parentName": "R3184-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-16T05:18:51.000+0100",
-        "end": "2026-12-16T06:18:00.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        3184
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3185-127",
-      "parentName": "R3185-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-16T05:18:51.000+0100",
-        "end": "2026-12-16T06:18:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        3185
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3184-127",
-      "parentName": "R3184-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-16T05:18:51.000+0100",
-        "end": "2026-12-16T06:18:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        3184
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3185-126",
-      "parentName": "R3185-126",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
-      "time": {
-        "start": "2026-12-16T05:18:51.000+0100",
-        "end": "2026-12-16T06:18:00.000+0100"
-      },
-      "relatedLines": [
-        "26"
-      ],
-      "relatedStops": [
-        3185
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R3186-127",
       "parentName": "R3186-127",
       "priority": "1",
@@ -445,6 +420,361 @@
       ],
       "relatedStops": [
         3187
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3187-126",
+      "parentName": "R3187-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nSchadhafter Zug",
+      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "time": {
+        "start": "2026-12-16T05:18:51.000+0100",
+        "end": "2026-12-16T06:18:00.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        3187
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3184-127",
+      "parentName": "R3184-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nSchadhafter Zug",
+      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "time": {
+        "start": "2026-12-16T05:18:51.000+0100",
+        "end": "2026-12-16T06:18:00.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        3184
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3184-126",
+      "parentName": "R3184-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nSchadhafter Zug",
+      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "time": {
+        "start": "2026-12-16T05:18:51.000+0100",
+        "end": "2026-12-16T06:18:00.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        3184
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3185-127",
+      "parentName": "R3185-127",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nSchadhafter Zug",
+      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "time": {
+        "start": "2026-12-16T05:18:51.000+0100",
+        "end": "2026-12-16T06:18:00.000+0100"
+      },
+      "relatedLines": [
+        "27"
+      ],
+      "relatedStops": [
+        3185
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3185-126",
+      "parentName": "R3185-126",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nSchadhafter Zug",
+      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "time": {
+        "start": "2026-12-16T05:18:51.000+0100",
+        "end": "2026-12-16T06:18:00.000+0100"
+      },
+      "relatedLines": [
+        "26"
+      ],
+      "relatedStops": [
+        3185
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R885-0",
+      "parentName": "R885-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:19.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        885
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2736-0",
+      "parentName": "R2736-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:20.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        2736
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2376-0",
+      "parentName": "R2376-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:20.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        2376
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2737-0",
+      "parentName": "R2737-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:20.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        2737
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3185-0",
+      "parentName": "R3185-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:21.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        3185
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3186-0",
+      "parentName": "R3186-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:21.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        3186
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3009-0",
+      "parentName": "R3009-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:21.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        3009
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3115-0",
+      "parentName": "R3115-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:21.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        3115
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3069-0",
+      "parentName": "R3069-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:21.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        3069
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3187-0",
+      "parentName": "R3187-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:21.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        3187
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3183-0",
+      "parentName": "R3183-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:21.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        3183
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3184-0",
+      "parentName": "R3184-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "description": "Schadhafter Zug\nBetrieb ab Josef-Baumann-Gasse",
+      "time": {
+        "start": "2026-12-16T05:22:21.000+0100",
+        "end": "2026-12-16T06:22:00.000+0100"
+      },
+      "relatedStops": [
+        3184
       ]
     },
     {

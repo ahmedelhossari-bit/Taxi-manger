@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-16T15:33:14.827548+00:00",
+  "updated": "2026-12-16T16:15:27.122045+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,52 +8,60 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 149",
+          "train": "IC 649",
           "board": "ARR",
-          "direction": "Wien Westbahnhof",
-          "planned": "16:28",
-          "expected": "16:55",
-          "delay": 27,
+          "direction": "Salzburg Hbf",
+          "planned": "17:03",
+          "expected": "17:16",
+          "delay": 13,
           "cancelled": false
         },
         {
-          "train": "ICE 1215",
+          "train": "RJX 867",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "17:32",
+          "expected": "18:46",
+          "delay": 74,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 67",
           "board": "ARR",
           "direction": "München Hbf",
-          "planned": "16:48",
-          "expected": "17:00",
-          "delay": 12,
+          "planned": "17:32",
+          "expected": "18:09",
+          "delay": 37,
           "cancelled": false
         },
         {
-          "train": "EC 149",
+          "train": "RJX 67",
           "board": "DEP",
-          "direction": "Nyiregyhaza",
-          "planned": "16:42",
-          "expected": "16:57",
-          "delay": 15,
+          "direction": "Miskolc-Tiszai",
+          "planned": "17:40",
+          "expected": "18:12",
+          "delay": 32,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 867",
+          "board": "DEP",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "17:42",
+          "expected": "18:49",
+          "delay": 67,
           "cancelled": false
         }
       ],
-      "records": 95,
+      "records": 92,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "EC 149",
-          "board": "DEP",
-          "direction": "Nyiregyhaza",
-          "planned": "16:00",
-          "expected": "16:40",
-          "delay": 40,
-          "cancelled": false
-        }
-      ],
-      "records": 85,
+      "alerts": [],
+      "records": 89,
       "errors": []
     },
     {
@@ -62,43 +70,61 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 149",
+          "train": "BB",
           "board": "ARR",
-          "direction": "Wien Westbahnhof",
-          "planned": "16:21",
-          "expected": "16:51",
-          "delay": 30,
+          "direction": "Wien Oper (Kärntner Ring/Lokalbahn)",
+          "planned": "17:19",
+          "expected": "17:30",
+          "delay": 11,
           "cancelled": false
         },
         {
-          "train": "ICE 1215",
+          "train": "RJX 867",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "17:25",
+          "expected": "18:42",
+          "delay": 77,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 67",
           "board": "ARR",
           "direction": "München Hbf",
-          "planned": "16:40",
-          "expected": "16:55",
-          "delay": 15,
+          "planned": "17:25",
+          "expected": "18:05",
+          "delay": 40,
           "cancelled": false
         },
         {
-          "train": "EC 149",
+          "train": "BB",
           "board": "DEP",
-          "direction": "Nyiregyhaza",
-          "planned": "16:23",
-          "expected": "16:52",
-          "delay": 29,
+          "direction": "Wiener Neudorf",
+          "planned": "17:19",
+          "expected": "17:30",
+          "delay": 11,
           "cancelled": false
         },
         {
-          "train": "ICE 1215",
+          "train": "RJX 867",
           "board": "DEP",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "16:42",
-          "expected": "16:56",
-          "delay": 14,
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "17:27",
+          "expected": "18:43",
+          "delay": 76,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 67",
+          "board": "DEP",
+          "direction": "Miskolc-Tiszai",
+          "planned": "17:27",
+          "expected": "18:06",
+          "delay": 39,
           "cancelled": false
         }
       ],
-      "records": 126,
+      "records": 122,
       "errors": []
     },
     {
@@ -122,12 +148,12 @@
           "board": "ARR",
           "direction": "Bregenz Bahnhof",
           "planned": "17:57",
-          "expected": "18:58",
-          "delay": 61,
+          "expected": "19:02",
+          "delay": 65,
           "cancelled": false
         }
       ],
-      "records": 32,
+      "records": 33,
       "errors": []
     }
   ]

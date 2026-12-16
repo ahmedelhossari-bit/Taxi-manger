@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-16T16:15:27.122045+00:00",
+  "updated": "2026-12-16T17:09:51.022476+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,21 +8,12 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "IC 649",
-          "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "17:03",
-          "expected": "17:16",
-          "delay": 13,
-          "cancelled": false
-        },
-        {
           "train": "RJX 867",
           "board": "ARR",
           "direction": "Bregenz Bahnhof",
           "planned": "17:32",
-          "expected": "18:46",
-          "delay": 74,
+          "expected": "18:51",
+          "delay": 79,
           "cancelled": false
         },
         {
@@ -30,8 +21,8 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "17:32",
-          "expected": "18:09",
-          "delay": 37,
+          "expected": "18:13",
+          "delay": 41,
           "cancelled": false
         },
         {
@@ -39,29 +30,39 @@
           "board": "DEP",
           "direction": "Miskolc-Tiszai",
           "planned": "17:40",
-          "expected": "18:12",
-          "delay": 32,
+          "expected": "18:16",
+          "delay": 36,
           "cancelled": false
         },
         {
-          "train": "RJX 867",
+          "train": "REX 62 (Zug-Nr. 9421)",
           "board": "DEP",
-          "direction": "Flughafen Wien Bahnhof",
-          "planned": "17:42",
-          "expected": "18:49",
-          "delay": 67,
-          "cancelled": false
+          "direction": "Györ",
+          "planned": "18:09",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 92,
+      "records": 90,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 89,
+      "alerts": [
+        {
+          "train": "WB 923",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "18:22",
+          "expected": "18:32",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 88,
       "errors": []
     },
     {
@@ -70,21 +71,12 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "BB",
-          "board": "ARR",
-          "direction": "Wien Oper (Kärntner Ring/Lokalbahn)",
-          "planned": "17:19",
-          "expected": "17:30",
-          "delay": 11,
-          "cancelled": false
-        },
-        {
           "train": "RJX 867",
           "board": "ARR",
           "direction": "Bregenz Bahnhof",
           "planned": "17:25",
-          "expected": "18:42",
-          "delay": 77,
+          "expected": "18:46",
+          "delay": 81,
           "cancelled": false
         },
         {
@@ -92,17 +84,8 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "17:25",
-          "expected": "18:05",
-          "delay": 40,
-          "cancelled": false
-        },
-        {
-          "train": "BB",
-          "board": "DEP",
-          "direction": "Wiener Neudorf",
-          "planned": "17:19",
-          "expected": "17:30",
-          "delay": 11,
+          "expected": "18:09",
+          "delay": 44,
           "cancelled": false
         },
         {
@@ -110,8 +93,8 @@
           "board": "DEP",
           "direction": "Flughafen Wien Bahnhof",
           "planned": "17:27",
-          "expected": "18:43",
-          "delay": 76,
+          "expected": "18:47",
+          "delay": 80,
           "cancelled": false
         },
         {
@@ -119,12 +102,12 @@
           "board": "DEP",
           "direction": "Miskolc-Tiszai",
           "planned": "17:27",
-          "expected": "18:06",
-          "delay": 39,
+          "expected": "18:10",
+          "delay": 43,
           "cancelled": false
         }
       ],
-      "records": 122,
+      "records": 127,
       "errors": []
     },
     {
@@ -142,18 +125,8 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "RJX 867",
-          "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "17:57",
-          "expected": "19:02",
-          "delay": 65,
-          "cancelled": false
-        }
-      ],
-      "records": 33,
+      "alerts": [],
+      "records": 32,
       "errors": []
     }
   ]

@@ -1,23 +1,13 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-16T01:21:34.393465+00:00",
+  "updated": "2026-12-16T02:16:21.202110+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "RJX 663",
-          "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "23:32",
-          "expected": "03:11",
-          "delay": 219,
-          "cancelled": false
-        }
-      ],
-      "records": 5,
+      "alerts": [],
+      "records": 40,
       "errors": []
     },
     {
@@ -25,28 +15,16 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 0,
+      "records": 30,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
-      "status": "PARTIAL",
-      "alerts": [
-        {
-          "train": "RJX 663",
-          "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "23:25",
-          "expected": "03:05",
-          "delay": 220,
-          "cancelled": false
-        }
-      ],
-      "records": 2,
-      "errors": [
-        "{'meth': 'StationBoard', 'err': 'FAIL', 'errTxt': 'HCI Service: request failed', 'errTxtOut': 'Während der Suche ist ein interner Fehler aufgetreten'}"
-      ]
+      "status": "OK",
+      "alerts": [],
+      "records": 65,
+      "errors": []
     },
     {
       "name": "Wien Mitte",
@@ -64,7 +42,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 2,
+      "records": 13,
       "errors": []
     }
   ]

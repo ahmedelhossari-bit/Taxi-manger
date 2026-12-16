@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-16T13:04:35.349235+00:00",
+  "updated": "2026-12-16T14:01:45.452180+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,78 +8,68 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 863",
-          "board": "ARR",
-          "direction": "Bregenz Bahnhof",
-          "planned": "13:32",
-          "expected": "14:06",
-          "delay": 34,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 63",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "13:32",
-          "expected": "14:06",
-          "delay": 34,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 64",
-          "board": "ARR",
-          "direction": "Budapest-Keleti",
-          "planned": "14:20",
-          "expected": "14:32",
-          "delay": 12,
-          "cancelled": false
-        },
-        {
           "train": "RJX 161",
           "board": "ARR",
           "direction": "Zürich HB",
           "planned": "14:32",
-          "expected": "15:17",
-          "delay": 45,
+          "expected": "15:19",
+          "delay": 47,
           "cancelled": false
         },
         {
-          "train": "RJX 63",
-          "board": "DEP",
-          "direction": "Budapest-Keleti",
-          "planned": "13:40",
-          "expected": "14:12",
-          "delay": 32,
+          "train": "IC 648",
+          "board": "ARR",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "14:48",
+          "expected": "15:01",
+          "delay": 13,
           "cancelled": false
         },
         {
-          "train": "REX 62 (Zug-Nr. 9423)",
-          "board": "DEP",
-          "direction": "Györ",
-          "planned": "14:09",
+          "train": "RJX 568",
+          "board": "ARR",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "15:20",
           "expected": null,
           "delay": null,
           "cancelled": true
+        },
+        {
+          "train": "RJX 865",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "15:32",
+          "expected": "16:00",
+          "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 65",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "15:32",
+          "expected": "16:00",
+          "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "REX 93 (Zug-Nr. 7141)",
+          "board": "DEP",
+          "direction": "Deutschkreutz Bahnhof",
+          "planned": "14:50",
+          "expected": "15:01",
+          "delay": 11,
+          "cancelled": false
         }
       ],
-      "records": 88,
+      "records": 91,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [
-        {
-          "train": "WB 963",
-          "board": "ARR",
-          "direction": "Stuttgart Hbf",
-          "planned": "13:52",
-          "expected": "14:30",
-          "delay": 38,
-          "cancelled": false
-        }
-      ],
+      "alerts": [],
       "records": 86,
       "errors": []
     },
@@ -89,39 +79,57 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "IC 643",
-          "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "13:56",
-          "expected": "14:06",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
           "train": "RJX 161",
           "board": "ARR",
           "direction": "Zürich HB",
           "planned": "14:25",
-          "expected": "15:13",
-          "delay": 48,
+          "expected": "15:15",
+          "delay": 50,
           "cancelled": false
         },
         {
-          "train": "EC 102",
-          "board": "DEP",
-          "direction": "Warszawa Wschodnia",
-          "planned": "13:53",
-          "expected": "14:05",
-          "delay": 12,
+          "train": "RJX 864",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "14:33",
+          "expected": "15:02",
+          "delay": 29,
           "cancelled": false
         },
         {
-          "train": "S 1 (Zug-Nr. 28539)",
-          "board": "DEP",
-          "direction": "Wien Liesing Bahnhof",
-          "planned": "13:54",
-          "expected": "14:05",
-          "delay": 11,
+          "train": "RJX 64",
+          "board": "ARR",
+          "direction": "Budapest-Keleti",
+          "planned": "14:33",
+          "expected": "15:02",
+          "delay": 29,
+          "cancelled": false
+        },
+        {
+          "train": "REX 93 (Zug-Nr. 7141)",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "14:55",
+          "expected": "15:05",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 865",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "15:25",
+          "expected": "15:55",
+          "delay": 30,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 65",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "15:25",
+          "expected": "15:55",
+          "delay": 30,
           "cancelled": false
         },
         {
@@ -129,12 +137,48 @@
           "board": "DEP",
           "direction": "Wien Hbf (Bahnsteige 3-12)",
           "planned": "14:27",
-          "expected": "15:14",
-          "delay": 47,
+          "expected": "15:16",
+          "delay": 49,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 864",
+          "board": "DEP",
+          "direction": "Bregenz Bahnhof",
+          "planned": "14:35",
+          "expected": "15:03",
+          "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 64",
+          "board": "DEP",
+          "direction": "München Hbf",
+          "planned": "14:35",
+          "expected": "15:03",
+          "delay": 28,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 865",
+          "board": "DEP",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "15:27",
+          "expected": "15:56",
+          "delay": 29,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 65",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "15:27",
+          "expected": "15:56",
+          "delay": 29,
           "cancelled": false
         }
       ],
-      "records": 126,
+      "records": 127,
       "errors": []
     },
     {

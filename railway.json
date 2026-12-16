@@ -1,13 +1,32 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-16T03:50:01.457881+00:00",
+  "updated": "2026-12-16T04:34:59.546978+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 95,
+      "alerts": [
+        {
+          "train": "ICE 461",
+          "board": "ARR",
+          "direction": "Stuttgart Hbf",
+          "planned": "06:03",
+          "expected": "06:48",
+          "delay": 45,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 368",
+          "board": "DEP",
+          "direction": "Zürich HB",
+          "planned": "05:28",
+          "expected": "05:38",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 88,
       "errors": []
     },
     {
@@ -15,7 +34,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 67,
+      "records": 74,
       "errors": []
     },
     {
@@ -24,16 +43,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 1 (Zug-Nr. 22301)",
-          "board": "DEP",
+          "train": "ICE 461",
+          "board": "ARR",
+          "direction": "Stuttgart Hbf",
+          "planned": "05:56",
+          "expected": "06:44",
+          "delay": 48,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22204)",
+          "board": "ARR",
           "direction": "Wr.Neustadt Hbf",
-          "planned": "04:37",
-          "expected": "04:50",
-          "delay": 13,
+          "planned": "06:12",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "ICE 461",
+          "board": "DEP",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "05:58",
+          "expected": "06:45",
+          "delay": 47,
           "cancelled": false
         }
       ],
-      "records": 135,
+      "records": 125,
       "errors": []
     },
     {
@@ -57,8 +94,8 @@
           "board": "ARR",
           "direction": "Stuttgart Hbf",
           "planned": "06:27",
-          "expected": "07:02",
-          "delay": 35,
+          "expected": "07:04",
+          "delay": 37,
           "cancelled": false
         },
         {
@@ -66,12 +103,12 @@
           "board": "DEP",
           "direction": "Wien Hbf (Bahnsteige 3-12)",
           "planned": "06:34",
-          "expected": "07:06",
-          "delay": 32,
+          "expected": "07:09",
+          "delay": 35,
           "cancelled": false
         }
       ],
-      "records": 29,
+      "records": 31,
       "errors": []
     }
   ]

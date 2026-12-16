@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-16T04:34:59.546978+00:00",
+  "updated": "2026-12-16T05:22:05.693493+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -12,21 +12,66 @@
           "board": "ARR",
           "direction": "Stuttgart Hbf",
           "planned": "06:03",
-          "expected": "06:48",
-          "delay": 45,
+          "expected": "06:50",
+          "delay": 47,
           "cancelled": false
         },
         {
-          "train": "RJX 368",
+          "train": "CJX 9 (Zug-Nr. 22900)",
+          "board": "ARR",
+          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
+          "planned": "06:05",
+          "expected": "06:22",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "REX 62 (Zug-Nr. 9410)",
+          "board": "ARR",
+          "direction": "Györ",
+          "planned": "06:25",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "EC 463",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "06:32",
+          "expected": "07:14",
+          "delay": 42,
+          "cancelled": false
+        },
+        {
+          "train": "ICE 1242",
+          "board": "ARR",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "06:48",
+          "expected": "07:25",
+          "delay": 37,
+          "cancelled": false
+        },
+        {
+          "train": "ICE 461",
           "board": "DEP",
-          "direction": "Zürich HB",
-          "planned": "05:28",
-          "expected": "05:38",
-          "delay": 10,
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "06:13",
+          "expected": "06:53",
+          "delay": 40,
+          "cancelled": false
+        },
+        {
+          "train": "EC 463",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "06:40",
+          "expected": "07:17",
+          "delay": 37,
           "cancelled": false
         }
       ],
-      "records": 88,
+      "records": 91,
       "errors": []
     },
     {
@@ -34,7 +79,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 74,
+      "records": 77,
       "errors": []
     },
     {
@@ -47,30 +92,48 @@
           "board": "ARR",
           "direction": "Stuttgart Hbf",
           "planned": "05:56",
-          "expected": "06:44",
-          "delay": 48,
+          "expected": "06:46",
+          "delay": 50,
           "cancelled": false
         },
         {
-          "train": "REX 1 (Zug-Nr. 22204)",
+          "train": "EC 463",
           "board": "ARR",
-          "direction": "Wr.Neustadt Hbf",
-          "planned": "06:12",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Salzburg Hbf",
+          "planned": "06:24",
+          "expected": "07:09",
+          "delay": 45,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 447",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "06:48",
+          "expected": "07:05",
+          "delay": 17,
+          "cancelled": false
         },
         {
           "train": "ICE 461",
           "board": "DEP",
           "direction": "Flughafen Wien Bahnhof",
           "planned": "05:58",
-          "expected": "06:45",
-          "delay": 47,
+          "expected": "06:47",
+          "delay": 49,
+          "cancelled": false
+        },
+        {
+          "train": "EC 463",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "06:27",
+          "expected": "07:11",
+          "delay": 44,
           "cancelled": false
         }
       ],
-      "records": 125,
+      "records": 121,
       "errors": []
     },
     {
@@ -94,8 +157,8 @@
           "board": "ARR",
           "direction": "Stuttgart Hbf",
           "planned": "06:27",
-          "expected": "07:04",
-          "delay": 37,
+          "expected": "07:06",
+          "delay": 39,
           "cancelled": false
         },
         {
@@ -103,12 +166,12 @@
           "board": "DEP",
           "direction": "Wien Hbf (Bahnsteige 3-12)",
           "planned": "06:34",
-          "expected": "07:09",
-          "delay": 35,
+          "expected": "07:11",
+          "delay": 37,
           "cancelled": false
         }
       ],
-      "records": 31,
+      "records": 32,
       "errors": []
     }
   ]

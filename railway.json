@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-16T09:57:41.504519+00:00",
+  "updated": "2026-12-16T10:42:21.575958+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,43 +8,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 263",
+          "train": "RJX 861",
           "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "10:32",
-          "expected": "11:07",
-          "delay": 35,
-          "cancelled": false
-        },
-        {
-          "train": "RJ 53",
-          "board": "ARR",
-          "direction": "Praha hl.n.",
-          "planned": "10:54",
-          "expected": "11:07",
-          "delay": 13,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 860",
-          "board": "DEP",
           "direction": "Bregenz Bahnhof",
-          "planned": "10:28",
-          "expected": "11:08",
-          "delay": 40,
+          "planned": "11:32",
+          "expected": "11:47",
+          "delay": 15,
           "cancelled": false
         },
         {
-          "train": "RJX 60",
-          "board": "DEP",
+          "train": "RJX 61",
+          "board": "ARR",
           "direction": "München Hbf",
-          "planned": "10:28",
-          "expected": "11:08",
-          "delay": 40,
+          "planned": "11:32",
+          "expected": "11:47",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "EC 204",
+          "board": "ARR",
+          "direction": "Wien Westbahnhof",
+          "planned": "11:58",
+          "expected": "12:15",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 61",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "11:40",
+          "expected": "11:50",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 861",
+          "board": "DEP",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "11:42",
+          "expected": "11:52",
+          "delay": 10,
           "cancelled": false
         }
       ],
-      "records": 85,
+      "records": 90,
       "errors": []
     },
     {
@@ -53,25 +62,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 101",
+          "train": "CJX 5 (Zug-Nr. 1919)",
           "board": "ARR",
-          "direction": "Krakow Glowny",
-          "planned": "10:30",
-          "expected": "10:57",
-          "delay": 27,
+          "direction": "Amstetten NÖ Bahnhof",
+          "planned": "11:42",
+          "expected": "11:52",
+          "delay": 10,
           "cancelled": false
         },
         {
-          "train": "WB 971",
+          "train": "WB 961",
           "board": "ARR",
-          "direction": "Innsbruck Hbf",
-          "planned": "10:52",
-          "expected": "11:15",
-          "delay": 23,
+          "direction": "München Hbf Gl.5-10",
+          "planned": "11:52",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "WB 30961",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "11:52",
+          "expected": "12:04",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "EC 204",
+          "board": "DEP",
+          "direction": "Krakow Glowny",
+          "planned": "11:30",
+          "expected": "12:00",
+          "delay": 30,
+          "cancelled": false
+        },
+        {
+          "train": "EC 145",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "12:00",
+          "expected": "12:30",
+          "delay": 30,
           "cancelled": false
         }
       ],
-      "records": 81,
+      "records": 82,
       "errors": []
     },
     {
@@ -80,75 +116,12 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 263",
-          "board": "ARR",
-          "direction": "München Hbf",
-          "planned": "10:25",
-          "expected": "11:03",
-          "delay": 38,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 860",
-          "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "10:33",
-          "expected": "11:11",
-          "delay": 38,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 60",
-          "board": "ARR",
-          "direction": "Budapest-Keleti",
-          "planned": "10:33",
-          "expected": "11:11",
-          "delay": 38,
-          "cancelled": false
-        },
-        {
-          "train": "IC 547",
-          "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "10:56",
-          "expected": "11:09",
-          "delay": 13,
-          "cancelled": false
-        },
-        {
-          "train": "CJX 9 (Zug-Nr. 22927)",
-          "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 1-2)",
-          "planned": "11:00",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJX 638",
-          "board": "ARR",
-          "direction": "Villach Hbf",
-          "planned": "11:00",
-          "expected": "11:10",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
-          "train": "S 2 (Zug-Nr. 22733)",
-          "board": "ARR",
-          "direction": "Mödling Bahnhof",
-          "planned": "11:08",
-          "expected": "11:18",
-          "delay": 10,
-          "cancelled": false
-        },
-        {
           "train": "RJX 861",
           "board": "ARR",
           "direction": "Bregenz Bahnhof",
           "planned": "11:25",
-          "expected": "11:37",
-          "delay": 12,
+          "expected": "11:43",
+          "delay": 18,
           "cancelled": false
         },
         {
@@ -156,44 +129,26 @@
           "board": "ARR",
           "direction": "München Hbf",
           "planned": "11:25",
-          "expected": "11:37",
-          "delay": 12,
+          "expected": "11:43",
+          "delay": 18,
           "cancelled": false
         },
         {
-          "train": "RJX 263",
-          "board": "DEP",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "10:27",
-          "expected": "11:04",
-          "delay": 37,
+          "train": "EC 204",
+          "board": "ARR",
+          "direction": "Wien Westbahnhof",
+          "planned": "11:51",
+          "expected": "12:11",
+          "delay": 20,
           "cancelled": false
         },
         {
-          "train": "RJX 860",
-          "board": "DEP",
-          "direction": "Bregenz Bahnhof",
-          "planned": "10:35",
-          "expected": "11:12",
-          "delay": 37,
-          "cancelled": false
-        },
-        {
-          "train": "RJX 60",
-          "board": "DEP",
-          "direction": "München Hbf",
-          "planned": "10:35",
-          "expected": "11:12",
-          "delay": 37,
-          "cancelled": false
-        },
-        {
-          "train": "IC 547",
-          "board": "DEP",
-          "direction": "Flughafen Wien Bahnhof",
-          "planned": "10:58",
-          "expected": "11:09",
-          "delay": 11,
+          "train": "EC 145",
+          "board": "ARR",
+          "direction": "Wien Westbahnhof",
+          "planned": "12:21",
+          "expected": "12:42",
+          "delay": 21,
           "cancelled": false
         },
         {
@@ -201,8 +156,8 @@
           "board": "DEP",
           "direction": "Flughafen Wien Bahnhof",
           "planned": "11:27",
-          "expected": "11:38",
-          "delay": 11,
+          "expected": "11:44",
+          "delay": 17,
           "cancelled": false
         },
         {
@@ -210,12 +165,30 @@
           "board": "DEP",
           "direction": "Budapest-Keleti",
           "planned": "11:27",
-          "expected": "11:38",
-          "delay": 11,
+          "expected": "11:44",
+          "delay": 17,
+          "cancelled": false
+        },
+        {
+          "train": "EC 204",
+          "board": "DEP",
+          "direction": "Krakow Glowny",
+          "planned": "11:53",
+          "expected": "12:12",
+          "delay": 19,
+          "cancelled": false
+        },
+        {
+          "train": "EC 145",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "12:23",
+          "expected": "12:43",
+          "delay": 20,
           "cancelled": false
         }
       ],
-      "records": 124,
+      "records": 114,
       "errors": []
     },
     {
@@ -234,7 +207,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 33,
+      "records": 32,
       "errors": []
     }
   ]

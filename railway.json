@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-16T07:01:48.578347+00:00",
+  "updated": "2026-12-16T08:03:03.407398+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,34 +8,106 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 1 (Zug-Nr. 22312)",
+          "train": "NJ 40294",
           "board": "ARR",
-          "direction": "Payerbach-Reichenau an der Rax Bahnhof",
-          "planned": "08:02",
+          "direction": "Roma Tiburtina",
+          "planned": "09:06",
+          "expected": "09:33",
+          "delay": 27,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 162",
+          "board": "ARR",
+          "direction": "Budapest-Keleti",
+          "planned": "09:17",
+          "expected": "09:37",
+          "delay": 20,
+          "cancelled": false
+        },
+        {
+          "train": "D 346",
+          "board": "ARR",
+          "direction": "Bucuresti Nord Gara A",
+          "planned": "09:24",
+          "expected": "09:37",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "D 40007",
+          "board": "ARR",
+          "direction": "Chop",
+          "planned": "09:24",
+          "expected": "09:37",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "D 40749",
+          "board": "ARR",
+          "direction": "Kyiv Pasazhyrskyi",
+          "planned": "09:24",
+          "expected": "09:37",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "REX 62 (Zug-Nr. 9415)",
+          "board": "DEP",
+          "direction": "Györ",
+          "planned": "09:09",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "EC 342",
-          "board": "ARR",
-          "direction": "Budapest-Keleti",
-          "planned": "08:20",
-          "expected": "08:36",
-          "delay": 16,
+          "train": "RJX 562",
+          "board": "DEP",
+          "direction": "Innsbruck Hbf",
+          "planned": "09:28",
+          "expected": "09:41",
+          "delay": 13,
           "cancelled": false
         },
         {
-          "train": "EC 71",
+          "train": "RJX 162",
           "board": "DEP",
-          "direction": "Ljubljana",
-          "planned": "07:53",
-          "expected": "08:04",
-          "delay": 11,
+          "direction": "Zürich HB",
+          "planned": "09:28",
+          "expected": "09:41",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "D 346",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "09:30",
+          "expected": "09:40",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "D 40007",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "09:30",
+          "expected": "09:40",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "D 40749",
+          "board": "DEP",
+          "direction": "Wien Westbahnhof",
+          "planned": "09:30",
+          "expected": "09:40",
+          "delay": 10,
           "cancelled": false
         }
       ],
-      "records": 96,
+      "records": 86,
       "errors": []
     },
     {
@@ -43,7 +115,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 84,
+      "records": 92,
       "errors": []
     },
     {
@@ -52,52 +124,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 71",
+          "train": "NJ 40294",
           "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "07:58",
-          "expected": "08:08",
-          "delay": 10,
+          "direction": "Roma Tiburtina",
+          "planned": "08:59",
+          "expected": "09:30",
+          "delay": 31,
           "cancelled": false
         },
         {
-          "train": "RJX 761",
+          "train": "RJX 562",
           "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "08:25",
-          "expected": "08:36",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "09:33",
+          "expected": "09:45",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 162",
+          "board": "ARR",
+          "direction": "Budapest-Keleti",
+          "planned": "09:33",
+          "expected": "09:45",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 562",
+          "board": "DEP",
+          "direction": "Innsbruck Hbf",
+          "planned": "09:35",
+          "expected": "09:46",
           "delay": 11,
           "cancelled": false
         },
         {
-          "train": "REX 3 (Zug-Nr. 22314)",
-          "board": "ARR",
-          "direction": "Felixdorf Bahnhof",
-          "planned": "08:26",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "REX 3 (Zug-Nr. 22314)",
+          "train": "RJX 162",
           "board": "DEP",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "08:27",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
-        },
-        {
-          "train": "RJX 761",
-          "board": "DEP",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "08:27",
-          "expected": "08:37",
-          "delay": 10,
+          "direction": "Zürich HB",
+          "planned": "09:35",
+          "expected": "09:46",
+          "delay": 11,
           "cancelled": false
         }
       ],
-      "records": 127,
+      "records": 132,
       "errors": []
     },
     {
@@ -117,11 +189,11 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "RJX 769",
+          "train": "RJ 655",
           "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "07:57",
-          "expected": "08:07",
+          "direction": "Villach Hbf",
+          "planned": "08:57",
+          "expected": "09:07",
           "delay": 10,
           "cancelled": false
         }

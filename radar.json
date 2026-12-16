@@ -1,6 +1,6 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-16T20:48:21.839224+00:00",
+  "updated": "2026-12-16T21:27:03.891000+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
@@ -8,50 +8,138 @@
       "alertCause": "vehicle on the line",
       "reasonId": 25,
       "reasonName": "Falschparker",
-      "name": "I20261216-0055",
+      "name": "I20261216-0055-F01",
       "parentName": "I20261216-0055",
       "priority": "1",
       "owner": "WL",
-      "title": "40, 41: Falschparker",
-      "description": "Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 22:00 Uhr. Grund: Falschparker im Bereich Währinger Straße 135.",
-      "descriptionHTML": "<p><strong>Linie 40:</strong><br>Fahrtbehinderung in Richtung Gersthof, Herbeckstraße.<br><br><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Pötzleinsdorf.<br></p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Falschparker im Bereich Währinger Straße 135.</p>",
+      "title": "40: Falschparker",
+      "description": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "40, 41: Falschparker",
-            "descriptionPlain": "Linie 40: Fahrtbehinderung in Richtung Gersthof, Herbeckstraße. Linie 41: Fahrtbehinderung in Richtung Pötzleinsdorf. Voraussichtliche Dauer: 22:00 Uhr. Grund: Falschparker im Bereich Währinger Straße 135.",
-            "descriptionHtml": "<p><strong>Linie 40:</strong><br>Fahrtbehinderung in Richtung Gersthof, Herbeckstraße.<br><br><strong>Linie 41:</strong><br>Fahrtbehinderung in Richtung Pötzleinsdorf.<br></p><p>Voraussichtliche Dauer: 22:00 Uhr.</p><p>Grund: Falschparker im Bereich Währinger Straße 135.</p>"
+            "title": "40: Falschparker",
+            "descriptionPlain": "Linie 40: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 40: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
         "start": "2026-12-16T21:28:00.000+0100",
-        "created": "2026-12-16T21:29:00.000+0100",
-        "lastUpdate": "2026-12-16T21:29:00.000+0100"
+        "resume": "2026-12-16T21:51:00.000+0100",
+        "created": "2026-12-16T21:51:00.000+0100",
+        "lastUpdate": "2026-12-16T21:51:00.000+0100"
       },
       "location": "Währinger Straße 135",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "40": "ptTram",
-          "41": "ptTram"
+          "40": "ptTram"
         }
       },
       "relatedLines": [
-        "40",
-        "41"
+        "40"
       ],
       "relatedLinesDetails": [
         {
           "lineId": 140,
           "lineName": "40",
           "vehicleType": "ptTram"
-        },
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261216-0055-F02",
+      "parentName": "I20261216-0055",
+      "priority": "1",
+      "owner": "WL",
+      "title": "41: Falschparker",
+      "description": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "41: Falschparker",
+            "descriptionPlain": "Linie 41: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 41: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-16T21:28:00.000+0100",
+        "resume": "2026-12-16T21:51:00.000+0100",
+        "created": "2026-12-16T21:51:00.000+0100",
+        "lastUpdate": "2026-12-16T21:51:00.000+0100"
+      },
+      "location": "Währinger Straße 135",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "41": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "41"
+      ],
+      "relatedLinesDetails": [
         {
           "lineId": 141,
           "lineName": "41",
           "vehicleType": "ptTram"
         }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261216-0056",
+      "parentName": "I20261216-0056",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U4: Rettungseinsatz",
+      "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+      "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U4: Rettungseinsatz",
+            "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+            "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Rettungseinsatz.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-16T22:17:00.000+0100",
+        "resume": "2026-12-16T22:17:00.000+0100",
+        "created": "2026-12-16T22:17:00.000+0100",
+        "lastUpdate": "2026-12-16T22:17:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U4": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U4"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
+        }
+      ],
+      "relatedStops": [
+        4435
       ]
     },
     {
@@ -152,29 +240,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1582-457",
-      "parentName": "R1582-457",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "time": {
-        "start": "2026-12-16T21:09:22.000+0100",
-        "end": "2026-12-16T22:09:00.000+0100"
-      },
-      "relatedLines": [
-        "57A"
-      ],
-      "relatedStops": [
-        1582
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R192-0",
       "parentName": "R192-0",
       "priority": "1",
@@ -210,6 +275,92 @@
       ],
       "relatedStops": [
         141
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1315-141",
+      "parentName": "R1315-141",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-16T21:48:28.000+0100",
+        "end": "2026-12-16T22:47:00.000+0100"
+      },
+      "relatedLines": [
+        "41"
+      ],
+      "relatedStops": [
+        1315
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1316-141",
+      "parentName": "R1316-141",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-16T21:48:28.000+0100",
+        "end": "2026-12-16T22:47:00.000+0100"
+      },
+      "relatedLines": [
+        "41"
+      ],
+      "relatedStops": [
+        1316
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R144-0",
+      "parentName": "R144-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nwegen Falschparker\n\n",
+      "description": "Fahrtbehinderung\nwegen Falschparker\n\n",
+      "time": {
+        "start": "2026-12-16T21:48:55.000+0100",
+        "end": "2026-12-16T22:48:00.000+0100"
+      },
+      "relatedStops": [
+        144
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R143-0",
+      "parentName": "R143-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nwegen Falschparker\n\n",
+      "description": "Fahrtbehinderung\nwegen Falschparker\n\n",
+      "time": {
+        "start": "2026-12-16T21:48:55.000+0100",
+        "end": "2026-12-16T22:48:00.000+0100"
+      },
+      "relatedStops": [
+        143
       ]
     },
     {

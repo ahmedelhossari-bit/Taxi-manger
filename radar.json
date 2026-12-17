@@ -1,7 +1,53 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-17T00:00:31.795032+00:00",
+  "updated": "2026-12-17T00:58:27.075309+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261217-0001",
+      "parentName": "I20261217-0001",
+      "priority": "1",
+      "owner": "WL",
+      "title": "N60: Verspätungen",
+      "description": "Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p>Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "N60: Verspätungen",
+            "descriptionPlain": "Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p>Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-17T01:50:00.000+0100",
+        "end": "2026-12-17T02:32:00.000+0100",
+        "resume": "2026-12-17T01:50:00.000+0100",
+        "created": "2026-12-17T01:50:00.000+0100",
+        "lastUpdate": "2026-12-17T01:51:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "N60": "ptBusNight"
+        }
+      },
+      "relatedLines": [
+        "N60"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 560,
+          "lineName": "N60",
+          "vehicleType": "ptBusNight"
+        }
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 3,
       "alertCauseId": 255,

@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-17T08:05:30.682360+00:00",
+  "updated": "2026-12-17T08:57:35.006493+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,42 +8,52 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "S 80 (Zug-Nr. 25016)",
+          "train": "NJ 469",
           "board": "ARR",
-          "direction": "Leobersdorf Bahnhof",
-          "planned": "08:56",
-          "expected": "09:06",
-          "delay": 10,
+          "direction": "Bruxelles Midi",
+          "planned": "09:47",
+          "expected": "10:32",
+          "delay": 45,
           "cancelled": false
         },
         {
-          "train": "REX 64 (Zug-Nr. 2616)",
-          "board": "ARR",
-          "direction": "Wulkaprodersdorf Bahnhof",
-          "planned": "09:12",
-          "expected": "09:23",
-          "delay": 11,
+          "train": "RJX 562",
+          "board": "DEP",
+          "direction": "Innsbruck Hbf",
+          "planned": "09:28",
+          "expected": "10:03",
+          "delay": 35,
           "cancelled": false
         },
         {
-          "train": "REX 63 (Zug-Nr. 7916)",
-          "board": "ARR",
-          "direction": "Pamhagen Bahnhof",
-          "planned": "09:12",
-          "expected": "09:23",
-          "delay": 11,
+          "train": "RJX 162",
+          "board": "DEP",
+          "direction": "Zürich HB",
+          "planned": "09:28",
+          "expected": "10:03",
+          "delay": 35,
           "cancelled": false
         }
       ],
-      "records": 88,
+      "records": 89,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 88,
+      "alerts": [
+        {
+          "train": "EC 143",
+          "board": "DEP",
+          "direction": "Chop",
+          "planned": "10:00",
+          "expected": "10:10",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 83,
       "errors": []
     },
     {
@@ -52,13 +62,85 @@
       "status": "OK",
       "alerts": [
         {
+          "train": "RJX 562",
+          "board": "ARR",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "09:33",
+          "expected": "10:07",
+          "delay": 34,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 162",
+          "board": "ARR",
+          "direction": "Budapest-Keleti",
+          "planned": "09:33",
+          "expected": "10:07",
+          "delay": 34,
+          "cancelled": false
+        },
+        {
           "train": "NJ 469",
           "board": "ARR",
           "direction": "Bruxelles Midi",
           "planned": "09:40",
-          "expected": "10:24",
-          "delay": 44,
+          "expected": "10:28",
+          "delay": 48,
           "cancelled": false
+        },
+        {
+          "train": "RJX 763",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "10:25",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 6 (Zug-Nr. 7613)",
+          "board": "ARR",
+          "direction": "Deutschkreutz Bahnhof",
+          "planned": "10:29",
+          "expected": "10:40",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7813)",
+          "board": "ARR",
+          "direction": "Eisenstadt Bahnhof",
+          "planned": "10:29",
+          "expected": "10:40",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 562",
+          "board": "DEP",
+          "direction": "Innsbruck Hbf",
+          "planned": "09:35",
+          "expected": "10:08",
+          "delay": 33,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 162",
+          "board": "DEP",
+          "direction": "Zürich HB",
+          "planned": "09:35",
+          "expected": "10:08",
+          "delay": 33,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 763",
+          "board": "DEP",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "10:27",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
       "records": 128,

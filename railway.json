@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-17T05:24:33.328891+00:00",
+  "updated": "2026-12-17T06:07:02.980506+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,33 +8,61 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 62 (Zug-Nr. 9410)",
+          "train": "REX 1 (Zug-Nr. 22208)",
           "board": "ARR",
-          "direction": "Györ",
-          "planned": "06:25",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "07:19",
           "expected": null,
           "delay": null,
           "cancelled": true
         },
         {
-          "train": "EC 463",
+          "train": "REX 81 (Zug-Nr. 1585)",
           "board": "ARR",
-          "direction": "Salzburg Hbf",
-          "planned": "06:32",
-          "expected": "06:43",
-          "delay": 11,
+          "direction": "Marchegg Bahnhof",
+          "planned": "07:21",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 62 (Zug-Nr. 9430)",
+          "board": "ARR",
+          "direction": "Györ",
+          "planned": "07:25",
+          "expected": "07:37",
+          "delay": 12,
           "cancelled": false
+        },
+        {
+          "train": "REX 62 (Zug-Nr. 9457)",
+          "board": "DEP",
+          "direction": "Györ",
+          "planned": "07:09",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
         }
       ],
-      "records": 91,
+      "records": 96,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 79,
+      "alerts": [
+        {
+          "train": "REX 51 (Zug-Nr. 1607)",
+          "board": "ARR",
+          "direction": "St.Pölten Hbf",
+          "planned": "07:07",
+          "expected": "07:27",
+          "delay": 20,
+          "cancelled": false
+        }
+      ],
+      "records": 80,
       "errors": []
     },
     {
@@ -43,21 +71,39 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "EC 463",
+          "train": "REX 1 (Zug-Nr. 22208)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "07:12",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJX 769",
           "board": "ARR",
           "direction": "Salzburg Hbf",
-          "planned": "06:24",
-          "expected": "06:38",
-          "delay": 14,
+          "planned": "07:25",
+          "expected": "07:37",
+          "delay": 12,
           "cancelled": false
         },
         {
-          "train": "EC 463",
+          "train": "REX 1 (Zug-Nr. 22208)",
           "board": "DEP",
-          "direction": "Budapest-Keleti",
-          "planned": "06:27",
-          "expected": "06:39",
-          "delay": 12,
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "07:14",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "RJX 769",
+          "board": "DEP",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "07:27",
+          "expected": "07:38",
+          "delay": 11,
           "cancelled": false
         }
       ],

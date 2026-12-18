@@ -1,147 +1,50 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-18T19:47:11.972872+00:00",
+  "updated": "2026-12-18T23:11:39.809246+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 5,
-      "alertCause": "fire",
-      "reasonId": 11,
-      "reasonName": "Feuerwehreinsatz",
-      "name": "I20261218-0042",
-      "parentName": "I20261218-0042",
+      "alertCauseId": 16,
+      "alertCause": "vandalism",
+      "reasonId": 36,
+      "reasonName": "Verunreinigung",
+      "name": "I20261218-0047",
+      "parentName": "I20261218-0047",
       "priority": "1",
       "owner": "WL",
-      "title": "7A: Feuerwehreinsatz",
-      "description": "Linie 7A: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 21:15 Uhr. Grund: Feuerwehreinsatz im Bereich Davidgasse.",
-      "descriptionHTML": "<p>Linie 7A:<br>Fahrtbehinderung in beiden Richtungen.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Davidgasse.</p>",
+      "title": "27: Fahrzeugausfall wegen Verunreinigung",
+      "description": "Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+      "descriptionHTML": "<p><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Verunreinigung.</p>",
       "languages": [
         {
           "de": {
-            "title": "7A: Feuerwehreinsatz",
-            "descriptionPlain": "Linie 7A: Fahrtbehinderung in beiden Richtungen. Voraussichtliche Dauer: 21:15 Uhr. Grund: Feuerwehreinsatz im Bereich Davidgasse.",
-            "descriptionHtml": "<p>Linie 7A:<br>Fahrtbehinderung in beiden Richtungen.</p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Feuerwehreinsatz im Bereich Davidgasse.</p>"
+            "title": "27: Fahrzeugausfall wegen Verunreinigung",
+            "descriptionPlain": "Linie 27: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+            "descriptionHtml": "<p><strong>Linie 27:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br><br> <br><br>Grund: Verunreinigung.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-18T20:41:00.000+0100",
-        "created": "2026-12-18T20:42:00.000+0100",
-        "lastUpdate": "2026-12-18T20:42:00.000+0100"
-      },
-      "location": "Davidgasse",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "7A": "ptBusCity"
-        }
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 407,
-          "lineName": "7A",
-          "vehicleType": "ptBusCity"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261218-0041-F01",
-      "parentName": "I20261218-0041",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U2: Verspätungen",
-      "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U2: Verspätungen",
-            "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-18T20:23:00.000+0100",
-        "resume": "2026-12-18T20:45:00.000+0100",
-        "created": "2026-12-18T20:45:00.000+0100",
-        "lastUpdate": "2026-12-18T20:45:00.000+0100"
+        "start": "2026-12-18T23:23:00.000+0100",
+        "resume": "2026-12-18T23:23:00.000+0100",
+        "created": "2026-12-18T23:23:00.000+0100",
+        "lastUpdate": "2026-12-18T23:23:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "U2": "ptMetro"
+          "27": "ptTram"
         }
       },
       "relatedLines": [
-        "U2"
+        "27"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 302,
-          "lineName": "U2",
-          "vehicleType": "ptMetro"
+          "lineId": 127,
+          "lineName": "27",
+          "vehicleType": "ptTram"
         }
-      ],
-      "relatedStops": [
-        4251
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261218-0041",
-      "parentName": "I20261218-0041",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U2: Verspätungen",
-      "description": "Die Linie U2 fährt derzeit in der Station Aspernstraße in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 21:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aspernstraße.",
-      "descriptionHTML": "<p>Die Linie U2 fährt derzeit in der Station Aspernstraße in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aspernstraße.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U2: Verspätungen",
-            "descriptionPlain": "Die Linie U2 fährt derzeit in der Station Aspernstraße in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig. Voraussichtliche Dauer: 21:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aspernstraße.",
-            "descriptionHtml": "<p>Die Linie U2 fährt derzeit in der Station Aspernstraße in beiden Richtungen über Gleis 1 und fährt daher unregelmäßig.</p><p>Voraussichtliche Dauer: 21:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aspernstraße.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-18T20:23:00.000+0100",
-        "end": "2026-12-18T20:45:00.000+0100",
-        "resume": "2026-12-18T20:45:00.000+0100",
-        "created": "2026-12-18T20:23:00.000+0100",
-        "lastUpdate": "2026-12-18T20:45:00.000+0100"
-      },
-      "status": "resolved",
-      "attributes": {
-        "relatedLineTypes": {
-          "U2": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U2"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 302,
-          "lineName": "U2",
-          "vehicleType": "ptMetro"
-        }
-      ],
-      "relatedStops": [
-        4251
       ]
     },
     {
@@ -158,7 +61,7 @@
       "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
       "time": {
         "start": "2026-12-18T00:00:20.000+0100",
-        "end": "2026-12-18T23:59:59.000+0100"
+        "end": "2026-12-19T23:59:59.000+0100"
       },
       "relatedLines": [
         "80A"
@@ -180,215 +83,14 @@
       "title": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
       "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
       "time": {
-        "start": "2026-12-18T00:00:20.000+0100",
-        "end": "2026-12-18T23:59:59.000+0100"
+        "start": "2026-12-19T00:00:28.000+0100",
+        "end": "2026-12-19T23:59:59.000+0100"
       },
       "relatedLines": [
         "74A"
       ],
       "relatedStops": [
         293
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R17-0",
-      "parentName": "R17-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "time": {
-        "start": "2026-12-18T15:00:04.000+0100",
-        "end": "2026-12-18T22:30:00.000+0100"
-      },
-      "relatedStops": [
-        17
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R47-0",
-      "parentName": "R47-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "time": {
-        "start": "2026-12-18T15:00:04.000+0100",
-        "end": "2026-12-18T22:30:00.000+0100"
-      },
-      "relatedStops": [
-        47
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R714-407",
-      "parentName": "R714-407",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "time": {
-        "start": "2026-12-18T20:43:38.000+0100",
-        "end": "2026-12-18T21:43:00.000+0100"
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedStops": [
-        714
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R715-407",
-      "parentName": "R715-407",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "time": {
-        "start": "2026-12-18T20:43:38.000+0100",
-        "end": "2026-12-18T21:43:00.000+0100"
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedStops": [
-        715
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R721-407",
-      "parentName": "R721-407",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "time": {
-        "start": "2026-12-18T20:44:08.000+0100",
-        "end": "2026-12-18T21:43:00.000+0100"
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedStops": [
-        721
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R720-407",
-      "parentName": "R720-407",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "time": {
-        "start": "2026-12-18T20:44:08.000+0100",
-        "end": "2026-12-18T21:43:00.000+0100"
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedStops": [
-        720
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R780-407",
-      "parentName": "R780-407",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "time": {
-        "start": "2026-12-18T20:44:09.000+0100",
-        "end": "2026-12-18T21:43:00.000+0100"
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedStops": [
-        780
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R814-407",
-      "parentName": "R814-407",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "time": {
-        "start": "2026-12-18T20:44:09.000+0100",
-        "end": "2026-12-18T21:43:00.000+0100"
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedStops": [
-        814
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1797-407",
-      "parentName": "R1797-407",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "description": "Fahrtbehinderung\nwegen Feuerwehreinsatz",
-      "time": {
-        "start": "2026-12-18T20:44:12.000+0100",
-        "end": "2026-12-18T21:43:00.000+0100"
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedStops": [
-        1797
       ]
     },
     {

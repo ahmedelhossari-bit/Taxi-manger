@@ -1,49 +1,230 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-19T08:12:31.832162+00:00",
+  "updated": "2026-12-19T14:20:05.859474+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 16,
-      "alertCause": "vandalism",
-      "reasonId": 36,
-      "reasonName": "Verunreinigung",
-      "name": "I20261219-0007",
-      "parentName": "I20261219-0007",
+      "alertCauseId": 60,
+      "alertCause": "heavy traffic",
+      "reasonId": 46,
+      "reasonName": "Verkehrsüberlastung",
+      "name": "I20261219-0016",
+      "parentName": "I20261219-0016",
       "priority": "1",
       "owner": "WL",
-      "title": "U1: Fahrzeugausfall wegen Verunreinigung",
-      "description": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Grund: Verunreinigung.",
-      "descriptionHTML": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br> <br><br>Grund: Verunreinigung.</p>",
+      "title": "22A: Verspätungen",
+      "description": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+      "descriptionHTML": "<p>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>",
       "languages": [
         {
           "de": {
-            "title": "U1: Fahrzeugausfall wegen Verunreinigung",
-            "descriptionPlain": "Linie U1: Unregelmäßige Intervalle in Richtung Leopoldau S U. Grund: Verunreinigung.",
-            "descriptionHtml": "<p><strong>Linie U1:</strong><br>Unregelmäßige Intervalle in Richtung Leopoldau S U.<br> <br><br>Grund: Verunreinigung.</p>"
+            "title": "22A: Verspätungen",
+            "descriptionPlain": "Linie 22A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsüberlastung.",
+            "descriptionHtml": "<p>Linie 22A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsüberlastung.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-19T09:04:00.000+0100",
-        "resume": "2026-12-19T09:04:00.000+0100",
-        "created": "2026-12-19T09:05:00.000+0100",
-        "lastUpdate": "2026-12-19T09:05:00.000+0100"
+        "start": "2026-12-19T11:51:00.000+0100",
+        "resume": "2026-12-19T11:51:00.000+0100",
+        "created": "2026-12-19T11:51:00.000+0100",
+        "lastUpdate": "2026-12-19T11:51:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "U1": "ptMetro"
+          "22A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "U1"
+        "22A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 301,
-          "lineName": "U1",
-          "vehicleType": "ptMetro"
+          "lineId": 422,
+          "lineName": "22A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261219-0024",
+      "parentName": "I20261219-0024",
+      "priority": "1",
+      "owner": "WL",
+      "title": "63A: Verkehrsunfall",
+      "description": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+      "descriptionHTML": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "63A: Verkehrsunfall",
+            "descriptionPlain": "Linie 63A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+            "descriptionHtml": "<p>Linie 63A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-19T14:08:00.000+0100",
+        "resume": "2026-12-19T14:08:00.000+0100",
+        "created": "2026-12-19T14:09:00.000+0100",
+        "lastUpdate": "2026-12-19T14:09:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "63A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "63A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 463,
+          "lineName": "63A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 53,
+      "alertCause": "defective vehicle",
+      "reasonId": 20,
+      "reasonName": "Schadhaftes Fahrzeug",
+      "name": "I20261219-0025",
+      "parentName": "I20261219-0025",
+      "priority": "1",
+      "owner": "WL",
+      "title": "5B: Verspätungen",
+      "description": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "5B: Verspätungen",
+            "descriptionPlain": "Linie 5B: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p>Linie 5B:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-19T14:30:00.000+0100",
+        "resume": "2026-12-19T14:30:00.000+0100",
+        "created": "2026-12-19T14:31:00.000+0100",
+        "lastUpdate": "2026-12-19T14:31:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "5B": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "5B"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 205,
+          "lineName": "5B",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261219-0027",
+      "parentName": "I20261219-0027",
+      "priority": "1",
+      "owner": "WL",
+      "title": "26A: Verspätungen",
+      "description": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+      "descriptionHTML": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "26A: Verspätungen",
+            "descriptionPlain": "Linie 26A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+            "descriptionHtml": "<p>Linie 26A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-19T14:58:00.000+0100",
+        "resume": "2026-12-19T14:58:00.000+0100",
+        "created": "2026-12-19T14:59:00.000+0100",
+        "lastUpdate": "2026-12-19T14:59:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "26A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "26A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 426,
+          "lineName": "26A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261219-0026-F01",
+      "parentName": "I20261219-0026",
+      "priority": "1",
+      "owner": "WL",
+      "title": "9: Falschparker",
+      "description": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "9: Falschparker",
+            "descriptionPlain": "Linie 9: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 9: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-19T14:41:00.000+0100",
+        "resume": "2026-12-19T15:03:00.000+0100",
+        "created": "2026-12-19T15:03:00.000+0100",
+        "lastUpdate": "2026-12-19T15:03:00.000+0100"
+      },
+      "location": "Hormayrgasse 17",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "9": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "9"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 109,
+          "lineName": "9",
+          "vehicleType": "ptTram"
         }
       ]
     },
@@ -53,42 +234,42 @@
       "alertCause": "vandalism",
       "reasonId": 36,
       "reasonName": "Verunreinigung",
-      "name": "I20261219-0006",
-      "parentName": "I20261219-0006",
+      "name": "I20261219-0022",
+      "parentName": "I20261219-0022",
       "priority": "1",
       "owner": "WL",
-      "title": "U4: Fahrzeugausfall wegen Verunreinigung",
-      "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-      "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
+      "title": "U6: Fahrzeugausfall wegen Verunreinigung",
+      "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+      "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>",
       "languages": [
         {
           "de": {
-            "title": "U4: Fahrzeugausfall wegen Verunreinigung",
-            "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
-            "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>"
+            "title": "U6: Fahrzeugausfall wegen Verunreinigung",
+            "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verunreinigung.",
+            "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Verunreinigung.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-19T08:36:00.000+0100",
-        "end": "2026-12-19T09:15:00.000+0100",
-        "resume": "2026-12-19T08:36:00.000+0100",
-        "created": "2026-12-19T08:37:00.000+0100",
-        "lastUpdate": "2026-12-19T09:06:00.000+0100"
+        "start": "2026-12-19T13:39:00.000+0100",
+        "end": "2026-12-19T15:18:00.000+0100",
+        "resume": "2026-12-19T13:39:00.000+0100",
+        "created": "2026-12-19T13:40:00.000+0100",
+        "lastUpdate": "2026-12-19T15:18:00.000+0100"
       },
-      "status": "active",
+      "status": "resolved",
       "attributes": {
         "relatedLineTypes": {
-          "U4": "ptMetro"
+          "U6": "ptMetro"
         }
       },
       "relatedLines": [
-        "U4"
+        "U6"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 304,
-          "lineName": "U4",
+          "lineId": 306,
+          "lineName": "U6",
           "vehicleType": "ptMetro"
         }
       ]
@@ -145,52 +326,6 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R688-413",
-      "parentName": "R688-413",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-      "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-      "time": {
-        "start": "2026-12-19T09:00:07.000+0100",
-        "end": "2026-12-19T20:00:00.000+0100"
-      },
-      "relatedLines": [
-        "13A"
-      ],
-      "relatedStops": [
-        688
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R773-413",
-      "parentName": "R773-413",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-      "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
-      "time": {
-        "start": "2026-12-19T09:00:07.000+0100",
-        "end": "2026-12-19T20:00:00.000+0100"
-      },
-      "relatedLines": [
-        "13A"
-      ],
-      "relatedStops": [
-        773
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
       "name": "R664-413",
       "parentName": "R664-413",
       "priority": "1",
@@ -237,21 +372,44 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R3527-413",
-      "parentName": "R3527-413",
+      "name": "R688-413",
+      "parentName": "R688-413",
       "priority": "1",
       "owner": "WL",
       "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
       "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
       "time": {
-        "start": "2026-12-19T09:00:09.000+0100",
+        "start": "2026-12-19T09:00:07.000+0100",
         "end": "2026-12-19T20:00:00.000+0100"
       },
       "relatedLines": [
         "13A"
       ],
       "relatedStops": [
-        3527
+        688
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R773-413",
+      "parentName": "R773-413",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+      "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+      "time": {
+        "start": "2026-12-19T09:00:07.000+0100",
+        "end": "2026-12-19T20:00:00.000+0100"
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedStops": [
+        773
       ]
     },
     {
@@ -283,6 +441,29 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R3527-413",
+      "parentName": "R3527-413",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+      "description": "Advent-Einkaufssamstag \nBetrieb ab Kellermanngasse ",
+      "time": {
+        "start": "2026-12-19T09:00:09.000+0100",
+        "end": "2026-12-19T20:00:00.000+0100"
+      },
+      "relatedLines": [
+        "13A"
+      ],
+      "relatedStops": [
+        3527
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R3529-413",
       "parentName": "R3529-413",
       "priority": "1",
@@ -298,6 +479,161 @@
       ],
       "relatedStops": [
         3529
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R556-109",
+      "parentName": "R556-109",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-19T14:42:10.000+0100",
+        "end": "2026-12-19T15:41:00.000+0100"
+      },
+      "relatedLines": [
+        "9"
+      ],
+      "relatedStops": [
+        556
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R526-109",
+      "parentName": "R526-109",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Falschparker\nBetrieb ab Rosensteingasse ",
+      "description": "Falschparker\nBetrieb ab Rosensteingasse ",
+      "time": {
+        "start": "2026-12-19T14:42:10.000+0100",
+        "end": "2026-12-19T15:52:00.000+0100"
+      },
+      "relatedLines": [
+        "9"
+      ],
+      "relatedStops": [
+        526
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R223-109",
+      "parentName": "R223-109",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Falschparker\nZüge halten Rosensteingasse 61",
+      "description": "Falschparker\nZüge halten Rosensteingasse 61",
+      "time": {
+        "start": "2026-12-19T14:42:11.000+0100",
+        "end": "2026-12-19T15:51:00.000+0100"
+      },
+      "relatedLines": [
+        "9"
+      ],
+      "relatedStops": [
+        223
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R524-109",
+      "parentName": "R524-109",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Falschparker\nBetrieb ab Rosensteingasse ",
+      "description": "Falschparker\nBetrieb ab Rosensteingasse ",
+      "time": {
+        "start": "2026-12-19T14:52:41.000+0100",
+        "end": "2026-12-19T15:52:00.000+0100"
+      },
+      "relatedLines": [
+        "9"
+      ],
+      "relatedStops": [
+        524
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R143-109",
+      "parentName": "R143-109",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Falschparker\nBetrieb ab Rosensteingasse ",
+      "description": "Falschparker\nBetrieb ab Rosensteingasse ",
+      "time": {
+        "start": "2026-12-19T14:52:42.000+0100",
+        "end": "2026-12-19T15:52:00.000+0100"
+      },
+      "relatedLines": [
+        "9"
+      ],
+      "relatedStops": [
+        143
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R17-0",
+      "parentName": "R17-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "time": {
+        "start": "2026-12-19T15:00:12.000+0100",
+        "end": "2026-12-19T22:30:00.000+0100"
+      },
+      "relatedStops": [
+        17
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R47-0",
+      "parentName": "R47-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "time": {
+        "start": "2026-12-19T15:00:12.000+0100",
+        "end": "2026-12-19T22:30:00.000+0100"
+      },
+      "relatedStops": [
+        47
       ]
     },
     {

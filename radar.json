@@ -1,7 +1,53 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-20T10:51:38.215672+00:00",
+  "updated": "2026-12-20T15:56:58.777126+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 3,
+      "alertCause": "police activity",
+      "reasonId": 47,
+      "reasonName": "Polizeieinsatz",
+      "name": "I20261220-0017",
+      "parentName": "I20261220-0017",
+      "priority": "1",
+      "owner": "WL",
+      "title": "14A: Polizeieinsatz",
+      "description": "Linie 14A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+      "descriptionHTML": "<p>Linie 14A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "14A: Polizeieinsatz",
+            "descriptionPlain": "Linie 14A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+            "descriptionHtml": "<p>Linie 14A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-20T16:02:00.000+0100",
+        "end": "2026-12-20T16:59:00.000+0100",
+        "resume": "2026-12-20T16:02:00.000+0100",
+        "created": "2026-12-20T16:02:00.000+0100",
+        "lastUpdate": "2026-12-20T16:49:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "14A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "14A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 414,
+          "lineName": "14A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 3,
       "alertCauseId": 255,
@@ -46,6 +92,46 @@
       ],
       "relatedStops": [
         293
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R17-0",
+      "parentName": "R17-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "time": {
+        "start": "2026-12-20T15:01:22.000+0100",
+        "end": "2026-12-20T22:30:00.000+0100"
+      },
+      "relatedStops": [
+        17
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R47-0",
+      "parentName": "R47-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "time": {
+        "start": "2026-12-20T15:01:22.000+0100",
+        "end": "2026-12-20T22:30:00.000+0100"
+      },
+      "relatedStops": [
+        47
       ]
     },
     {

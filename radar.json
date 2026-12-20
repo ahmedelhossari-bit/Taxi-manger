@@ -1,50 +1,49 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-20T15:56:58.777126+00:00",
+  "updated": "2026-12-20T19:56:09.418129+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 3,
-      "alertCause": "police activity",
-      "reasonId": 47,
-      "reasonName": "Polizeieinsatz",
-      "name": "I20261220-0017",
-      "parentName": "I20261220-0017",
+      "alertCauseId": 71,
+      "alertCause": "vehicle on the line",
+      "reasonId": 25,
+      "reasonName": "Falschparker",
+      "name": "I20261220-0028",
+      "parentName": "I20261220-0028",
       "priority": "1",
       "owner": "WL",
-      "title": "14A: Polizeieinsatz",
-      "description": "Linie 14A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-      "descriptionHTML": "<p>Linie 14A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>",
+      "title": "5: Falschparker",
+      "description": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Voraussichtliche Dauer: 21:15 Uhr. Grund: Falschparker im Bereich Kaiserstraße 26.",
+      "descriptionHTML": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Praterstern S U.<br></p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Falschparker im Bereich Kaiserstraße 26.</p>",
       "languages": [
         {
           "de": {
-            "title": "14A: Polizeieinsatz",
-            "descriptionPlain": "Linie 14A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
-            "descriptionHtml": "<p>Linie 14A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Polizeieinsatz.</p>"
+            "title": "5: Falschparker",
+            "descriptionPlain": "Linie 5: Fahrtbehinderung in Richtung Praterstern S U. Voraussichtliche Dauer: 21:15 Uhr. Grund: Falschparker im Bereich Kaiserstraße 26.",
+            "descriptionHtml": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Praterstern S U.<br></p><p>Voraussichtliche Dauer: 21:15 Uhr.</p><p>Grund: Falschparker im Bereich Kaiserstraße 26.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-20T16:02:00.000+0100",
-        "end": "2026-12-20T16:59:00.000+0100",
-        "resume": "2026-12-20T16:02:00.000+0100",
-        "created": "2026-12-20T16:02:00.000+0100",
-        "lastUpdate": "2026-12-20T16:49:00.000+0100"
+        "start": "2026-12-20T20:51:00.000+0100",
+        "created": "2026-12-20T20:52:00.000+0100",
+        "lastUpdate": "2026-12-20T20:52:00.000+0100"
       },
+      "location": "Kaiserstraße 26",
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "14A": "ptBusCity"
+          "5": "ptTram"
         }
       },
       "relatedLines": [
-        "14A"
+        "5"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 414,
-          "lineName": "14A",
-          "vehicleType": "ptBusCity"
+          "lineId": 105,
+          "lineName": "5",
+          "vehicleType": "ptTram"
         }
       ]
     },
@@ -100,6 +99,26 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
+      "name": "R47-0",
+      "parentName": "R47-0",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "time": {
+        "start": "2026-12-20T15:01:22.000+0100",
+        "end": "2026-12-20T22:30:00.000+0100"
+      },
+      "relatedStops": [
+        47
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
       "name": "R17-0",
       "parentName": "R17-0",
       "priority": "1",
@@ -120,18 +139,136 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R47-0",
-      "parentName": "R47-0",
+      "name": "R376-105",
+      "parentName": "R376-105",
       "priority": "1",
       "owner": "WL",
-      "title": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
-      "description": "Kein Halt\nbis 22:30 Uhr\nNo Stop\nuntil 10:30 PM",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
       "time": {
-        "start": "2026-12-20T15:01:22.000+0100",
-        "end": "2026-12-20T22:30:00.000+0100"
+        "start": "2026-12-20T20:51:24.000+0100",
+        "end": "2026-12-20T21:51:00.000+0100"
       },
+      "relatedLines": [
+        "5"
+      ],
       "relatedStops": [
-        47
+        376
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R374-105",
+      "parentName": "R374-105",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-20T20:51:24.000+0100",
+        "end": "2026-12-20T21:51:00.000+0100"
+      },
+      "relatedLines": [
+        "5"
+      ],
+      "relatedStops": [
+        374
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R367-105",
+      "parentName": "R367-105",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-20T20:51:24.000+0100",
+        "end": "2026-12-20T21:51:00.000+0100"
+      },
+      "relatedLines": [
+        "5"
+      ],
+      "relatedStops": [
+        367
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R375-105",
+      "parentName": "R375-105",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-20T20:51:24.000+0100",
+        "end": "2026-12-20T21:51:00.000+0100"
+      },
+      "relatedLines": [
+        "5"
+      ],
+      "relatedStops": [
+        375
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R377-105",
+      "parentName": "R377-105",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-20T20:51:27.000+0100",
+        "end": "2026-12-20T21:51:00.000+0100"
+      },
+      "relatedLines": [
+        "5"
+      ],
+      "relatedStops": [
+        377
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R379-105",
+      "parentName": "R379-105",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
+      "time": {
+        "start": "2026-12-20T20:51:27.000+0100",
+        "end": "2026-12-20T21:51:00.000+0100"
+      },
+      "relatedLines": [
+        "5"
+      ],
+      "relatedStops": [
+        379
       ]
     },
     {

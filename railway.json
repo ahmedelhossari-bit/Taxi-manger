@@ -1,13 +1,32 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-21T02:31:06.011423+00:00",
+  "updated": "2026-12-21T09:40:04.601738+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 68,
+      "alerts": [
+        {
+          "train": "REX 1 (Zug-Nr. 22324)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "11:00",
+          "expected": "11:14",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22324)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "11:02",
+          "expected": "11:15",
+          "delay": 13,
+          "cancelled": false
+        }
+      ],
+      "records": 85,
       "errors": []
     },
     {
@@ -15,15 +34,70 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 53,
+      "records": 79,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 97,
+      "alerts": [
+        {
+          "train": "REX 6 (Zug-Nr. 7613)",
+          "board": "ARR",
+          "direction": "Deutschkreutz Bahnhof",
+          "planned": "10:29",
+          "expected": "10:41",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7813)",
+          "board": "ARR",
+          "direction": "Eisenstadt Bahnhof",
+          "planned": "10:29",
+          "expected": "10:41",
+          "delay": 12,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22324)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "10:52",
+          "expected": "11:08",
+          "delay": 16,
+          "cancelled": false
+        },
+        {
+          "train": "REX 6 (Zug-Nr. 7613)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "10:31",
+          "expected": "10:41",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "REX 65 (Zug-Nr. 7813)",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "10:31",
+          "expected": "10:41",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22324)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "10:54",
+          "expected": "11:09",
+          "delay": 15,
+          "cancelled": false
+        }
+      ],
+      "records": 118,
       "errors": []
     },
     {
@@ -42,7 +116,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 15,
+      "records": 31,
       "errors": []
     }
   ]

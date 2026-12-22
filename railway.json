@@ -1,29 +1,104 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-22T01:43:36.189543+00:00",
+  "updated": "2026-12-22T07:58:41.995782+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 10,
+      "alerts": [
+        {
+          "train": "REX 1 (Zug-Nr. 22316)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "09:00",
+          "expected": "09:14",
+          "delay": 14,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22316)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "09:02",
+          "expected": "09:15",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "REX 8 (Zug-Nr. 2510)",
+          "board": "DEP",
+          "direction": "Bratislava hl.st.",
+          "planned": "09:14",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 84,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 1,
+      "alerts": [
+        {
+          "train": "REX 51 (Zug-Nr. 1615)",
+          "board": "ARR",
+          "direction": "St.Pölten Hbf",
+          "planned": "09:07",
+          "expected": "09:56",
+          "delay": 49,
+          "cancelled": false
+        }
+      ],
+      "records": 90,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 11,
+      "alerts": [
+        {
+          "train": "REX 1 (Zug-Nr. 22316)",
+          "board": "ARR",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "08:52",
+          "expected": "09:08",
+          "delay": 16,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 669",
+          "board": "ARR",
+          "direction": "Innsbruck Hbf",
+          "planned": "09:25",
+          "expected": "09:36",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "REX 1 (Zug-Nr. 22316)",
+          "board": "DEP",
+          "direction": "Breclav",
+          "planned": "08:54",
+          "expected": "09:09",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 669",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "09:27",
+          "expected": "09:37",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 124,
       "errors": []
     },
     {
@@ -42,7 +117,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 3,
+      "records": 32,
       "errors": []
     }
   ]

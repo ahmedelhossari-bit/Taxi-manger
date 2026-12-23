@@ -1,34 +1,128 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-23T15:15:52.272434+00:00",
+  "updated": "2026-12-23T20:47:42.677921+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 3,
+      "alertCause": "police activity",
+      "reasonId": 47,
+      "reasonName": "Polizeieinsatz",
+      "name": "I20261223-0031-F01",
+      "parentName": "I20261223-0031",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U4: Polizeieinsatz",
+      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U4: Polizeieinsatz",
+            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-23T20:09:00.000+0100",
+        "end": "2026-12-23T21:45:00.000+0100",
+        "resume": "2026-12-23T21:45:00.000+0100",
+        "created": "2026-12-23T20:13:00.000+0100",
+        "lastUpdate": "2026-12-23T21:45:00.000+0100"
+      },
+      "status": "resolved",
+      "attributes": {
+        "relatedLineTypes": {
+          "U4": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U4"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
+        }
+      ],
+      "relatedStops": [
+        4409
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261223-0033",
+      "parentName": "I20261223-0033",
+      "priority": "1",
+      "owner": "WL",
+      "title": "11A: Rettungseinsatz",
+      "description": "Linie 11A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+      "descriptionHTML": "<p>Linie 11A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "11A: Rettungseinsatz",
+            "descriptionPlain": "Linie 11A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Rettungseinsatz.",
+            "descriptionHtml": "<p>Linie 11A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Rettungseinsatz.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-23T21:03:00.000+0100",
+        "resume": "2026-12-23T21:03:00.000+0100",
+        "created": "2026-12-23T21:04:00.000+0100",
+        "lastUpdate": "2026-12-23T21:04:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "11A": "ptBusCity"
+        }
+      },
+      "relatedLines": [
+        "11A"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 411,
+          "lineName": "11A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 2,
       "alertCauseId": 53,
       "alertCause": "defective vehicle",
       "reasonId": 20,
       "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261223-0021-F01",
-      "parentName": "I20261223-0021",
+      "name": "I20261223-0034",
+      "parentName": "I20261223-0034",
       "priority": "1",
       "owner": "WL",
-      "title": "U2: Schadhaftes Fahrzeug",
-      "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "title": "U2: Verspätungen",
+      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
       "languages": [
         {
           "de": {
-            "title": "U2: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+            "title": "U2: Verspätungen",
+            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
+            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-23T15:20:00.000+0100",
-        "resume": "2026-12-23T15:55:00.000+0100",
-        "created": "2026-12-23T15:55:00.000+0100",
-        "lastUpdate": "2026-12-23T15:55:00.000+0100"
+        "start": "2026-12-23T21:18:00.000+0100",
+        "resume": "2026-12-23T21:18:00.000+0100",
+        "created": "2026-12-23T21:19:00.000+0100",
+        "lastUpdate": "2026-12-23T21:19:00.000+0100"
       },
       "status": "active",
       "attributes": {
@@ -47,194 +141,7 @@
         }
       ],
       "relatedStops": [
-        4211
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261223-0023",
-      "parentName": "I20261223-0023",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U4: Verspätungen",
-      "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U4: Verspätungen",
-            "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Schadhaftes Fahrzeug.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-23T16:03:00.000+0100",
-        "resume": "2026-12-23T16:03:00.000+0100",
-        "created": "2026-12-23T16:04:00.000+0100",
-        "lastUpdate": "2026-12-23T16:04:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U4": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U4"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 304,
-          "lineName": "U4",
-          "vehicleType": "ptMetro"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 3,
-      "alertCause": "police activity",
-      "reasonId": 47,
-      "reasonName": "Polizeieinsatz",
-      "name": "I20261223-0012-F01",
-      "parentName": "I20261223-0012",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U1: Polizeieinsatz",
-      "description": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U1: Polizeieinsatz",
-            "descriptionPlain": "Linie U1: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie U1: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-23T12:49:00.000+0100",
-        "resume": "2026-12-23T13:07:00.000+0100",
-        "created": "2026-12-23T13:07:00.000+0100",
-        "lastUpdate": "2026-12-23T13:07:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U1": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U1"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 301,
-          "lineName": "U1",
-          "vehicleType": "ptMetro"
-        }
-      ],
-      "relatedStops": [
-        4119
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261223-0019-F01",
-      "parentName": "I20261223-0019",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U6: Schadhaftes Fahrzeug",
-      "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U6: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-23T14:31:00.000+0100",
-        "resume": "2026-12-23T14:53:00.000+0100",
-        "created": "2026-12-23T14:53:00.000+0100",
-        "lastUpdate": "2026-12-23T14:53:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U6": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U6"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 306,
-          "lineName": "U6",
-          "vehicleType": "ptMetro"
-        }
-      ],
-      "relatedStops": [
-        4625
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 14,
-      "alertCause": "emergency medical services",
-      "reasonId": 9,
-      "reasonName": "Rettungseinsatz",
-      "name": "I20261223-0017-F01",
-      "parentName": "I20261223-0017",
-      "priority": "1",
-      "owner": "WL",
-      "title": "7A: Rettungseinsatz",
-      "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "7A: Rettungseinsatz",
-            "descriptionPlain": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-23T14:20:00.000+0100",
-        "resume": "2026-12-23T15:09:00.000+0100",
-        "created": "2026-12-23T15:09:00.000+0100",
-        "lastUpdate": "2026-12-23T15:09:00.000+0100"
-      },
-      "location": "Inzersdorfer Straße 74",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "7A": "ptBusCity"
-        }
-      },
-      "relatedLines": [
-        "7A"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 407,
-          "lineName": "7A",
-          "vehicleType": "ptBusCity"
-        }
+        4257
       ]
     },
     {
@@ -281,351 +188,6 @@
       ],
       "relatedStops": [
         293
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R398-106",
-      "parentName": "R398-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "description": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "time": {
-        "start": "2026-12-23T15:17:56.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        398
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R399-106",
-      "parentName": "R399-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "description": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "time": {
-        "start": "2026-12-23T15:17:56.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        399
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R400-106",
-      "parentName": "R400-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "description": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "time": {
-        "start": "2026-12-23T15:17:56.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        400
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R401-106",
-      "parentName": "R401-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "description": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "time": {
-        "start": "2026-12-23T15:17:56.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        401
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R402-106",
-      "parentName": "R402-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "description": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "time": {
-        "start": "2026-12-23T15:17:56.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        402
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R403-106",
-      "parentName": "R403-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "description": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "time": {
-        "start": "2026-12-23T15:17:56.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        403
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R404-106",
-      "parentName": "R404-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "description": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "time": {
-        "start": "2026-12-23T15:17:56.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        404
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R407-106",
-      "parentName": "R407-106",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "description": "Rettungseinsatz\nBetrieb nur bis Reumannplatz",
-      "time": {
-        "start": "2026-12-23T15:17:56.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "6"
-      ],
-      "relatedStops": [
-        407
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2260-111",
-      "parentName": "R2260-111",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "description": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "time": {
-        "start": "2026-12-23T15:18:24.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "11"
-      ],
-      "relatedStops": [
-        2260
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2259-111",
-      "parentName": "R2259-111",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "description": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "time": {
-        "start": "2026-12-23T15:18:24.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "11"
-      ],
-      "relatedStops": [
-        2259
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1931-111",
-      "parentName": "R1931-111",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "description": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "time": {
-        "start": "2026-12-23T15:18:25.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "11"
-      ],
-      "relatedStops": [
-        1931
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1933-111",
-      "parentName": "R1933-111",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "description": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "time": {
-        "start": "2026-12-23T15:18:25.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "11"
-      ],
-      "relatedStops": [
-        1933
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1932-111",
-      "parentName": "R1932-111",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "description": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "time": {
-        "start": "2026-12-23T15:18:25.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "11"
-      ],
-      "relatedStops": [
-        1932
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1930-111",
-      "parentName": "R1930-111",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "description": "Rettungseinsatz\nUmleitung ab Quellenplatz über Linien O und D",
-      "time": {
-        "start": "2026-12-23T15:18:25.000+0100",
-        "end": "2026-12-23T16:17:00.000+0100"
-      },
-      "relatedLines": [
-        "11"
-      ],
-      "relatedStops": [
-        1930
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R404-111",
-      "parentName": "R404-111",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2026-12-23T15:18:56.000+0100",
-        "end": "2026-12-23T16:18:00.000+0100"
-      },
-      "relatedLines": [
-        "11"
-      ],
-      "relatedStops": [
-        404
       ]
     },
     {

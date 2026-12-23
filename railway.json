@@ -1,13 +1,13 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-23T01:21:25.460594+00:00",
+  "updated": "2026-12-23T07:33:19.051453+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
       "alerts": [],
-      "records": 4,
+      "records": 84,
       "errors": []
     },
     {
@@ -15,15 +15,34 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 0,
+      "records": 88,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 4,
+      "alerts": [
+        {
+          "train": "IC 756",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "06:29",
+          "expected": "08:34",
+          "delay": 125,
+          "cancelled": false
+        },
+        {
+          "train": "IC 756",
+          "board": "DEP",
+          "direction": "Villach Hbf",
+          "planned": "06:31",
+          "expected": "08:34",
+          "delay": 123,
+          "cancelled": false
+        }
+      ],
+      "records": 127,
       "errors": []
     },
     {
@@ -42,7 +61,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 2,
+      "records": 33,
       "errors": []
     }
   ]

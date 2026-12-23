@@ -1,7 +1,145 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-23T01:28:26.349742+00:00",
+  "updated": "2026-12-23T07:46:45.596892+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261223-0002",
+      "parentName": "I20261223-0002",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U2: Verspätungen",
+      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U2: Verspätungen",
+            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-23T07:24:00.000+0100",
+        "resume": "2026-12-23T07:24:00.000+0100",
+        "created": "2026-12-23T07:25:00.000+0100",
+        "lastUpdate": "2026-12-23T07:25:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U2": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U2"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 302,
+          "lineName": "U2",
+          "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261223-0004",
+      "parentName": "I20261223-0004",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U4: Verspätungen",
+      "description": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+      "descriptionHTML": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U4: Verspätungen",
+            "descriptionPlain": "Linie U4: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+            "descriptionHtml": "<p><strong>Linie U4:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-23T08:32:00.000+0100",
+        "resume": "2026-12-23T08:32:00.000+0100",
+        "created": "2026-12-23T08:32:00.000+0100",
+        "lastUpdate": "2026-12-23T08:32:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U4": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U4"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 14,
+      "alertCause": "emergency medical services",
+      "reasonId": 9,
+      "reasonName": "Rettungseinsatz",
+      "name": "I20261223-0003-F01",
+      "parentName": "I20261223-0003",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U3: Rettungseinsatz",
+      "description": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U3: Rettungseinsatz",
+            "descriptionPlain": "Linie U3: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U3: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-23T08:06:00.000+0100",
+        "end": "2026-12-23T08:53:00.000+0100",
+        "created": "2026-12-23T08:14:00.000+0100",
+        "lastUpdate": "2026-12-23T08:34:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U3": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U3"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 303,
+          "lineName": "U3",
+          "vehicleType": "ptMetro"
+        }
+      ],
+      "relatedStops": [
+        4909
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 3,
       "alertCauseId": 255,
@@ -54,21 +192,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R407-506",
-      "parentName": "R407-506",
+      "name": "R714-407",
+      "parentName": "R714-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Bauarbeiten\nBusse halten Quellenstraße 189",
-      "description": "Bauarbeiten\nBusse halten Quellenstraße 189",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
       "time": {
-        "start": "2026-12-23T00:54:16.000+0100",
-        "end": "2026-12-23T05:04:00.000+0100"
+        "start": "2026-12-23T07:48:38.000+0100",
+        "end": "2026-12-23T08:48:00.000+0100"
       },
       "relatedLines": [
-        "N6"
+        "7A"
       ],
       "relatedStops": [
-        407
+        714
       ]
     },
     {
@@ -77,21 +215,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R402-506",
-      "parentName": "R402-506",
+      "name": "R715-407",
+      "parentName": "R715-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
-      "description": "Bauarbeiten \nBusse halten Neilreichgasse 20-22 ",
+      "title": "Fahrtbehinderung\nFalschparker",
+      "description": "Fahrtbehinderung\nFalschparker",
       "time": {
-        "start": "2026-12-23T00:55:16.000+0100",
-        "end": "2026-12-23T05:05:00.000+0100"
+        "start": "2026-12-23T07:48:38.000+0100",
+        "end": "2026-12-23T08:48:00.000+0100"
       },
       "relatedLines": [
-        "N6"
+        "7A"
       ],
       "relatedStops": [
-        402
+        715
       ]
     },
     {

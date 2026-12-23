@@ -1,21 +1,50 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-23T07:33:19.051453+00:00",
+  "updated": "2026-12-23T15:12:12.261974+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 84,
+      "alerts": [
+        {
+          "train": "RJX 65",
+          "board": "ARR",
+          "direction": "München Hbf",
+          "planned": "15:32",
+          "expected": "16:30",
+          "delay": 58,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 65",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "15:40",
+          "expected": "16:33",
+          "delay": 53,
+          "cancelled": false
+        }
+      ],
+      "records": 90,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 88,
+      "alerts": [
+        {
+          "train": "WB 965",
+          "board": "ARR",
+          "direction": "München Hbf Gl.5-10",
+          "planned": "15:52",
+          "expected": "16:25",
+          "delay": 33,
+          "cancelled": false
+        }
+      ],
+      "records": 85,
       "errors": []
     },
     {
@@ -24,25 +53,25 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "IC 756",
+          "train": "RJX 65",
           "board": "ARR",
-          "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "06:29",
-          "expected": "08:34",
-          "delay": 125,
+          "direction": "München Hbf",
+          "planned": "15:25",
+          "expected": "16:26",
+          "delay": 61,
           "cancelled": false
         },
         {
-          "train": "IC 756",
+          "train": "RJX 65",
           "board": "DEP",
-          "direction": "Villach Hbf",
-          "planned": "06:31",
-          "expected": "08:34",
-          "delay": 123,
+          "direction": "Budapest-Keleti",
+          "planned": "15:27",
+          "expected": "16:27",
+          "delay": 60,
           "cancelled": false
         }
       ],
-      "records": 127,
+      "records": 123,
       "errors": []
     },
     {

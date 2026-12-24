@@ -1,6 +1,6 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-24T00:58:32.826828+00:00",
+  "updated": "2026-12-24T07:19:44.493519+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
@@ -8,44 +8,94 @@
       "alertCause": "defective vehicle",
       "reasonId": 20,
       "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261224-0001",
-      "parentName": "I20261224-0001",
+      "name": "I20261224-0004-F01",
+      "parentName": "I20261224-0004",
       "priority": "1",
       "owner": "WL",
-      "title": "N60: Verspätungen",
-      "description": "Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
-      "descriptionHTML": "<p>Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>",
+      "title": "U6: Schadhaftes Fahrzeug",
+      "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "N60: Verspätungen",
-            "descriptionPlain": "Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. Grund: Schadhaftes Fahrzeug.",
-            "descriptionHtml": "<p>Derzeit kommt es bei der Linie N60 in beiden Richtungen zu unterschiedlichen Intervallen. <br><br>Grund: Schadhaftes Fahrzeug.</p>"
+            "title": "U6: Schadhaftes Fahrzeug",
+            "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-24T01:13:00.000+0100",
-        "end": "2026-12-24T03:26:00.000+0100",
-        "resume": "2026-12-24T01:13:00.000+0100",
-        "created": "2026-12-24T01:14:00.000+0100",
-        "lastUpdate": "2026-12-24T01:14:00.000+0100"
+        "start": "2026-12-24T07:16:00.000+0100",
+        "resume": "2026-12-24T07:22:00.000+0100",
+        "created": "2026-12-24T07:22:00.000+0100",
+        "lastUpdate": "2026-12-24T07:22:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "N60": "ptBusNight"
+          "U6": "ptMetro"
         }
       },
       "relatedLines": [
-        "N60"
+        "U6"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 560,
-          "lineName": "N60",
-          "vehicleType": "ptBusNight"
+          "lineId": 306,
+          "lineName": "U6",
+          "vehicleType": "ptMetro"
         }
+      ],
+      "relatedStops": [
+        4638
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261224-0005-F01",
+      "parentName": "I20261224-0005",
+      "priority": "1",
+      "owner": "WL",
+      "title": "52: Verkehrsunfall",
+      "description": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "52: Verkehrsunfall",
+            "descriptionPlain": "Linie 52: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 52: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-24T07:42:00.000+0100",
+        "resume": "2026-12-24T07:58:00.000+0100",
+        "created": "2026-12-24T07:58:00.000+0100",
+        "lastUpdate": "2026-12-24T07:58:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "52": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "52"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 152,
+          "lineName": "52",
+          "vehicleType": "ptTram"
+        }
+      ],
+      "relatedStops": [
+        1544
       ]
     },
     {

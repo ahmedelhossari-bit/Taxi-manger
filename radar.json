@@ -1,132 +1,82 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-25T14:46:32.196373+00:00",
+  "updated": "2026-12-25T20:16:51.348644+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261225-0007-F02",
-      "parentName": "I20261225-0007",
+      "alertCauseId": 3,
+      "alertCause": "police activity",
+      "reasonId": 47,
+      "reasonName": "Polizeieinsatz",
+      "name": "I20261225-0017",
+      "parentName": "I20261225-0017",
       "priority": "1",
       "owner": "WL",
-      "title": "27: Schadhaftes Fahrzeug",
-      "description": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "title": "24A: Polizeieinsatz",
+      "description": "Linie 24A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+      "descriptionHTML": "<p>Linie 24A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Polizeieinsatz.</p>",
       "languages": [
         {
           "de": {
-            "title": "27: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie 27: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 27: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+            "title": "24A: Polizeieinsatz",
+            "descriptionPlain": "Linie 24A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Polizeieinsatz.",
+            "descriptionHtml": "<p>Linie 24A:<br>Unregelmäßige Intervalle in beiden Richtungen.</p><p>Grund: Polizeieinsatz.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-25T14:09:00.000+0100",
-        "end": "2026-12-25T15:57:00.000+0100",
-        "created": "2026-12-25T14:29:00.000+0100",
-        "lastUpdate": "2026-12-25T14:51:00.000+0100"
+        "start": "2026-12-25T20:59:00.000+0100",
+        "resume": "2026-12-25T20:59:00.000+0100",
+        "created": "2026-12-25T21:01:00.000+0100",
+        "lastUpdate": "2026-12-25T21:01:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "27": "ptTram"
+          "24A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "27"
+        "24A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 127,
-          "lineName": "27",
-          "vehicleType": "ptTram"
+          "lineId": 424,
+          "lineName": "24A",
+          "vehicleType": "ptBusCity"
         }
-      ],
-      "relatedStops": [
-        3187
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 77,
-      "alertCause": "accident",
-      "reasonId": 13,
-      "reasonName": "Fremder Verkehrsunfall",
-      "name": "I20261225-0008-F01",
-      "parentName": "I20261225-0008",
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261225-0015-F01",
+      "parentName": "I20261225-0015",
       "priority": "1",
       "owner": "WL",
-      "title": "31: Fremder Verkehrsunfall",
-      "description": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "31: Fremder Verkehrsunfall",
-            "descriptionPlain": "Linie 31: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 31: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-25T14:16:00.000+0100",
-        "resume": "2026-12-25T14:59:00.000+0100",
-        "created": "2026-12-25T14:59:00.000+0100",
-        "lastUpdate": "2026-12-25T14:59:00.000+0100"
-      },
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "31": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "31"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 131,
-          "lineName": "31",
-          "vehicleType": "ptTram"
-        }
-      ],
-      "relatedStops": [
-        2170
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261225-0010-F01",
-      "parentName": "I20261225-0010",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U4: Schadhaftes Fahrzeug",
+      "title": "U4: Betriebsstörung",
       "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
       "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "U4: Schadhaftes Fahrzeug",
+            "title": "U4: Betriebsstörung",
             "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
             "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-25T14:30:00.000+0100",
-        "resume": "2026-12-25T15:16:00.000+0100",
-        "created": "2026-12-25T15:16:00.000+0100",
-        "lastUpdate": "2026-12-25T15:16:00.000+0100"
+        "start": "2026-12-25T20:09:00.000+0100",
+        "end": "2026-12-25T21:14:00.000+0100",
+        "resume": "2026-12-25T21:14:00.000+0100",
+        "created": "2026-12-25T20:11:00.000+0100",
+        "lastUpdate": "2026-12-25T21:14:00.000+0100"
       },
-      "status": "active",
+      "status": "resolved",
       "attributes": {
         "relatedLineTypes": {
           "U4": "ptMetro"
@@ -143,7 +93,7 @@
         }
       ],
       "relatedStops": [
-        4427
+        4433
       ]
     },
     {

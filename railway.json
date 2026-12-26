@@ -1,29 +1,149 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-26T11:24:20.228276+00:00",
+  "updated": "2026-12-26T16:55:43.920012+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 88,
+      "alerts": [
+        {
+          "train": "IC 649",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "17:03",
+          "expected": "18:05",
+          "delay": 62,
+          "cancelled": false
+        },
+        {
+          "train": "REX 8 (Zug-Nr. 2525)",
+          "board": "ARR",
+          "direction": "Bratislava hl.st.",
+          "planned": "17:46",
+          "expected": "18:48",
+          "delay": 62,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 165",
+          "board": "ARR",
+          "direction": "Zürich HB",
+          "planned": "18:32",
+          "expected": "18:42",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 67",
+          "board": "DEP",
+          "direction": "Miskolc-Tiszai",
+          "planned": "17:40",
+          "expected": "17:56",
+          "delay": 16,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 867",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "17:42",
+          "expected": "17:57",
+          "delay": 15,
+          "cancelled": false
+        },
+        {
+          "train": "IC 744",
+          "board": "DEP",
+          "direction": "Salzburg Hbf",
+          "planned": "17:57",
+          "expected": "18:10",
+          "delay": 13,
+          "cancelled": false
+        }
+      ],
+      "records": 94,
       "errors": []
     },
     {
       "name": "Wien Westbahnhof",
       "id": "8100003",
       "status": "OK",
-      "alerts": [],
-      "records": 82,
+      "alerts": [
+        {
+          "train": "WB 991",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "17:52",
+          "expected": "18:05",
+          "delay": 13,
+          "cancelled": false
+        }
+      ],
+      "records": 86,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 123,
+      "alerts": [
+        {
+          "train": "IC 649",
+          "board": "ARR",
+          "direction": "Salzburg Hbf",
+          "planned": "16:56",
+          "expected": "17:59",
+          "delay": 63,
+          "cancelled": false
+        },
+        {
+          "train": "IC 744",
+          "board": "ARR",
+          "direction": "Flughafen Wien Bahnhof",
+          "planned": "18:02",
+          "expected": "18:13",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 165",
+          "board": "ARR",
+          "direction": "Zürich HB",
+          "planned": "18:25",
+          "expected": "18:36",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "IC 649",
+          "board": "DEP",
+          "direction": "Flughafen Wien",
+          "planned": "16:58",
+          "expected": "18:00",
+          "delay": 62,
+          "cancelled": false
+        },
+        {
+          "train": "IC 744",
+          "board": "DEP",
+          "direction": "Salzburg Hbf",
+          "planned": "18:04",
+          "expected": "18:14",
+          "delay": 10,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 165",
+          "board": "DEP",
+          "direction": "Budapest-Keleti",
+          "planned": "18:27",
+          "expected": "18:37",
+          "delay": 10,
+          "cancelled": false
+        }
+      ],
+      "records": 128,
       "errors": []
     },
     {
@@ -41,7 +161,17 @@
       "name": "Flughafen Wien",
       "id": "1293001",
       "status": "OK",
-      "alerts": [],
+      "alerts": [
+        {
+          "train": "RJX 867",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "17:57",
+          "expected": "18:11",
+          "delay": 14,
+          "cancelled": false
+        }
+      ],
       "records": 32,
       "errors": []
     }

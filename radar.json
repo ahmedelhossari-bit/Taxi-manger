@@ -1,52 +1,99 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-26T13:35:27.799910+00:00",
+  "updated": "2026-12-26T18:24:32.612397+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20261226-0016",
-      "parentName": "I20261226-0016",
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20261226-0022-F01",
+      "parentName": "I20261226-0022",
       "priority": "1",
       "owner": "WL",
-      "title": "5: Schadhaftes Fahrzeug",
-      "description": "Linie 5: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 15:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Rauscherstraße.",
-      "descriptionHTML": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Rauscherstraße.</p>",
+      "title": "49: Verkehrsunfall",
+      "description": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "5: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Linie 5: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 15:00 Uhr. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Rauscherstraße.",
-            "descriptionHtml": "<p><strong>Linie 5:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 15:00 Uhr.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Rauscherstraße.</p>"
+            "title": "49: Verkehrsunfall",
+            "descriptionPlain": "Linie 49: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 49: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-26T14:29:00.000+0100",
-        "created": "2026-12-26T14:29:00.000+0100",
-        "lastUpdate": "2026-12-26T14:29:00.000+0100"
+        "start": "2026-12-26T18:10:00.000+0100",
+        "end": "2026-12-26T19:25:00.000+0100",
+        "created": "2026-12-26T18:39:00.000+0100",
+        "lastUpdate": "2026-12-26T19:05:00.000+0100"
+      },
+      "location": "Hütteldorfer Straße",
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "49": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 149,
+          "lineName": "49",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 13,
+      "reasonName": "Fremder Verkehrsunfall",
+      "name": "I20261226-0024-F01",
+      "parentName": "I20261226-0024",
+      "priority": "1",
+      "owner": "WL",
+      "title": "15A: Fremder Verkehrsunfall",
+      "description": "Linie 15A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 15A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "15A: Fremder Verkehrsunfall",
+            "descriptionPlain": "Linie 15A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 15A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-26T19:15:00.000+0100",
+        "resume": "2026-12-26T19:18:00.000+0100",
+        "created": "2026-12-26T19:18:00.000+0100",
+        "lastUpdate": "2026-12-26T19:18:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "5": "ptTram"
+          "15A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "5"
+        "15A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 105,
-          "lineName": "5",
-          "vehicleType": "ptTram"
+          "lineId": 415,
+          "lineName": "15A",
+          "vehicleType": "ptBusCity"
         }
       ],
       "relatedStops": [
-        349
+        785
       ]
     },
     {
@@ -101,21 +148,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R350-105",
-      "parentName": "R350-105",
+      "name": "R1473-149",
+      "parentName": "R1473-149",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
+      "description": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
       "time": {
-        "start": "2026-12-26T14:31:17.000+0100",
-        "end": "2026-12-26T15:30:00.000+0100"
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T20:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "49"
       ],
       "relatedStops": [
-        350
+        1473
       ]
     },
     {
@@ -124,21 +171,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R351-105",
-      "parentName": "R351-105",
+      "name": "R1474-149",
+      "parentName": "R1474-149",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
+      "description": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
       "time": {
-        "start": "2026-12-26T14:31:17.000+0100",
-        "end": "2026-12-26T15:30:00.000+0100"
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T20:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "49"
       ],
       "relatedStops": [
-        351
+        1474
       ]
     },
     {
@@ -147,21 +194,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R352-105",
-      "parentName": "R352-105",
+      "name": "R1475-149",
+      "parentName": "R1475-149",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
+      "description": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
       "time": {
-        "start": "2026-12-26T14:31:17.000+0100",
-        "end": "2026-12-26T15:30:00.000+0100"
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T20:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "49"
       ],
       "relatedStops": [
-        352
+        1475
       ]
     },
     {
@@ -170,21 +217,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R354-105",
-      "parentName": "R354-105",
+      "name": "R1476-149",
+      "parentName": "R1476-149",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
+      "description": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
       "time": {
-        "start": "2026-12-26T14:31:17.000+0100",
-        "end": "2026-12-26T15:30:00.000+0100"
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T20:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "49"
       ],
       "relatedStops": [
-        354
+        1476
       ]
     },
     {
@@ -193,21 +240,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R355-105",
-      "parentName": "R355-105",
+      "name": "R1472-149",
+      "parentName": "R1472-149",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
+      "description": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
       "time": {
-        "start": "2026-12-26T14:31:17.000+0100",
-        "end": "2026-12-26T15:30:00.000+0100"
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T20:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "49"
       ],
       "relatedStops": [
-        355
+        1472
       ]
     },
     {
@@ -216,21 +263,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R353-105",
-      "parentName": "R353-105",
+      "name": "R1487-149",
+      "parentName": "R1487-149",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
       "time": {
-        "start": "2026-12-26T14:31:17.000+0100",
-        "end": "2026-12-26T15:30:00.000+0100"
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T22:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "49"
       ],
       "relatedStops": [
-        353
+        1487
       ]
     },
     {
@@ -239,21 +286,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R349-105",
-      "parentName": "R349-105",
+      "name": "R1480-149",
+      "parentName": "R1480-149",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
       "time": {
-        "start": "2026-12-26T14:31:17.000+0100",
-        "end": "2026-12-26T15:30:00.000+0100"
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T22:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "49"
       ],
       "relatedStops": [
-        349
+        1480
       ]
     },
     {
@@ -262,21 +309,504 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R211-105",
-      "parentName": "R211-105",
+      "name": "R1479-149",
+      "parentName": "R1479-149",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug",
-      "description": "Fahrtbehinderung\nSchadhafter Zug",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
       "time": {
-        "start": "2026-12-26T14:31:18.000+0100",
-        "end": "2026-12-26T15:30:00.000+0100"
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T22:30:00.000+0100"
       },
       "relatedLines": [
-        "5"
+        "49"
       ],
       "relatedStops": [
-        211
+        1479
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1478-149",
+      "parentName": "R1478-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T22:30:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1478
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1477-149",
+      "parentName": "R1477-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:11:38.000+0100",
+        "end": "2026-12-26T22:30:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1477
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R3375-149",
+      "parentName": "R3375-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:13:43.000+0100",
+        "end": "2026-12-26T23:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        3375
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1458-149",
+      "parentName": "R1458-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:14:08.000+0100",
+        "end": "2026-12-26T23:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1458
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1452-149",
+      "parentName": "R1452-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:14:08.000+0100",
+        "end": "2026-12-26T23:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1452
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1453-149",
+      "parentName": "R1453-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:14:08.000+0100",
+        "end": "2026-12-26T23:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1453
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1454-149",
+      "parentName": "R1454-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:14:08.000+0100",
+        "end": "2026-12-26T23:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1454
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1455-149",
+      "parentName": "R1455-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:14:08.000+0100",
+        "end": "2026-12-26T23:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1455
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1456-149",
+      "parentName": "R1456-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T18:14:08.000+0100",
+        "end": "2026-12-26T23:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1456
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1471-149",
+      "parentName": "R1471-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
+      "description": "Fremdunfall\nBetrieb ab Urban-Loritz-Platz",
+      "time": {
+        "start": "2026-12-26T18:28:40.000+0100",
+        "end": "2026-12-26T20:30:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1471
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1449-149",
+      "parentName": "R1449-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Breitensee",
+      "description": "Fremdunfall\nBetrieb ab Breitensee",
+      "time": {
+        "start": "2026-12-26T18:28:40.000+0100",
+        "end": "2026-12-26T22:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1449
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1448-149",
+      "parentName": "R1448-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Breitensee",
+      "description": "Fremdunfall\nBetrieb ab Breitensee",
+      "time": {
+        "start": "2026-12-26T18:28:40.000+0100",
+        "end": "2026-12-26T22:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1448
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1447-149",
+      "parentName": "R1447-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Breitensee",
+      "description": "Fremdunfall\nBetrieb ab Breitensee",
+      "time": {
+        "start": "2026-12-26T18:28:40.000+0100",
+        "end": "2026-12-26T22:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1447
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1446-149",
+      "parentName": "R1446-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Breitensee",
+      "description": "Fremdunfall\nBetrieb ab Breitensee",
+      "time": {
+        "start": "2026-12-26T18:28:40.000+0100",
+        "end": "2026-12-26T22:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1446
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1445-149",
+      "parentName": "R1445-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Breitensee",
+      "description": "Fremdunfall\nBetrieb ab Breitensee",
+      "time": {
+        "start": "2026-12-26T18:28:40.000+0100",
+        "end": "2026-12-26T22:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1445
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1450-149",
+      "parentName": "R1450-149",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fremdunfall\nBetrieb ab Breitensee",
+      "description": "Fremdunfall\nBetrieb ab Breitensee",
+      "time": {
+        "start": "2026-12-26T18:28:40.000+0100",
+        "end": "2026-12-26T22:00:00.000+0100"
+      },
+      "relatedLines": [
+        "49"
+      ],
+      "relatedStops": [
+        1450
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R785-415",
+      "parentName": "R785-415",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T19:17:48.000+0100",
+        "end": "2026-12-26T20:17:00.000+0100"
+      },
+      "relatedLines": [
+        "15A"
+      ],
+      "relatedStops": [
+        785
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R786-415",
+      "parentName": "R786-415",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T19:17:48.000+0100",
+        "end": "2026-12-26T20:17:00.000+0100"
+      },
+      "relatedLines": [
+        "15A"
+      ],
+      "relatedStops": [
+        786
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R787-415",
+      "parentName": "R787-415",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T19:17:48.000+0100",
+        "end": "2026-12-26T20:17:00.000+0100"
+      },
+      "relatedLines": [
+        "15A"
+      ],
+      "relatedStops": [
+        787
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R788-415",
+      "parentName": "R788-415",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T19:17:48.000+0100",
+        "end": "2026-12-26T20:17:00.000+0100"
+      },
+      "relatedLines": [
+        "15A"
+      ],
+      "relatedStops": [
+        788
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R789-415",
+      "parentName": "R789-415",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "description": "Fahrtbehinderung\nFremder Verkehrsunfall",
+      "time": {
+        "start": "2026-12-26T19:17:48.000+0100",
+        "end": "2026-12-26T20:17:00.000+0100"
+      },
+      "relatedLines": [
+        "15A"
+      ],
+      "relatedStops": [
+        789
       ]
     },
     {

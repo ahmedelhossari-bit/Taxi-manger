@@ -1,52 +1,53 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-27T15:02:13.253618+00:00",
+  "updated": "2026-12-27T19:40:20.409393+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 3,
-      "alertCause": "police activity",
-      "reasonId": 47,
-      "reasonName": "Polizeieinsatz",
-      "name": "I20261227-0019",
-      "parentName": "I20261227-0019",
+      "alertCauseId": 137,
+      "alertCause": "miscellaneous",
+      "reasonId": 14,
+      "reasonName": "Betriebsstörung",
+      "name": "I20261227-0025-F01",
+      "parentName": "I20261227-0025",
       "priority": "1",
       "owner": "WL",
-      "title": "60: Polizeieinsatz",
-      "description": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 16:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gloriettegasse.",
-      "descriptionHTML": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gloriettegasse.</p>",
+      "title": "U4: Betriebsstörung",
+      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "60: Polizeieinsatz",
-            "descriptionPlain": "Linie 60: Fahrtbehinderung in Richtung Westbahnhof S U. Voraussichtliche Dauer: 16:15 Uhr. Grund: Polizeieinsatz im Haltestellenbereich Gloriettegasse.",
-            "descriptionHtml": "<p><strong>Linie 60:</strong><br>Fahrtbehinderung in Richtung Westbahnhof S U.<br></p><p>Voraussichtliche Dauer: 16:15 Uhr.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Gloriettegasse.</p>"
+            "title": "U4: Betriebsstörung",
+            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-27T15:50:00.000+0100",
-        "created": "2026-12-27T15:51:00.000+0100",
-        "lastUpdate": "2026-12-27T15:51:00.000+0100"
+        "start": "2026-12-27T18:57:00.000+0100",
+        "resume": "2026-12-27T19:19:00.000+0100",
+        "created": "2026-12-27T19:19:00.000+0100",
+        "lastUpdate": "2026-12-27T19:19:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "60": "ptTram"
+          "U4": "ptMetro"
         }
       },
       "relatedLines": [
-        "60"
+        "U4"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 160,
-          "lineName": "60",
-          "vehicleType": "ptTram"
+          "lineId": 304,
+          "lineName": "U4",
+          "vehicleType": "ptMetro"
         }
       ],
       "relatedStops": [
-        1611
+        4425
       ]
     },
     {
@@ -101,21 +102,18 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R577-160",
-      "parentName": "R577-160",
+      "name": "R2299-0",
+      "parentName": "R2299-0",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "title": "Fahrtbehinderung\nSchadhafter Zug\n\n",
+      "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
       "time": {
-        "start": "2026-12-27T15:53:05.000+0100",
-        "end": "2026-12-27T16:52:00.000+0100"
+        "start": "2026-12-27T17:22:47.000+0100",
+        "end": "2026-12-27T21:30:00.000+0100"
       },
-      "relatedLines": [
-        "60"
-      ],
       "relatedStops": [
-        577
+        2299
       ]
     },
     {
@@ -124,90 +122,18 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R574-160",
-      "parentName": "R574-160",
+      "name": "R4732-0",
+      "parentName": "R4732-0",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "title": "Fahrtbehinderung\nSchadhafter Zug\n\n",
+      "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
       "time": {
-        "start": "2026-12-27T15:53:05.000+0100",
-        "end": "2026-12-27T16:52:00.000+0100"
+        "start": "2026-12-27T17:22:48.000+0100",
+        "end": "2026-12-27T21:30:00.000+0100"
       },
-      "relatedLines": [
-        "60"
-      ],
       "relatedStops": [
-        574
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1559-160",
-      "parentName": "R1559-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-      "time": {
-        "start": "2026-12-27T15:53:06.000+0100",
-        "end": "2026-12-27T16:52:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1559
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1638-160",
-      "parentName": "R1638-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-      "time": {
-        "start": "2026-12-27T15:53:06.000+0100",
-        "end": "2026-12-27T16:52:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1638
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R1639-160",
-      "parentName": "R1639-160",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
-      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
-      "time": {
-        "start": "2026-12-27T15:53:06.000+0100",
-        "end": "2026-12-27T16:52:00.000+0100"
-      },
-      "relatedLines": [
-        "60"
-      ],
-      "relatedStops": [
-        1639
+        4732
       ]
     },
     {

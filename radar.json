@@ -1,6 +1,6 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-27T19:40:20.409393+00:00",
+  "updated": "2026-12-27T23:18:37.270570+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
@@ -8,46 +8,44 @@
       "alertCause": "miscellaneous",
       "reasonId": 14,
       "reasonName": "Betriebsstörung",
-      "name": "I20261227-0025-F01",
-      "parentName": "I20261227-0025",
+      "name": "I20261227-0030",
+      "parentName": "I20261227-0030",
       "priority": "1",
       "owner": "WL",
-      "title": "U4: Betriebsstörung",
-      "description": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "title": "U6: Betriebsstörung",
+      "description": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+      "descriptionHTML": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>",
       "languages": [
         {
           "de": {
-            "title": "U4: Betriebsstörung",
-            "descriptionPlain": "Linie U4: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie U4: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+            "title": "U6: Betriebsstörung",
+            "descriptionPlain": "Linie U6: Unregelmäßige Intervalle in beiden Richtungen. Grund: Betriebsstörung.",
+            "descriptionHtml": "<p><strong>Linie U6:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br> <br><br>Grund: Betriebsstörung.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-27T18:57:00.000+0100",
-        "resume": "2026-12-27T19:19:00.000+0100",
-        "created": "2026-12-27T19:19:00.000+0100",
-        "lastUpdate": "2026-12-27T19:19:00.000+0100"
+        "start": "2026-12-27T23:49:00.000+0100",
+        "end": "2026-12-28T01:00:00.000+0100",
+        "resume": "2026-12-27T23:49:00.000+0100",
+        "created": "2026-12-27T23:50:00.000+0100",
+        "lastUpdate": "2026-12-27T23:50:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "U4": "ptMetro"
+          "U6": "ptMetro"
         }
       },
       "relatedLines": [
-        "U4"
+        "U6"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 304,
-          "lineName": "U4",
+          "lineId": 306,
+          "lineName": "U6",
           "vehicleType": "ptMetro"
         }
-      ],
-      "relatedStops": [
-        4425
       ]
     },
     {
@@ -64,7 +62,7 @@
       "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
       "time": {
         "start": "2026-12-25T00:00:23.000+0100",
-        "end": "2026-12-27T23:59:59.000+0100"
+        "end": "2026-12-28T23:59:59.000+0100"
       },
       "relatedLines": [
         "74A"
@@ -87,53 +85,13 @@
       "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
       "time": {
         "start": "2026-12-25T00:00:24.000+0100",
-        "end": "2026-12-27T23:59:59.000+0100"
+        "end": "2026-12-28T23:59:59.000+0100"
       },
       "relatedLines": [
         "80A"
       ],
       "relatedStops": [
         3886
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2299-0",
-      "parentName": "R2299-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-      "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-      "time": {
-        "start": "2026-12-27T17:22:47.000+0100",
-        "end": "2026-12-27T21:30:00.000+0100"
-      },
-      "relatedStops": [
-        2299
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R4732-0",
-      "parentName": "R4732-0",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-      "description": "Fahrtbehinderung\nSchadhafter Zug\n\n",
-      "time": {
-        "start": "2026-12-27T17:22:48.000+0100",
-        "end": "2026-12-27T21:30:00.000+0100"
-      },
-      "relatedStops": [
-        4732
       ]
     },
     {

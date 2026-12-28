@@ -1,13 +1,13 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-27T22:12:29.180021+00:00",
+  "updated": "2026-12-28T02:09:37.936236+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
       "alerts": [],
-      "records": 104,
+      "records": 31,
       "errors": []
     },
     {
@@ -15,15 +15,25 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 82,
+      "records": 21,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 128,
+      "alerts": [
+        {
+          "train": "REX 1 (Zug-Nr. 22303)",
+          "board": "DEP",
+          "direction": "Wr.Neustadt Hbf",
+          "planned": "05:07",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 57,
       "errors": []
     },
     {
@@ -42,7 +52,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 27,
+      "records": 10,
       "errors": []
     }
   ]

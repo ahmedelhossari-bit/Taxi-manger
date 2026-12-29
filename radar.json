@@ -1,7 +1,104 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-29T03:59:49.749870+00:00",
+  "updated": "2026-12-29T12:20:52.342761+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 67,
+      "alertCause": "roadway damage",
+      "reasonId": 28,
+      "reasonName": "Gleisschaden",
+      "name": "I20261229-0007-F02",
+      "parentName": "I20261229-0007",
+      "priority": "1",
+      "owner": "WL",
+      "title": "11: Gleisschaden",
+      "description": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "11: Gleisschaden",
+            "descriptionPlain": "Linie 11: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 11: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-29T11:51:00.000+0100",
+        "end": "2026-12-29T13:19:00.000+0100",
+        "resume": "2026-12-29T13:19:00.000+0100",
+        "created": "2026-12-29T12:33:00.000+0100",
+        "lastUpdate": "2026-12-29T13:19:00.000+0100"
+      },
+      "status": "resolved",
+      "attributes": {
+        "relatedLineTypes": {
+          "11": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 111,
+          "lineName": "11",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 67,
+      "alertCause": "roadway damage",
+      "reasonId": 28,
+      "reasonName": "Gleisschaden",
+      "name": "I20261229-0010",
+      "parentName": "I20261229-0010",
+      "priority": "1",
+      "owner": "WL",
+      "title": "O, 11: Gleisschaden",
+      "description": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Voraussichtliche Dauer: 14:15 Uhr. Grund: Gleisschaden.",
+      "descriptionHTML": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz.<br>Linie O:<br>Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz.<br>Weiterfahrt bis Reumannplatz U.</p><p>Voraussichtliche Dauer: 14:15 Uhr.</p><p>Grund: Gleisschaden.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "O, 11: Gleisschaden",
+            "descriptionPlain": "Linie 11: Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz. Linie O: Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz. Weiterfahrt bis Reumannplatz U. Voraussichtliche Dauer: 14:15 Uhr. Grund: Gleisschaden.",
+            "descriptionHtml": "<p><strong>Linie 11:</strong><br>Betrieb nur zwischen Kaiserebersdorf, Zinnergasse und Quellenplatz.<br>Linie O:<br>Betrieb nur zwischen Bruno-Marek-Allee und Quellenplatz.<br>Weiterfahrt bis Reumannplatz U.</p><p>Voraussichtliche Dauer: 14:15 Uhr.</p><p>Grund: Gleisschaden.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-29T13:19:00.000+0100",
+        "created": "2026-12-29T13:19:00.000+0100",
+        "lastUpdate": "2026-12-29T13:19:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "11": "ptTram",
+          "O": "ptTram"
+        }
+      },
+      "relatedLines": [
+        "11",
+        "O"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 111,
+          "lineName": "11",
+          "vehicleType": "ptTram"
+        },
+        {
+          "lineId": 170,
+          "lineName": "O",
+          "vehicleType": "ptTram"
+        }
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 3,
       "alertCauseId": 255,
@@ -46,6 +143,512 @@
       ],
       "relatedStops": [
         3886
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R423-111",
+      "parentName": "R423-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-29T11:52:29.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        423
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2254-111",
+      "parentName": "R2254-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-29T11:52:30.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        2254
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1925-111",
+      "parentName": "R1925-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-29T11:52:31.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        1925
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1926-111",
+      "parentName": "R1926-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-29T11:52:31.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        1926
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2244-111",
+      "parentName": "R2244-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:00.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        2244
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2258-111",
+      "parentName": "R2258-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:00.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        2258
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2259-111",
+      "parentName": "R2259-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:00.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        2259
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2260-111",
+      "parentName": "R2260-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:00.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        2260
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2232-111",
+      "parentName": "R2232-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:00.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        2232
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R2231-111",
+      "parentName": "R2231-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:00.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        2231
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1931-111",
+      "parentName": "R1931-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:01.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        1931
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1930-111",
+      "parentName": "R1930-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:01.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        1930
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1932-111",
+      "parentName": "R1932-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:53:01.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        1932
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1933-111",
+      "parentName": "R1933-111",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nZüge halten bei Li. 6 Ri. Geiereckstraße",
+      "description": "Gleisschaden\nZüge halten bei Li. 6 Ri. Geiereckstraße",
+      "time": {
+        "start": "2026-12-29T11:53:31.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "11"
+      ],
+      "relatedStops": [
+        1933
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R343-170",
+      "parentName": "R343-170",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-29T11:54:28.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedStops": [
+        343
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1926-170",
+      "parentName": "R1926-170",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-29T11:54:31.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedStops": [
+        1926
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1925-170",
+      "parentName": "R1925-170",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nGleisschaden",
+      "description": "Fahrtbehinderung\nGleisschaden",
+      "time": {
+        "start": "2026-12-29T11:54:31.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedStops": [
+        1925
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R299-170",
+      "parentName": "R299-170",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:54:58.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedStops": [
+        299
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1930-170",
+      "parentName": "R1930-170",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:55:01.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedStops": [
+        1930
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1931-170",
+      "parentName": "R1931-170",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:55:01.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedStops": [
+        1931
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1932-170",
+      "parentName": "R1932-170",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "description": "Gleisschaden\nBetrieb ab Quellenplatz",
+      "time": {
+        "start": "2026-12-29T11:55:01.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedStops": [
+        1932
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1933-170",
+      "parentName": "R1933-170",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Gleisschaden\nZüge halten bei Li. 6 Richtung Burggasse, Stadthalle U",
+      "description": "Gleisschaden\nZüge halten bei Li. 6 Richtung Burggasse, Stadthalle U",
+      "time": {
+        "start": "2026-12-29T11:56:01.000+0100",
+        "end": "2026-12-29T23:45:00.000+0100"
+      },
+      "relatedLines": [
+        "O"
+      ],
+      "relatedStops": [
+        1933
       ]
     },
     {

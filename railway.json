@@ -1,13 +1,23 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-28T20:22:16.820427+00:00",
+  "updated": "2026-12-29T03:06:48.219479+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 83,
+      "alerts": [
+        {
+          "train": "REX 3 (Zug-Nr. 22203)",
+          "board": "DEP",
+          "direction": "Felixdorf",
+          "planned": "05:09",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 96,
       "errors": []
     },
     {
@@ -15,15 +25,34 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 72,
+      "records": 63,
       "errors": []
     },
     {
       "name": "Wien Meidling",
       "id": "8100514",
       "status": "OK",
-      "alerts": [],
-      "records": 124,
+      "alerts": [
+        {
+          "train": "REX 3 (Zug-Nr. 22203)",
+          "board": "ARR",
+          "direction": "Wien Hbf (Bahnsteige 3-12)",
+          "planned": "05:14",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        },
+        {
+          "train": "REX 3 (Zug-Nr. 22203)",
+          "board": "DEP",
+          "direction": "Felixdorf",
+          "planned": "05:15",
+          "expected": null,
+          "delay": null,
+          "cancelled": true
+        }
+      ],
+      "records": 133,
       "errors": []
     },
     {
@@ -42,7 +71,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 32,
+      "records": 21,
       "errors": []
     }
   ]

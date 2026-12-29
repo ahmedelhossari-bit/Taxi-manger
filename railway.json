@@ -1,6 +1,6 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-29T03:06:48.219479+00:00",
+  "updated": "2026-12-29T10:52:44.974190+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
@@ -8,16 +8,34 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 3 (Zug-Nr. 22203)",
+          "train": "NJ 40421",
+          "board": "ARR",
+          "direction": "Amsterdam Centraal",
+          "planned": "09:18",
+          "expected": "11:53",
+          "delay": 155,
+          "cancelled": false
+        },
+        {
+          "train": "NJ 491",
+          "board": "ARR",
+          "direction": "Hamburg-Altona",
+          "planned": "09:18",
+          "expected": "11:53",
+          "delay": 155,
+          "cancelled": false
+        },
+        {
+          "train": "ICE 26",
           "board": "DEP",
-          "direction": "Felixdorf",
-          "planned": "05:09",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Münster(Westf)Hbf",
+          "planned": "11:13",
+          "expected": "12:03",
+          "delay": 50,
+          "cancelled": false
         }
       ],
-      "records": 96,
+      "records": 86,
       "errors": []
     },
     {
@@ -25,7 +43,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 63,
+      "records": 87,
       "errors": []
     },
     {
@@ -34,25 +52,43 @@
       "status": "OK",
       "alerts": [
         {
-          "train": "REX 3 (Zug-Nr. 22203)",
+          "train": "ICE 26",
           "board": "ARR",
           "direction": "Wien Hbf (Bahnsteige 3-12)",
-          "planned": "05:14",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "planned": "11:18",
+          "expected": "12:06",
+          "delay": 48,
+          "cancelled": false
         },
         {
-          "train": "REX 3 (Zug-Nr. 22203)",
+          "train": "RJX 765",
+          "board": "ARR",
+          "direction": "Bregenz Bahnhof",
+          "planned": "12:25",
+          "expected": "12:38",
+          "delay": 13,
+          "cancelled": false
+        },
+        {
+          "train": "ICE 26",
           "board": "DEP",
-          "direction": "Felixdorf",
-          "planned": "05:15",
-          "expected": null,
-          "delay": null,
-          "cancelled": true
+          "direction": "Münster(Westf)Hbf",
+          "planned": "11:20",
+          "expected": "12:07",
+          "delay": 47,
+          "cancelled": false
+        },
+        {
+          "train": "RJX 765",
+          "board": "DEP",
+          "direction": "Wien Hbf",
+          "planned": "12:27",
+          "expected": "12:39",
+          "delay": 12,
+          "cancelled": false
         }
       ],
-      "records": 133,
+      "records": 125,
       "errors": []
     },
     {
@@ -71,7 +107,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 21,
+      "records": 32,
       "errors": []
     }
   ]

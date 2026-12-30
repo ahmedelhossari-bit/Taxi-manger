@@ -1,13 +1,41 @@
 {
   "source": "OEBB SCOTTY",
-  "updated": "2026-12-30T04:35:32.359051+00:00",
+  "updated": "2026-12-30T12:17:19.616225+00:00",
   "stations": [
     {
       "name": "Wien Hauptbahnhof",
       "id": "8103000",
       "status": "OK",
-      "alerts": [],
-      "records": 95,
+      "alerts": [
+        {
+          "train": "ICE 21",
+          "board": "ARR",
+          "direction": "Frankfurt(Main)Hbf",
+          "planned": "12:48",
+          "expected": "13:18",
+          "delay": 30,
+          "cancelled": false
+        },
+        {
+          "train": "REX 64 (Zug-Nr. 2634)",
+          "board": "ARR",
+          "direction": "Eisenstadt Bahnhof",
+          "planned": "13:42",
+          "expected": "13:53",
+          "delay": 11,
+          "cancelled": false
+        },
+        {
+          "train": "REX 63 (Zug-Nr. 7934)",
+          "board": "ARR",
+          "direction": "Pamhagen Bahnhof",
+          "planned": "13:42",
+          "expected": "13:53",
+          "delay": 11,
+          "cancelled": false
+        }
+      ],
+      "records": 87,
       "errors": []
     },
     {
@@ -15,7 +43,7 @@
       "id": "8100003",
       "status": "OK",
       "alerts": [],
-      "records": 72,
+      "records": 91,
       "errors": []
     },
     {
@@ -23,7 +51,7 @@
       "id": "8100514",
       "status": "OK",
       "alerts": [],
-      "records": 133,
+      "records": 130,
       "errors": []
     },
     {
@@ -42,7 +70,7 @@
       "id": "1293001",
       "status": "OK",
       "alerts": [],
-      "records": 31,
+      "records": 32,
       "errors": []
     }
   ]

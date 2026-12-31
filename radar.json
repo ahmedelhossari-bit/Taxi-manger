@@ -1,7 +1,56 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-30T22:23:56.329959+00:00",
+  "updated": "2026-12-31T02:57:16.494450+00:00",
   "events": [
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 3,
+      "alertCause": "police activity",
+      "reasonId": 47,
+      "reasonName": "Polizeieinsatz",
+      "name": "I20261231-0001-F01",
+      "parentName": "I20261231-0001",
+      "priority": "1",
+      "owner": "WL",
+      "title": "N71: Polizeieinsatz",
+      "description": "Linie N71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie N71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "N71: Polizeieinsatz",
+            "descriptionPlain": "Linie N71: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie N71: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2026-12-31T02:35:00.000+0100",
+        "end": "2026-12-31T03:56:00.000+0100",
+        "resume": "2026-12-31T03:56:00.000+0100",
+        "created": "2026-12-31T02:39:00.000+0100",
+        "lastUpdate": "2026-12-31T03:56:00.000+0100"
+      },
+      "status": "resolved",
+      "attributes": {
+        "relatedLineTypes": {
+          "N71": "ptBusNight"
+        }
+      },
+      "relatedLines": [
+        "N71"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 571,
+          "lineName": "N71",
+          "vehicleType": "ptBusNight"
+        }
+      ],
+      "relatedStops": [
+        5605
+      ]
+    },
     {
       "refTrafficInfoCategoryId": 3,
       "alertCauseId": 255,
@@ -16,7 +65,7 @@
       "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
       "time": {
         "start": "2026-12-30T00:00:13.000+0100",
-        "end": "2026-12-30T23:59:59.000+0100"
+        "end": "2026-12-31T23:59:59.000+0100"
       },
       "relatedLines": [
         "74A"
@@ -39,7 +88,7 @@
       "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
       "time": {
         "start": "2026-12-30T00:00:15.000+0100",
-        "end": "2026-12-30T23:59:59.000+0100"
+        "end": "2026-12-31T23:59:59.000+0100"
       },
       "relatedLines": [
         "80A"

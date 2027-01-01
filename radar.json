@@ -1,266 +1,195 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2026-12-31T23:41:41.918354+00:00",
+  "updated": "2027-01-01T04:05:53.493788+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 53,
-      "alertCause": "defective vehicle",
-      "reasonId": 20,
-      "reasonName": "Schadhaftes Fahrzeug",
-      "name": "I20270101-0001",
-      "parentName": "I20270101-0001",
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20270101-0010",
+      "parentName": "I20270101-0010",
       "priority": "1",
       "owner": "WL",
-      "title": "U1: Schadhaftes Fahrzeug",
-      "description": "Die Linie U1 fährt derzeit zwischen den Stationen Rennbahnweg und Aderklaaer Straße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.",
-      "descriptionHTML": "<p>Die Linie U1 fährt derzeit zwischen den Stationen Rennbahnweg und Aderklaaer Straße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.</p>",
+      "title": "59A: Verkehrsunfall",
+      "description": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+      "descriptionHTML": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>",
       "languages": [
         {
           "de": {
-            "title": "U1: Schadhaftes Fahrzeug",
-            "descriptionPlain": "Die Linie U1 fährt derzeit zwischen den Stationen Rennbahnweg und Aderklaaer Straße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig. Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.",
-            "descriptionHtml": "<p>Die Linie U1 fährt derzeit zwischen den Stationen Rennbahnweg und Aderklaaer Straße in beiden Richtungen über Gleis 2 und fährt daher unregelmäßig.</p><p>Grund: Schadhaftes Fahrzeug im Haltestellenbereich Aderklaaer Straße.</p>"
+            "title": "59A: Verkehrsunfall",
+            "descriptionPlain": "Linie 59A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Verkehrsunfall.",
+            "descriptionHtml": "<p>Linie 59A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Verkehrsunfall.</p>"
           }
         }
       ],
       "time": {
-        "start": "2027-01-01T00:30:00.000+0100",
-        "resume": "2027-01-01T00:30:00.000+0100",
-        "created": "2027-01-01T00:30:00.000+0100",
-        "lastUpdate": "2027-01-01T00:35:00.000+0100"
+        "start": "2027-01-01T04:58:00.000+0100",
+        "resume": "2027-01-01T04:58:00.000+0100",
+        "created": "2027-01-01T04:58:00.000+0100",
+        "lastUpdate": "2027-01-01T04:58:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "U1": "ptMetro"
+          "59A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "U1"
+        "59A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 301,
-          "lineName": "U1",
+          "lineId": 459,
+          "lineName": "59A",
+          "vehicleType": "ptBusCity"
+        }
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 2,
+      "alertCauseId": 67,
+      "alertCause": "roadway damage",
+      "reasonId": 28,
+      "reasonName": "Gleisschaden",
+      "name": "I20270101-0008-F01",
+      "parentName": "I20270101-0008",
+      "priority": "1",
+      "owner": "WL",
+      "title": "U6: Gleisschaden",
+      "description": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "languages": [
+        {
+          "de": {
+            "title": "U6: Gleisschaden",
+            "descriptionPlain": "Linie U6: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie U6: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+          }
+        }
+      ],
+      "time": {
+        "start": "2027-01-01T03:43:00.000+0100",
+        "resume": "2027-01-01T04:49:00.000+0100",
+        "created": "2027-01-01T04:49:00.000+0100",
+        "lastUpdate": "2027-01-01T04:49:00.000+0100"
+      },
+      "status": "active",
+      "attributes": {
+        "relatedLineTypes": {
+          "U6": "ptMetro"
+        }
+      },
+      "relatedLines": [
+        "U6"
+      ],
+      "relatedLinesDetails": [
+        {
+          "lineId": 306,
+          "lineName": "U6",
           "vehicleType": "ptMetro"
         }
       ],
       "relatedStops": [
-        4183
+        4644
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 120,
-      "alertCause": "special event",
-      "reasonId": 35,
-      "reasonName": "Veranstaltung",
-      "name": "I20261231-0025",
-      "parentName": "I20261231-0025",
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20270101-0009-F01",
+      "parentName": "I20270101-0009",
       "priority": "1",
       "owner": "WL",
-      "title": "1, 2, D, 71: Veranstaltung",
-      "description": "Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 02:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",
-      "descriptionHTML": "<p><strong>Linie 1: </strong><br>Umleitung in beiden Richtungen <br>zwischen Julius-Raab-Platz und Karlsplatz U <br>über Stubentor U und Schwarzenbergplatz.<br><strong>Linie 2: </strong><br>Umleitung in beiden Richtungen <br>zwischen Parlament, U Volkstheater und Rathaus U <br>über die Reichsratsstraße.<br>Richtung Dornbach:<br>Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46.<br>Richtung Friedrich-Engels-Platz:<br>Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße.<br>Linie D:<br>Umleitung in beiden Richtungen<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Ersatz: Linien U1, U2, U3, U4.</p><p>Voraussichtliche Dauer: 02:00 Uhr.</p><p>Grund: Veranstaltung im Bereich Ringstraße.</p>",
+      "title": "7A: Verkehrsunfall",
+      "description": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+      "descriptionHTML": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
       "languages": [
         {
           "de": {
-            "title": "1, 2, D, 71: Veranstaltung",
-            "descriptionPlain": "Linie 1: Umleitung in beiden Richtungen zwischen Julius-Raab-Platz und Karlsplatz U über Stubentor U und Schwarzenbergplatz. Linie 2: Umleitung in beiden Richtungen zwischen Parlament, U Volkstheater und Rathaus U über die Reichsratsstraße. Richtung Dornbach: Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46. Richtung Friedrich-Engels-Platz: Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße. Linie D: Umleitung in beiden Richtungen zwischen Schwarzenbergplatz und Börse über Stubentor U und Schwedenplatz U. Linie 71: Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz. Ersatz: Linien U1, U2, U3, U4. Voraussichtliche Dauer: 02:00 Uhr. Grund: Veranstaltung im Bereich Ringstraße.",
-            "descriptionHtml": "<p><strong>Linie 1: </strong><br>Umleitung in beiden Richtungen <br>zwischen Julius-Raab-Platz und Karlsplatz U <br>über Stubentor U und Schwarzenbergplatz.<br><strong>Linie 2: </strong><br>Umleitung in beiden Richtungen <br>zwischen Parlament, U Volkstheater und Rathaus U <br>über die Reichsratsstraße.<br>Richtung Dornbach:<br>Haltestelle Parlament, U Volkstheater: Die Züge halten in der Haltestelle der Linie 46.<br>Richtung Friedrich-Engels-Platz:<br>Parlament, U Volkstheater: Die Züge halten in der Bedarfshaltestelle am Burgring nach der Bellariastraße.<br>Linie D:<br>Umleitung in beiden Richtungen<br>zwischen Schwarzenbergplatz und Börse<br>über Stubentor U und Schwedenplatz U.<br><strong>Linie 71:</strong><br>Betrieb nur zwischen Kaiserebersdorf und Schwarzenbergplatz.</p><p>Ersatz: Linien U1, U2, U3, U4.</p><p>Voraussichtliche Dauer: 02:00 Uhr.</p><p>Grund: Veranstaltung im Bereich Ringstraße.</p>"
+            "title": "7A: Verkehrsunfall",
+            "descriptionPlain": "Linie 7A: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
+            "descriptionHtml": "<p>Linie 7A: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-31T19:13:00.000+0100",
-        "created": "2026-12-31T19:30:00.000+0100",
-        "lastUpdate": "2026-12-31T19:30:00.000+0100"
-      },
-      "location": "Ringstraße",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "1": "ptTram",
-          "2": "ptTram",
-          "D": "ptTram",
-          "71": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "1",
-        "2",
-        "D",
-        "71"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 101,
-          "lineName": "1",
-          "vehicleType": "ptTram"
-        },
-        {
-          "lineId": 102,
-          "lineName": "2",
-          "vehicleType": "ptTram"
-        },
-        {
-          "lineId": 136,
-          "lineName": "D",
-          "vehicleType": "ptTram"
-        },
-        {
-          "lineId": 171,
-          "lineName": "71",
-          "vehicleType": "ptTram"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 120,
-      "alertCause": "special event",
-      "reasonId": 35,
-      "reasonName": "Veranstaltung",
-      "name": "I20261231-0029",
-      "parentName": "I20261231-0029",
-      "priority": "1",
-      "owner": "WL",
-      "title": "U1, U3: Veranstaltung",
-      "description": "Die Linie U1 kann derzeit die Station Stephansplatz nicht einhalten. Die Linie U3 kann derzeit die Station Stephansplatz nicht einhalten. Voraussichtliche Dauer: Nicht absehbar. Grund: Veranstaltung im Bereich Stephansplatz.",
-      "descriptionHTML": "<p>Die Linie U1 kann derzeit die Station Stephansplatz nicht einhalten.<br>Die Linie U3 kann derzeit die Station Stephansplatz nicht einhalten.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Veranstaltung im Bereich Stephansplatz.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "U1, U3: Veranstaltung",
-            "descriptionPlain": "Die Linie U1 kann derzeit die Station Stephansplatz nicht einhalten. Die Linie U3 kann derzeit die Station Stephansplatz nicht einhalten. Voraussichtliche Dauer: Nicht absehbar. Grund: Veranstaltung im Bereich Stephansplatz.",
-            "descriptionHtml": "<p>Die Linie U1 kann derzeit die Station Stephansplatz nicht einhalten.<br>Die Linie U3 kann derzeit die Station Stephansplatz nicht einhalten.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Veranstaltung im Bereich Stephansplatz.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2026-12-31T20:56:00.000+0100",
-        "created": "2026-12-31T20:59:00.000+0100",
-        "lastUpdate": "2026-12-31T20:59:00.000+0100"
-      },
-      "location": "Stephansplatz",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "U1": "ptMetro",
-          "U3": "ptMetro"
-        }
-      },
-      "relatedLines": [
-        "U1",
-        "U3"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 301,
-          "lineName": "U1",
-          "vehicleType": "ptMetro"
-        },
-        {
-          "lineId": 303,
-          "lineName": "U3",
-          "vehicleType": "ptMetro"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 14,
-      "alertCause": "emergency medical services",
-      "reasonId": 9,
-      "reasonName": "Rettungseinsatz",
-      "name": "I20270101-0002",
-      "parentName": "I20270101-0002",
-      "priority": "1",
-      "owner": "WL",
-      "title": "27: Rettungseinsatz",
-      "description": "Linie 27: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Grund: Rettungseinsatz im Haltestellenbereich Autokaderstraße.",
-      "descriptionHTML": "<p><strong>Linie 27:</strong><br>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse.<br></p><p>Grund: Rettungseinsatz im Haltestellenbereich Autokaderstraße.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "27: Rettungseinsatz",
-            "descriptionPlain": "Linie 27: Fahrtbehinderung in Richtung Strebersdorf, Meriangasse. Grund: Rettungseinsatz im Haltestellenbereich Autokaderstraße.",
-            "descriptionHtml": "<p><strong>Linie 27:</strong><br>Fahrtbehinderung in Richtung Strebersdorf, Meriangasse.<br></p><p>Grund: Rettungseinsatz im Haltestellenbereich Autokaderstraße.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2027-01-01T00:36:00.000+0100",
-        "created": "2027-01-01T00:36:00.000+0100",
-        "lastUpdate": "2027-01-01T00:36:00.000+0100"
+        "start": "2027-01-01T04:49:00.000+0100",
+        "resume": "2027-01-01T05:02:00.000+0100",
+        "created": "2027-01-01T05:02:00.000+0100",
+        "lastUpdate": "2027-01-01T05:02:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "27": "ptTram"
+          "7A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "27"
+        "7A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 127,
-          "lineName": "27",
-          "vehicleType": "ptTram"
+          "lineId": 407,
+          "lineName": "7A",
+          "vehicleType": "ptBusCity"
         }
       ],
       "relatedStops": [
-        2178
+        3213
       ]
     },
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 3,
-      "alertCause": "police activity",
-      "reasonId": 47,
-      "reasonName": "Polizeieinsatz",
-      "name": "I20261231-0030-F01",
-      "parentName": "I20261231-0030",
+      "alertCauseId": 77,
+      "alertCause": "accident",
+      "reasonId": 12,
+      "reasonName": "Verkehrsunfall",
+      "name": "I20270101-0009",
+      "parentName": "I20270101-0009",
       "priority": "1",
       "owner": "WL",
-      "title": "U2: Polizeieinsatz",
-      "description": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
+      "title": "7A: Verkehrsunfall",
+      "description": "Linie 7A: Fahrtbehinderung in Richtung Reumannplatz U. Voraussichtliche Dauer: 05:10 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.",
+      "descriptionHTML": "<p>Linie 7A:<br>Fahrtbehinderung in Richtung Reumannplatz U.</p><p>Voraussichtliche Dauer: 05:10 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.</p>",
       "languages": [
         {
           "de": {
-            "title": "U2: Polizeieinsatz",
-            "descriptionPlain": "Linie U2: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie U2: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
+            "title": "7A: Verkehrsunfall",
+            "descriptionPlain": "Linie 7A: Fahrtbehinderung in Richtung Reumannplatz U. Voraussichtliche Dauer: 05:10 Uhr. Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.",
+            "descriptionHtml": "<p>Linie 7A:<br>Fahrtbehinderung in Richtung Reumannplatz U.</p><p>Voraussichtliche Dauer: 05:10 Uhr.</p><p>Grund: Verkehrsunfall im Haltestellenbereich Haschkagasse.</p>"
           }
         }
       ],
       "time": {
-        "start": "2026-12-31T22:22:00.000+0100",
-        "resume": "2026-12-31T22:25:00.000+0100",
-        "created": "2026-12-31T22:25:00.000+0100",
-        "lastUpdate": "2026-12-31T22:25:00.000+0100"
+        "start": "2027-01-01T04:49:00.000+0100",
+        "end": "2027-01-01T05:02:00.000+0100",
+        "resume": "2027-01-01T05:02:00.000+0100",
+        "created": "2027-01-01T04:49:00.000+0100",
+        "lastUpdate": "2027-01-01T05:02:00.000+0100"
       },
-      "status": "active",
+      "status": "resolved",
       "attributes": {
         "relatedLineTypes": {
-          "U2": "ptMetro"
+          "7A": "ptBusCity"
         }
       },
       "relatedLines": [
-        "U2"
+        "7A"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 302,
-          "lineName": "U2",
-          "vehicleType": "ptMetro"
+          "lineId": 407,
+          "lineName": "7A",
+          "vehicleType": "ptBusCity"
         }
       ],
       "relatedStops": [
-        4256
+        3213
       ]
     },
     {
@@ -315,21 +244,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R15-136",
-      "parentName": "R15-136",
+      "name": "R710-407",
+      "parentName": "R710-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:19:06.000+0100",
-        "end": "2027-01-01T23:59:59.000+0100"
+        "start": "2027-01-01T04:50:20.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        15
+        710
       ]
     },
     {
@@ -338,21 +267,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R17-136",
-      "parentName": "R17-136",
+      "name": "R711-407",
+      "parentName": "R711-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:19:06.000+0100",
-        "end": "2027-01-01T23:59:59.000+0100"
+        "start": "2027-01-01T04:50:20.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        17
+        711
       ]
     },
     {
@@ -361,21 +290,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R18-136",
-      "parentName": "R18-136",
+      "name": "R712-407",
+      "parentName": "R712-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:19:06.000+0100",
-        "end": "2027-01-01T23:59:59.000+0100"
+        "start": "2027-01-01T04:50:20.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        18
+        712
       ]
     },
     {
@@ -384,21 +313,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R14-136",
-      "parentName": "R14-136",
+      "name": "R713-407",
+      "parentName": "R713-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:19:06.000+0100",
-        "end": "2027-01-01T23:59:59.000+0100"
+        "start": "2027-01-01T04:50:20.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        14
+        713
       ]
     },
     {
@@ -407,21 +336,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R13-136",
-      "parentName": "R13-136",
+      "name": "R714-407",
+      "parentName": "R714-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Börse über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:19:06.000+0100",
-        "end": "2027-01-01T23:59:59.000+0100"
+        "start": "2027-01-01T04:50:20.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        13
+        714
       ]
     },
     {
@@ -430,21 +359,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R19-136",
-      "parentName": "R19-136",
+      "name": "R715-407",
+      "parentName": "R715-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Züge Ri. Nußdorf\nHalten Schottenring 19",
-      "description": "Züge Ri. Nußdorf\nHalten Schottenring 19",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:20:06.000+0100",
-        "end": "2027-01-01T02:30:00.000+0100"
+        "start": "2027-01-01T04:50:20.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        19
+        715
       ]
     },
     {
@@ -453,21 +382,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R45-136",
-      "parentName": "R45-136",
+      "name": "R689-407",
+      "parentName": "R689-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nZüge halten gegenüber",
-      "description": "Veranstaltung\nZüge halten gegenüber",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:20:36.000+0100",
-        "end": "2027-01-01T02:30:00.000+0100"
+        "start": "2027-01-01T04:50:20.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        45
+        689
       ]
     },
     {
@@ -476,21 +405,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R47-136",
-      "parentName": "R47-136",
+      "name": "R701-407",
+      "parentName": "R701-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:21:06.000+0100",
-        "end": "2027-01-01T02:30:00.000+0100"
+        "start": "2027-01-01T04:50:20.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        47
+        701
       ]
     },
     {
@@ -499,21 +428,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R50-136",
-      "parentName": "R50-136",
+      "name": "R2578-407",
+      "parentName": "R2578-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:21:06.000+0100",
-        "end": "2027-01-01T02:30:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        50
+        2578
       ]
     },
     {
@@ -522,21 +451,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R51-136",
-      "parentName": "R51-136",
+      "name": "R790-407",
+      "parentName": "R790-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:21:06.000+0100",
-        "end": "2027-01-01T02:30:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        51
+        790
       ]
     },
     {
@@ -545,21 +474,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R49-136",
-      "parentName": "R49-136",
+      "name": "R1848-407",
+      "parentName": "R1848-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:21:06.000+0100",
-        "end": "2027-01-01T02:30:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        49
+        1848
       ]
     },
     {
@@ -568,21 +497,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R46-136",
-      "parentName": "R46-136",
+      "name": "R1798-407",
+      "parentName": "R1798-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
-      "description": "Veranstaltung\nUmleitung bis Schwarzenbergplatz über Schwedenplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:21:06.000+0100",
-        "end": "2027-01-01T02:30:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "D"
+        "7A"
       ],
       "relatedStops": [
-        46
+        1798
       ]
     },
     {
@@ -591,21 +520,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R50-171",
-      "parentName": "R50-171",
+      "name": "R1801-407",
+      "parentName": "R1801-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
-      "description": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:06.000+0100",
-        "end": "2027-01-01T04:22:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        50
+        1801
       ]
     },
     {
@@ -614,21 +543,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R79-171",
-      "parentName": "R79-171",
+      "name": "R1802-407",
+      "parentName": "R1802-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
-      "description": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:06.000+0100",
-        "end": "2027-01-01T04:22:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        79
+        1802
       ]
     },
     {
@@ -637,21 +566,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R44-171",
-      "parentName": "R44-171",
+      "name": "R807-407",
+      "parentName": "R807-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
-      "description": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:06.000+0100",
-        "end": "2027-01-01T04:22:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        44
+        807
       ]
     },
     {
@@ -660,21 +589,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R45-171",
-      "parentName": "R45-171",
+      "name": "R781-407",
+      "parentName": "R781-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
-      "description": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:06.000+0100",
-        "end": "2027-01-01T04:22:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        45
+        781
       ]
     },
     {
@@ -683,21 +612,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R46-171",
-      "parentName": "R46-171",
+      "name": "R2579-407",
+      "parentName": "R2579-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
-      "description": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:06.000+0100",
-        "end": "2027-01-01T04:22:00.000+0100"
+        "start": "2027-01-01T04:50:21.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        46
+        2579
       ]
     },
     {
@@ -706,21 +635,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R47-171",
-      "parentName": "R47-171",
+      "name": "R2570-407",
+      "parentName": "R2570-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
-      "description": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:06.000+0100",
-        "end": "2027-01-01T04:22:00.000+0100"
+        "start": "2027-01-01T04:50:22.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        47
+        2570
       ]
     },
     {
@@ -729,21 +658,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R49-171",
-      "parentName": "R49-171",
+      "name": "R3213-407",
+      "parentName": "R3213-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
-      "description": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:06.000+0100",
-        "end": "2027-01-01T04:22:00.000+0100"
+        "start": "2027-01-01T04:50:22.000+0100",
+        "end": "2027-01-01T05:49:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        49
+        3213
       ]
     },
     {
@@ -752,21 +681,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R51-171",
-      "parentName": "R51-171",
+      "name": "R517-407",
+      "parentName": "R517-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
-      "description": "Veranstaltung\nBetrieb ab Schwarzenbergplatz",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:06.000+0100",
-        "end": "2027-01-01T04:22:00.000+0100"
+        "start": "2027-01-01T04:53:50.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        51
+        517
       ]
     },
     {
@@ -775,21 +704,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R81-171",
-      "parentName": "R81-171",
+      "name": "R1847-407",
+      "parentName": "R1847-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nKein Betrieb",
-      "description": "Veranstaltung\nKein Betrieb",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:36.000+0100",
-        "end": "2027-01-01T04:00:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        81
+        1847
       ]
     },
     {
@@ -798,21 +727,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R13-171",
-      "parentName": "R13-171",
+      "name": "R1850-407",
+      "parentName": "R1850-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nKein Betrieb",
-      "description": "Veranstaltung\nKein Betrieb",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:36.000+0100",
-        "end": "2027-01-01T04:00:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        13
+        1850
       ]
     },
     {
@@ -821,21 +750,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R14-171",
-      "parentName": "R14-171",
+      "name": "R709-407",
+      "parentName": "R709-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nKein Betrieb",
-      "description": "Veranstaltung\nKein Betrieb",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:36.000+0100",
-        "end": "2027-01-01T04:00:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        14
+        709
       ]
     },
     {
@@ -844,21 +773,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R15-171",
-      "parentName": "R15-171",
+      "name": "R719-407",
+      "parentName": "R719-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nKein Betrieb",
-      "description": "Veranstaltung\nKein Betrieb",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:36.000+0100",
-        "end": "2027-01-01T04:00:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        15
+        719
       ]
     },
     {
@@ -867,21 +796,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R17-171",
-      "parentName": "R17-171",
+      "name": "R720-407",
+      "parentName": "R720-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nKein Betrieb",
-      "description": "Veranstaltung\nKein Betrieb",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:36.000+0100",
-        "end": "2027-01-01T04:00:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        17
+        720
       ]
     },
     {
@@ -890,21 +819,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R18-171",
-      "parentName": "R18-171",
+      "name": "R721-407",
+      "parentName": "R721-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nKein Betrieb",
-      "description": "Veranstaltung\nKein Betrieb",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:36.000+0100",
-        "end": "2027-01-01T04:00:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        18
+        721
       ]
     },
     {
@@ -913,21 +842,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R19-171",
-      "parentName": "R19-171",
+      "name": "R779-407",
+      "parentName": "R779-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nKein Betrieb",
-      "description": "Veranstaltung\nKein Betrieb",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:23:36.000+0100",
-        "end": "2027-01-01T04:00:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "71"
+        "7A"
       ],
       "relatedStops": [
-        19
+        779
       ]
     },
     {
@@ -936,21 +865,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R15-102",
-      "parentName": "R15-102",
+      "name": "R780-407",
+      "parentName": "R780-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nZüge halten bei Linien 46, 49, 48A",
-      "description": "Veranstaltung\nZüge halten bei Linien 46, 49, 48A",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:25:06.000+0100",
-        "end": "2027-01-01T02:30:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "2"
+        "7A"
       ],
       "relatedStops": [
-        15
+        780
       ]
     },
     {
@@ -959,21 +888,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R49-102",
-      "parentName": "R49-102",
+      "name": "R814-407",
+      "parentName": "R814-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nZüge halten nach Bellariastraße",
-      "description": "Veranstaltung\nZüge halten nach Bellariastraße",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:25:36.000+0100",
-        "end": "2027-01-01T02:24:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "2"
+        "7A"
       ],
       "relatedStops": [
-        49
+        814
       ]
     },
     {
@@ -982,21 +911,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R19-101",
-      "parentName": "R19-101",
+      "name": "R717-407",
+      "parentName": "R717-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:26:37.000+0100",
-        "end": "2027-01-01T02:25:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "1"
+        "7A"
       ],
       "relatedStops": [
-        19
+        717
       ]
     },
     {
@@ -1005,21 +934,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R20-101",
-      "parentName": "R20-101",
+      "name": "R1797-407",
+      "parentName": "R1797-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:26:37.000+0100",
-        "end": "2027-01-01T02:25:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "1"
+        "7A"
       ],
       "relatedStops": [
-        20
+        1797
       ]
     },
     {
@@ -1028,21 +957,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1756-101",
-      "parentName": "R1756-101",
+      "name": "R1832-407",
+      "parentName": "R1832-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:26:37.000+0100",
-        "end": "2027-01-01T02:25:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "1"
+        "7A"
       ],
       "relatedStops": [
-        1756
+        1832
       ]
     },
     {
@@ -1051,21 +980,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R18-101",
-      "parentName": "R18-101",
+      "name": "R1837-407",
+      "parentName": "R1837-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:26:37.000+0100",
-        "end": "2027-01-01T02:25:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "1"
+        "7A"
       ],
       "relatedStops": [
-        18
+        1837
       ]
     },
     {
@@ -1074,21 +1003,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R15-101",
-      "parentName": "R15-101",
+      "name": "R1838-407",
+      "parentName": "R1838-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:26:37.000+0100",
-        "end": "2027-01-01T02:25:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "1"
+        "7A"
       ],
       "relatedStops": [
-        15
+        1838
       ]
     },
     {
@@ -1097,21 +1026,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R14-101",
-      "parentName": "R14-101",
+      "name": "R718-407",
+      "parentName": "R718-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:26:37.000+0100",
-        "end": "2027-01-01T02:25:00.000+0100"
+        "start": "2027-01-01T04:53:51.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "1"
+        "7A"
       ],
       "relatedStops": [
-        14
+        718
       ]
     },
     {
@@ -1120,550 +1049,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R13-101",
-      "parentName": "R13-101",
+      "name": "R2569-407",
+      "parentName": "R2569-407",
       "priority": "1",
       "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
+      "title": "Fahrtbehinderung\nVerkehrsunfall",
+      "description": "Fahrtbehinderung\nVerkehrsunfall",
       "time": {
-        "start": "2026-12-31T19:26:37.000+0100",
-        "end": "2027-01-01T02:25:00.000+0100"
+        "start": "2027-01-01T04:53:53.000+0100",
+        "end": "2027-01-01T05:53:00.000+0100"
       },
       "relatedLines": [
-        "1"
+        "7A"
       ],
       "relatedStops": [
-        13
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R17-101",
-      "parentName": "R17-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Julius-Raab-Platz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:26:37.000+0100",
-        "end": "2027-01-01T02:25:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        17
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R49-101",
-      "parentName": "R49-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        49
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R50-101",
-      "parentName": "R50-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        50
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R51-101",
-      "parentName": "R51-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        51
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R42-101",
-      "parentName": "R42-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        42
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R43-101",
-      "parentName": "R43-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        43
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R44-101",
-      "parentName": "R44-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        44
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R45-101",
-      "parentName": "R45-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        45
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R46-101",
-      "parentName": "R46-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        46
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R47-101",
-      "parentName": "R47-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "description": "Veranstaltung\nUmleitung bis Karlsplatz über Stubentor",
-      "time": {
-        "start": "2026-12-31T19:27:07.000+0100",
-        "end": "2027-01-01T02:26:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        47
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R22-101",
-      "parentName": "R22-101",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Veranstaltung\nBetrieb ab Julius-Raab-Platz",
-      "description": "Veranstaltung\nBetrieb ab Julius-Raab-Platz",
-      "time": {
-        "start": "2026-12-31T19:39:38.000+0100",
-        "end": "2027-01-01T02:20:00.000+0100"
-      },
-      "relatedLines": [
-        "1"
-      ],
-      "relatedStops": [
-        22
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R134-102",
-      "parentName": "R134-102",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Betrieb ab\nKarmeliterplatz",
-      "description": "Betrieb ab\nKarmeliterplatz",
-      "time": {
-        "start": "2026-12-31T23:53:32.000+0100",
-        "end": "2027-01-01T00:52:00.000+0100"
-      },
-      "relatedLines": [
-        "2"
-      ],
-      "relatedStops": [
-        134
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2343-127",
-      "parentName": "R2343-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:06.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2343
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2183-127",
-      "parentName": "R2183-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:08.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2183
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2185-127",
-      "parentName": "R2185-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:08.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2185
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2184-127",
-      "parentName": "R2184-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:08.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2184
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2182-127",
-      "parentName": "R2182-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:08.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2182
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2188-127",
-      "parentName": "R2188-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:08.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2188
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2187-127",
-      "parentName": "R2187-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:08.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2187
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2186-127",
-      "parentName": "R2186-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:08.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2186
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2178-127",
-      "parentName": "R2178-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:09.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2178
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R2179-127",
-      "parentName": "R2179-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:09.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        2179
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 3,
-      "alertCauseId": 255,
-      "alertCause": "undefined alert cause",
-      "reasonId": 0,
-      "reasonName": "undefined",
-      "name": "R3473-127",
-      "parentName": "R3473-127",
-      "priority": "1",
-      "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "time": {
-        "start": "2027-01-01T00:36:12.000+0100",
-        "end": "2027-01-01T01:35:00.000+0100"
-      },
-      "relatedLines": [
-        "27"
-      ],
-      "relatedStops": [
-        3473
+        2569
       ]
     }
   ]

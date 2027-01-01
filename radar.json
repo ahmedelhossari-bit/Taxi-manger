@@ -1,99 +1,53 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2027-01-01T12:46:44.284876+00:00",
+  "updated": "2027-01-01T20:35:19.275519+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 71,
-      "alertCause": "vehicle on the line",
-      "reasonId": 25,
-      "reasonName": "Falschparker",
-      "name": "I20270101-0024",
-      "parentName": "I20270101-0024",
+      "alertCauseId": 67,
+      "alertCause": "roadway damage",
+      "reasonId": 28,
+      "reasonName": "Gleisschaden",
+      "name": "I20270101-0035",
+      "parentName": "I20270101-0035",
       "priority": "1",
       "owner": "WL",
-      "title": "64A: Falschparker",
-      "description": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-      "descriptionHTML": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>",
+      "title": "U2: Gleisschaden",
+      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden im Haltestellenbereich Aspernstraße.",
+      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Gleisschaden im Haltestellenbereich Aspernstraße.</p>",
       "languages": [
         {
           "de": {
-            "title": "64A: Falschparker",
-            "descriptionPlain": "Linie 64A: Unregelmäßige Intervalle in beiden Richtungen. Grund: Falschparker.",
-            "descriptionHtml": "<p>Linie 64A:<br>Unregelmäßige Intervalle in beiden Richtungen. <br><br>Grund: Falschparker.</p>"
+            "title": "U2: Gleisschaden",
+            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden im Haltestellenbereich Aspernstraße.",
+            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Gleisschaden im Haltestellenbereich Aspernstraße.</p>"
           }
         }
       ],
       "time": {
-        "start": "2027-01-01T13:15:00.000+0100",
-        "resume": "2027-01-01T13:15:00.000+0100",
-        "created": "2027-01-01T13:15:00.000+0100",
-        "lastUpdate": "2027-01-01T13:15:00.000+0100"
+        "start": "2027-01-01T20:40:00.000+0100",
+        "resume": "2027-01-01T20:40:00.000+0100",
+        "created": "2027-01-01T20:40:00.000+0100",
+        "lastUpdate": "2027-01-01T20:40:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "64A": "ptBusCity"
+          "U2": "ptMetro"
         }
       },
       "relatedLines": [
-        "64A"
+        "U2"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 464,
-          "lineName": "64A",
-          "vehicleType": "ptBusCity"
-        }
-      ]
-    },
-    {
-      "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 71,
-      "alertCause": "vehicle on the line",
-      "reasonId": 25,
-      "reasonName": "Falschparker",
-      "name": "I20270101-0023-F01",
-      "parentName": "I20270101-0023",
-      "priority": "1",
-      "owner": "WL",
-      "title": "42: Falschparker",
-      "description": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-      "descriptionHTML": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>",
-      "languages": [
-        {
-          "de": {
-            "title": "42: Falschparker",
-            "descriptionPlain": "Linie 42: Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.",
-            "descriptionHtml": "<p>Linie 42: <br>Nach einer Fahrtbehinderung kommt es zu unterschiedlichen Intervallen.</p>"
-          }
-        }
-      ],
-      "time": {
-        "start": "2027-01-01T13:08:00.000+0100",
-        "resume": "2027-01-01T13:27:00.000+0100",
-        "created": "2027-01-01T13:27:00.000+0100",
-        "lastUpdate": "2027-01-01T13:27:00.000+0100"
-      },
-      "location": "joh",
-      "status": "active",
-      "attributes": {
-        "relatedLineTypes": {
-          "42": "ptTram"
-        }
-      },
-      "relatedLines": [
-        "42"
-      ],
-      "relatedLinesDetails": [
-        {
-          "lineId": 142,
-          "lineName": "42",
-          "vehicleType": "ptTram"
+          "lineId": 302,
+          "lineName": "U2",
+          "vehicleType": "ptMetro"
         }
       ],
       "relatedStops": [
-        3875
+        4251
       ]
     },
     {
@@ -148,21 +102,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1338-142",
-      "parentName": "R1338-142",
+      "name": "R319-102",
+      "parentName": "R319-102",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nFalschparker",
-      "description": "Fahrtbehinderung\nFalschparker",
+      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
       "time": {
-        "start": "2027-01-01T13:09:10.000+0100",
-        "end": "2027-01-01T14:08:00.000+0100"
+        "start": "2027-01-01T21:23:28.000+0100",
+        "end": "2027-01-01T22:23:00.000+0100"
       },
       "relatedLines": [
-        "42"
+        "2"
       ],
       "relatedStops": [
-        1338
+        319
       ]
     },
     {
@@ -171,21 +125,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R524-142",
-      "parentName": "R524-142",
+      "name": "R319-112",
+      "parentName": "R319-112",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nFalschparker",
-      "description": "Fahrtbehinderung\nFalschparker",
+      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
       "time": {
-        "start": "2027-01-01T13:15:10.000+0100",
-        "end": "2027-01-01T14:08:00.000+0100"
+        "start": "2027-01-01T21:24:28.000+0100",
+        "end": "2027-01-01T22:24:00.000+0100"
       },
       "relatedLines": [
-        "42"
+        "12"
       ],
       "relatedStops": [
-        524
+        319
       ]
     },
     {
@@ -194,21 +148,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1342-142",
-      "parentName": "R1342-142",
+      "name": "R351-112",
+      "parentName": "R351-112",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nFalschparker",
-      "description": "Fahrtbehinderung\nFalschparker",
+      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
       "time": {
-        "start": "2027-01-01T13:15:11.000+0100",
-        "end": "2027-01-01T14:08:00.000+0100"
+        "start": "2027-01-01T21:24:28.000+0100",
+        "end": "2027-01-01T22:24:00.000+0100"
       },
       "relatedLines": [
-        "42"
+        "12"
       ],
       "relatedStops": [
-        1342
+        351
       ]
     },
     {
@@ -217,21 +171,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R150-142",
-      "parentName": "R150-142",
+      "name": "R2157-112",
+      "parentName": "R2157-112",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nFalschparker",
-      "description": "Fahrtbehinderung\nFalschparker",
+      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
       "time": {
-        "start": "2027-01-01T13:27:39.000+0100",
-        "end": "2027-01-01T14:27:00.000+0100"
+        "start": "2027-01-01T21:24:29.000+0100",
+        "end": "2027-01-01T22:24:00.000+0100"
       },
       "relatedLines": [
-        "42"
+        "12"
       ],
       "relatedStops": [
-        150
+        2157
       ]
     },
     {
@@ -240,21 +194,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1213-142",
-      "parentName": "R1213-142",
+      "name": "R2223-112",
+      "parentName": "R2223-112",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nFalschparker",
-      "description": "Fahrtbehinderung\nFalschparker",
+      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
       "time": {
-        "start": "2027-01-01T13:27:40.000+0100",
-        "end": "2027-01-01T14:27:00.000+0100"
+        "start": "2027-01-01T21:24:30.000+0100",
+        "end": "2027-01-01T22:24:00.000+0100"
       },
       "relatedLines": [
-        "42"
+        "12"
       ],
       "relatedStops": [
-        1213
+        2223
       ]
     },
     {
@@ -263,21 +217,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R1212-142",
-      "parentName": "R1212-142",
+      "name": "R2224-112",
+      "parentName": "R2224-112",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nFalschparker",
-      "description": "Fahrtbehinderung\nFalschparker",
+      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
       "time": {
-        "start": "2027-01-01T13:27:40.000+0100",
-        "end": "2027-01-01T14:27:00.000+0100"
+        "start": "2027-01-01T21:24:30.000+0100",
+        "end": "2027-01-01T22:24:00.000+0100"
       },
       "relatedLines": [
-        "42"
+        "12"
       ],
       "relatedStops": [
-        1212
+        2224
       ]
     }
   ]

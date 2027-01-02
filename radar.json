@@ -1,53 +1,52 @@
 {
   "source": "Stadt Wien - Wiener Linien",
-  "updated": "2027-01-01T20:35:19.275519+00:00",
+  "updated": "2027-01-02T01:41:08.780338+00:00",
   "events": [
     {
       "refTrafficInfoCategoryId": 2,
-      "alertCauseId": 67,
-      "alertCause": "roadway damage",
-      "reasonId": 28,
-      "reasonName": "Gleisschaden",
-      "name": "I20270101-0035",
-      "parentName": "I20270101-0035",
+      "alertCauseId": 3,
+      "alertCause": "police activity",
+      "reasonId": 47,
+      "reasonName": "Polizeieinsatz",
+      "name": "I20270102-0001",
+      "parentName": "I20270102-0001",
       "priority": "1",
       "owner": "WL",
-      "title": "U2: Gleisschaden",
-      "description": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden im Haltestellenbereich Aspernstraße.",
-      "descriptionHTML": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Gleisschaden im Haltestellenbereich Aspernstraße.</p>",
+      "title": "N60: Polizeieinsatz",
+      "description": "Die Linie N60 wird in Richtung Burgring zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.",
+      "descriptionHTML": "<p>Die Linie N60 wird in Richtung Burgring zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.</p>",
       "languages": [
         {
           "de": {
-            "title": "U2: Gleisschaden",
-            "descriptionPlain": "Linie U2: Unregelmäßige Intervalle in beiden Richtungen. Grund: Gleisschaden im Haltestellenbereich Aspernstraße.",
-            "descriptionHtml": "<p><strong>Linie U2:</strong><br>Unregelmäßige Intervalle in beiden Richtungen.<br></p><p>Grund: Gleisschaden im Haltestellenbereich Aspernstraße.</p>"
+            "title": "N60: Polizeieinsatz",
+            "descriptionPlain": "Die Linie N60 wird in Richtung Burgring zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet. Voraussichtliche Dauer: Nicht absehbar. Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.",
+            "descriptionHtml": "<p>Die Linie N60 wird in Richtung Burgring zwischen Franz-Asenbauer-Gasse und Hofwiesengasse über Rosenhügelstraße, Atzgersdorfer Straße und Hetzendorfer Straße umgeleitet.</p><p>Voraussichtliche Dauer: Nicht absehbar.</p><p>Grund: Polizeieinsatz im Haltestellenbereich Speising, Hermesstraße.</p>"
           }
         }
       ],
       "time": {
-        "start": "2027-01-01T20:40:00.000+0100",
-        "resume": "2027-01-01T20:40:00.000+0100",
-        "created": "2027-01-01T20:40:00.000+0100",
-        "lastUpdate": "2027-01-01T20:40:00.000+0100"
+        "start": "2027-01-02T02:18:00.000+0100",
+        "created": "2027-01-02T02:19:00.000+0100",
+        "lastUpdate": "2027-01-02T02:26:00.000+0100"
       },
       "status": "active",
       "attributes": {
         "relatedLineTypes": {
-          "U2": "ptMetro"
+          "N60": "ptBusNight"
         }
       },
       "relatedLines": [
-        "U2"
+        "N60"
       ],
       "relatedLinesDetails": [
         {
-          "lineId": 302,
-          "lineName": "U2",
-          "vehicleType": "ptMetro"
+          "lineId": 560,
+          "lineName": "N60",
+          "vehicleType": "ptBusNight"
         }
       ],
       "relatedStops": [
-        4251
+        1616
       ]
     },
     {
@@ -64,7 +63,7 @@
       "description": "Bauarbeiten\nEinstieg Leberstraße vor S-Bahn-Gebäude",
       "time": {
         "start": "2026-12-30T00:00:13.000+0100",
-        "end": "2027-01-01T23:59:59.000+0100"
+        "end": "2027-01-02T23:59:59.000+0100"
       },
       "relatedLines": [
         "74A"
@@ -87,7 +86,7 @@
       "description": "Bauarbeiten\nBetrieb ab Vivariumstraße 2",
       "time": {
         "start": "2026-12-30T00:00:15.000+0100",
-        "end": "2027-01-01T23:59:59.000+0100"
+        "end": "2027-01-02T23:59:59.000+0100"
       },
       "relatedLines": [
         "80A"
@@ -102,21 +101,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R319-102",
-      "parentName": "R319-102",
+      "name": "R1636-560",
+      "parentName": "R1636-560",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
       "time": {
-        "start": "2027-01-01T21:23:28.000+0100",
-        "end": "2027-01-01T22:23:00.000+0100"
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T03:20:00.000+0100"
       },
       "relatedLines": [
-        "2"
+        "N60"
       ],
       "relatedStops": [
-        319
+        1636
       ]
     },
     {
@@ -125,21 +124,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R319-112",
-      "parentName": "R319-112",
+      "name": "R1639-560",
+      "parentName": "R1639-560",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
       "time": {
-        "start": "2027-01-01T21:24:28.000+0100",
-        "end": "2027-01-01T22:24:00.000+0100"
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T03:20:00.000+0100"
       },
       "relatedLines": [
-        "12"
+        "N60"
       ],
       "relatedStops": [
-        319
+        1639
       ]
     },
     {
@@ -148,21 +147,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R351-112",
-      "parentName": "R351-112",
+      "name": "R1616-560",
+      "parentName": "R1616-560",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
       "time": {
-        "start": "2027-01-01T21:24:28.000+0100",
-        "end": "2027-01-01T22:24:00.000+0100"
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T03:20:00.000+0100"
       },
       "relatedLines": [
-        "12"
+        "N60"
       ],
       "relatedStops": [
-        351
+        1616
       ]
     },
     {
@@ -171,21 +170,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2157-112",
-      "parentName": "R2157-112",
+      "name": "R1617-560",
+      "parentName": "R1617-560",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
       "time": {
-        "start": "2027-01-01T21:24:29.000+0100",
-        "end": "2027-01-01T22:24:00.000+0100"
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T03:20:00.000+0100"
       },
       "relatedLines": [
-        "12"
+        "N60"
       ],
       "relatedStops": [
-        2157
+        1617
       ]
     },
     {
@@ -194,21 +193,21 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2223-112",
-      "parentName": "R2223-112",
+      "name": "R1618-560",
+      "parentName": "R1618-560",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
       "time": {
-        "start": "2027-01-01T21:24:30.000+0100",
-        "end": "2027-01-01T22:24:00.000+0100"
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T03:20:00.000+0100"
       },
       "relatedLines": [
-        "12"
+        "N60"
       ],
       "relatedStops": [
-        2223
+        1618
       ]
     },
     {
@@ -217,21 +216,159 @@
       "alertCause": "undefined alert cause",
       "reasonId": 0,
       "reasonName": "undefined",
-      "name": "R2224-112",
-      "parentName": "R2224-112",
+      "name": "R1634-560",
+      "parentName": "R1634-560",
       "priority": "1",
       "owner": "WL",
-      "title": "Fahrtbehinderung\nwegen Rettungseinsatz",
-      "description": "Fahrtbehinderung\nwegen Rettungseinsatz",
+      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
       "time": {
-        "start": "2027-01-01T21:24:30.000+0100",
-        "end": "2027-01-01T22:24:00.000+0100"
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T03:20:00.000+0100"
       },
       "relatedLines": [
-        "12"
+        "N60"
       ],
       "relatedStops": [
-        2224
+        1634
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1619-560",
+      "parentName": "R1619-560",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "time": {
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T03:20:00.000+0100"
+      },
+      "relatedLines": [
+        "N60"
+      ],
+      "relatedStops": [
+        1619
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1635-560",
+      "parentName": "R1635-560",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "description": "Fahrtbehinderung\nwegen Polizeieinsatz",
+      "time": {
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T03:20:00.000+0100"
+      },
+      "relatedLines": [
+        "N60"
+      ],
+      "relatedStops": [
+        1635
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1633-560",
+      "parentName": "R1633-560",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
+      "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
+      "time": {
+        "start": "2027-01-02T02:20:58.000+0100",
+        "end": "2027-01-02T05:00:00.000+0100"
+      },
+      "relatedLines": [
+        "N60"
+      ],
+      "relatedStops": [
+        1633
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1630-560",
+      "parentName": "R1630-560",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Polizeieinsatz\nUmleitung ab Franz-Asenb.-Gasse über Rosenhügelstraße",
+      "description": "Polizeieinsatz\nUmleitung ab Franz-Asenb.-Gasse über Rosenhügelstraße",
+      "time": {
+        "start": "2027-01-02T02:29:29.000+0100",
+        "end": "2027-01-02T04:45:00.000+0100"
+      },
+      "relatedLines": [
+        "N60"
+      ],
+      "relatedStops": [
+        1630
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1632-560",
+      "parentName": "R1632-560",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
+      "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
+      "time": {
+        "start": "2027-01-02T02:39:00.000+0100",
+        "end": "2027-01-02T05:00:00.000+0100"
+      },
+      "relatedLines": [
+        "N60"
+      ],
+      "relatedStops": [
+        1632
+      ]
+    },
+    {
+      "refTrafficInfoCategoryId": 3,
+      "alertCauseId": 255,
+      "alertCause": "undefined alert cause",
+      "reasonId": 0,
+      "reasonName": "undefined",
+      "name": "R1631-560",
+      "parentName": "R1631-560",
+      "priority": "1",
+      "owner": "WL",
+      "title": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
+      "description": "Polizeieinsatz\nBetrieb ab Hofwiesengasse",
+      "time": {
+        "start": "2027-01-02T02:39:00.000+0100",
+        "end": "2027-01-02T05:00:00.000+0100"
+      },
+      "relatedLines": [
+        "N60"
+      ],
+      "relatedStops": [
+        1631
       ]
     }
   ]
